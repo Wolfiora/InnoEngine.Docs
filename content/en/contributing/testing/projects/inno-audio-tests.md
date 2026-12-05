@@ -37,4 +37,4 @@ dotnet test tests/services/audio/Inno.Audio.Tests/Inno.Audio.Tests.csproj --conf
 
 Preserve scope disposal, failed-publication assertions, full-contribution rejection and real script compilation when extending the tests. Test methods are xUnit infrastructure rather than product APIs.
 
-[Browse the assertions and project references](https://github.com/Wolfiora/InnoEngine/tree/80fbbb550f0de634b04605b31abc4d96b3d526f6/tests/audio/Inno.Audio.Tests).
+[Browse the assertions and project references](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/services/audio/Inno.Audio.Tests).

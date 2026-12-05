@@ -34,4 +34,4 @@ Class-level scheduling remains serial.
 
 Fixtures own their directories, modules and presentation sessions. Keep release ordering, pending retirement and failed compensation assertions. No production visibility or script surface is widened for these tests.
 
-[Browse the pinned presentation owner](https://github.com/Wolfiora/InnoEngine/tree/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/framework/Inno.Editor.Core.Tests), or start with [adding a panel](../../../extending/editor-panels.md) to understand its user-facing lifecycle.
+[Browse the pinned presentation owner](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/editor/framework/Inno.Editor.Core.Tests), or start with [adding a panel](../../../extending/editor-panels.md) to understand its user-facing lifecycle.

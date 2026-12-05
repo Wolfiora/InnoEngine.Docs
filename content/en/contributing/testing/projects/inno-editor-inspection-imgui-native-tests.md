@@ -21,11 +21,11 @@ outdated: false
 
 ## Behavior covered
 
-ConditionalInspectorPeersResolveByPredicateAndRejectActualAmbiguity checks that inspection peers resolve through their declared predicates while actual ambiguity fails. This contract is distinct from rendering Inspector widgets or exercising native layout.
+`ConditionalInspectionTests` covers predicate-based drawer selection, ambiguous matches and property availability. [InspectionPipelineTests](https://github.com/Wolfiora/InnoEngine/blob/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/editor/presentation/Inno.Editor.Inspection.ImGui.Native.Tests/InspectionPipelineTests.cs) exercises the native ImGui context: nested controls submit a proposed value, disabled scopes remain balanced after a child failure, and a failed panel still ends its window.
 
 ## Environment and execution
 
-The project declares the `contract` layer. Use the declared inspection and discovery references. Keep predicate selection and ambiguity assertions at the public boundary; native layout remains with its actual presentation owner.
+The suite declares the `native` layer and the `editor` native product. Use the selected target and Editor deployment when running the inspection pipeline tests.
 
 Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/presentation/Inno.Editor.Inspection.ImGui.Native.Tests/Inno.Editor.Inspection.ImGui.Native.Tests.csproj) contains the actual references and metadata.
 

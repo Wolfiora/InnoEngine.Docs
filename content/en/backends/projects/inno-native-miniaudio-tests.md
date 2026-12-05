@@ -27,4 +27,4 @@ Use [native validation](../../contributing/validate-change.md#native-and-process
 
 [The native contract](inno-native-miniaudio.md) describes generated loading, ABI and ownership. Test methods remain xUnit infrastructure.
 
-[Read the assertions and project references](https://github.com/Wolfiora/InnoEngine/tree/80fbbb550f0de634b04605b31abc4d96b3d526f6/backends/MiniAudio/tests/Inno.Native.MiniAudio.Tests).
+[Read the assertions and project references](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/backends/MiniAudio/native/Inno.Native.MiniAudio.Tests).

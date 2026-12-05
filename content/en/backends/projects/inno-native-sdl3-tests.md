@@ -27,4 +27,4 @@ Follow [native validation](../../contributing/validate-change.md#native-and-proc
 
 Preserve the loader owner's release responsibilities and any declared process isolation. Missing deployment or unavailable environment is not a pass. The xUnit entry points do not become a product API.
 
-[Read the complete assertions and references](https://github.com/Wolfiora/InnoEngine/tree/80fbbb550f0de634b04605b31abc4d96b3d526f6/backends/Sdl3/tests/Inno.Native.Sdl3.Tests).
+[Read the complete assertions and references](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/backends/Sdl3/native/Inno.Native.Sdl3.Tests).

@@ -37,7 +37,7 @@ Find verification owners, fixture lifetimes and prerequisites. These are contrib
 
 - [Binding generation integration tests](inno-build-bindings-integration-tests.md)
 - [Build command boundary tests](inno-build-cli-integration-tests.md)
-- [Product build and publication tests](inno-build-tests.md)
+- [Build profile validation and persistence tests](inno-build-tests.md)
 - [Build input and cache protocol tests](inno-build-toolchains-integration-tests.md)
 - [SDK build integration tests](inno-build-integration-tests.md)
 - [Product composition tests](inno-build-products-tests.md)
@@ -76,6 +76,10 @@ Find verification owners, fixture lifetimes and prerequisites. These are contrib
 
 ## Editor
 
+- [Inno.Editor.Application.Tests](inno-editor-application-tests.md)
+- [Inno.Editor.Automation.Tests](inno-editor-automation-tests.md)
+- [Inno.Editor.Automation.Integration.Tests](inno-editor-automation-integration-tests.md)
+- [Inno.Editor.Inspection.Tests](inno-editor-inspection-tests.md)
 - [Editor asset history and audio preview tests](inno-editor-features-tests.md)
 - [Editor graph transaction tests](inno-editor-graph-tests.md)
 - [Editor startup and script projection tests](inno-editor-interactive-tests.md)
@@ -147,6 +151,7 @@ Find verification owners, fixture lifetimes and prerequisites. These are contrib
 
 ## Testing
 
+- [Inno.Testing.EditorJourney](inno-testing-editorjourney.md)
 - [Shared native Editor test fixtures](inno-testing-editor-native.md)
 - [Child-process execution tests](inno-testing-processes-tests.md)
 - [Isolated contract process host](inno-testing-processes.md)

@@ -43,7 +43,7 @@ The shutdown case uses `INNO_TEST_GRAPHICS_API` to select a stable device API id
 
 `BgfxInitTests.InitAndShutdownShouldSucceed` initializes a one-pixel Noop renderer, checks that capabilities are available and the selected renderer is Noop, then shuts it down in cleanup. Noop initialization does not certify a physical GPU or a window surface. It is a native test of the deployed BGFX integration, not a reference for BGFX's generated binding API.
 
-Tests consume the deployment index of the declared `player` product; they do not search a neighboring Editor output or repository cache for a DLL. Missing deployment fails acceptance. [Browse the pinned smoke test](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/backends/Bgfx/runtime/Inno.Adapter.Rendering.Bgfx.Native.Tests/BgfxInitTests.cs) and [engine integration boundary](../../../backends/projects/inno-native-bgfx.md).
+The tests load native dependencies from the deployment index of their declared `editor` product. Missing deployment fails acceptance. [Browse the pinned smoke test](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/backends/Bgfx/runtime/Inno.Adapter.Rendering.Bgfx.Native.Tests/BgfxInitTests.cs) and [engine integration boundary](../../../backends/projects/inno-native-bgfx.md).
 
 ## Required product and execution
 

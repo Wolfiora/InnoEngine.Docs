@@ -30,4 +30,4 @@ outdated: false
 
 Inspect [the actual plan](../../validate-change.md) for the dependencies this owner selects. Fixtures own their directories and modules. No production visibility or script surface is widened for these tests.
 
-[Browse the pinned settings owner](https://github.com/Wolfiora/InnoEngine/tree/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/framework/Inno.Editor.Settings.Tests).
+[Browse the pinned settings owner](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/editor/framework/Inno.Editor.Settings.Tests).

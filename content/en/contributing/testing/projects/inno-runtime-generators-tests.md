@@ -23,7 +23,7 @@ Serialization generation rejects invalid declarations, keeps external base acces
 
 ## Environment and execution
 
-The project declares the `contract` layer. Use the actual Roslyn and runtime project references. Fixture declarations remain test-owned; do not widen production visibility to make generated-access tests convenient.
+The project declares the `domain` layer. Use the actual Roslyn and runtime project references. Fixture declarations remain test-owned; do not widen production visibility to make generated-access tests convenient.
 
 Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/generators/Inno.Runtime.Generators.Tests/Inno.Runtime.Generators.Tests.csproj) contains the actual references and metadata.
 

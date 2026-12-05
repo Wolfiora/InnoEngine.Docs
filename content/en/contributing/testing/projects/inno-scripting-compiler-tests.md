@@ -37,4 +37,4 @@ Use [the unified plan](../../validate-change.md): build the selected union once,
 
 Fixtures own temporary projects, public asset mounts and serialization services. They release hosts and files after work drains. No IVT, private reflection or test-only production entry is required.
 
-[Browse the pinned compiler fixtures](https://github.com/Wolfiora/InnoEngine/tree/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/scripting/Inno.Scripting.Compiler.Tests), or [compile project scripts](../../compile-project-scripts.md) for the authoring workflow.
+[Browse the pinned compiler fixtures](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/runtime/scripting/Inno.Scripting.Compiler.Tests), or [compile project scripts](../../compile-project-scripts.md) for the authoring workflow.

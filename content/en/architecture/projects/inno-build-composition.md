@@ -27,7 +27,7 @@ Start with [distribution composition](../../extending/build-distribution.md) and
 
 ## Compose a distribution
 
-[Compose a build distribution](../../extending/build-distribution.md) explains the actual registration sequence, host/tool/game targets and authoring lifetimes. This library defines neutral contracts; the standard distribution owns built-in registration. Shared Editor Hosting receives a distribution rather than referencing that concrete standard set.
+[Compose a build distribution](../../extending/build-distribution.md) explains the actual registration sequence, host/tool/game targets and authoring lifetimes. This library defines neutral contracts; the standard distribution owns built-in registration. The interactive Editor receives the selected distribution through `EditorLaunchOptions.distribution`.
 
 BuildDistribution freezes platform/game/deployment contributions, rejects duplicate or mismatched identities and does not discover SDKs while registering. TryResolveNativeToolchain queries only a matching registered target; an absent registration does not hide a failure from a present provider. ResolveNativeProduct selects the declared product closure before SDK resolution or staging.
 

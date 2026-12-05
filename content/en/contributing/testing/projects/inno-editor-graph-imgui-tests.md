@@ -30,4 +30,4 @@ Graph canvas fixtures cover projection, hit testing, marquee selection, navigati
 
 Inspect [the actual plan](../../validate-change.md) rather than interpreting a layer label as proof of native independence. Test filtering cannot remove a build dependency.
 
-[Browse the pinned graph canvas owner](https://github.com/Wolfiora/InnoEngine/tree/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/presentation/Inno.Editor.Graph.ImGui.Tests).
+[Browse the pinned graph canvas owner](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/editor/presentation/Inno.Editor.Graph.ImGui.Tests).

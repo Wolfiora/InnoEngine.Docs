@@ -103,8 +103,10 @@ Native preparation remains required even when a suite uses a headless backend. T
 - [Command boundaries](projects/inno-build-cli-integration-tests.md): early rejection and managed authoring without product preparation.
 - [Build inputs and cache protocols](projects/inno-build-toolchains-integration-tests.md): neutral SDK graphs, exact identities and retirement.
 - [Binding generation integration](projects/inno-build-bindings-integration-tests.md): real SDK generation with independent product requirements.
-- [Product build and publication](projects/inno-build-tests.md): actual composition, native deployment and support packs.
-- [Validation planning and evidence](projects/inno-tooling-validation-tests.md): scope, real builds, immutable inputs and explicit completion.
+- [Build profiles](projects/inno-build-tests.md): portable profile values and persistence.
+- [Product build integration](projects/inno-build-integration-tests.md): SDK restore, native binding selection and publication.
+- [Validation planning and evidence](projects/inno-tooling-validation-tests.md): owner selection, native prerequisites and immutable inputs.
+- [Validation execution](projects/inno-tooling-validation-integration-tests.md): shard results, host contracts and completion.
 - [Architecture and API boundaries](projects/inno-tooling-architecture-integration-tests.md): source rules, compiled symbols, project references and examples.
 - [Documentation snapshots and queries](projects/inno-tooling-documentation-integration-tests.md): publication, exact reads, ambiguity, freshness and concurrency.
 - [Child-process execution](projects/inno-testing-processes-tests.md): output draining, failure diagnostics and descendant termination.

@@ -27,4 +27,4 @@ The suite requests the `editor` native product for the same target and configura
 
 Fixtures release their own contexts and preserve thread and failure cleanup. These checks do not certify full Editor layout, user interaction or device behavior; those remain with their relevant presentation and product owners.
 
-[Browse the pinned assertions](https://github.com/Wolfiora/InnoEngine/tree/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/backends/ImGui/tests/Inno.Native.ImGui.Tests) and [engine integration boundary](inno-native-imgui.md).
+[Browse the pinned assertions](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/backends/ImGui/native/Inno.Native.ImGui.Tests) and [engine integration boundary](inno-native-imgui.md).
