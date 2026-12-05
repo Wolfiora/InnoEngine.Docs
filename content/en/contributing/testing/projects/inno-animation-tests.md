@@ -31,4 +31,4 @@ dotnet test tests/content/animation/Inno.Animation.Tests/Inno.Animation.Tests.cs
 
 Keep generation, event and provider lifetime assertions with their actual owners. Fixtures release the sessions and providers they create. These discovery methods are not exported product APIs.
 
-[Browse the complete scenarios and project references](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/content/animation/Inno.Animation.Tests).
+[Browse the complete scenarios and project references](https://github.com/Wolfiora/InnoEngine/tree/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/content/animation/Inno.Animation.Tests).

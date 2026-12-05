@@ -17,11 +17,11 @@ description: Verify affected-owner selection, validation profiles, native prereq
 
 ## Select owners and prerequisites
 
-[Selection tests](https://github.com/Wolfiora/InnoEngine/blob/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/tools/Inno.Tooling.Validation.Tests/ValidationSelectionTests.cs) check how build imports, presentation changes and test-executor changes reach their owners. [Native preparation tests](https://github.com/Wolfiora/InnoEngine/blob/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/tools/Inno.Tooling.Validation.Tests/ValidationNativePreparationTests.cs) distinguish managed references from native prerequisites and require native test owners to include their product deployment.
+[Selection tests](https://github.com/Wolfiora/InnoEngine/blob/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/tools/Inno.Tooling.Validation.Tests/ValidationSelectionTests.cs) check how build imports, presentation changes and test-executor changes reach their owners. [Native preparation tests](https://github.com/Wolfiora/InnoEngine/blob/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/tools/Inno.Tooling.Validation.Tests/ValidationNativePreparationTests.cs) distinguish managed references from native prerequisites and require native test owners to include their product deployment.
 
 ## Reuse evidence
 
-[Evidence identity tests](https://github.com/Wolfiora/InnoEngine/blob/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/tools/Inno.Tooling.Validation.Tests/ValidationEvidenceIdentityTests.cs) change files selected by the SDK, including reference packs, external source and imported build files. Retaining a timestamp or file length must not hide changed contents. [Profile tests](https://github.com/Wolfiora/InnoEngine/blob/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/tools/Inno.Tooling.Validation.Tests/ValidationProfileTests.cs) cover hosted allocations, scheduled-plan rebinding and explicit producer selection.
+[Evidence identity tests](https://github.com/Wolfiora/InnoEngine/blob/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/tools/Inno.Tooling.Validation.Tests/ValidationEvidenceIdentityTests.cs) change files selected by the SDK, including reference packs, external source and imported build files. Retaining a timestamp or file length must not hide changed contents. [Profile tests](https://github.com/Wolfiora/InnoEngine/blob/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/tools/Inno.Tooling.Validation.Tests/ValidationProfileTests.cs) cover hosted allocations, scheduled-plan rebinding and explicit producer selection.
 
 ## Run and maintain
 

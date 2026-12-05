@@ -35,4 +35,4 @@ Use [the validation plan](../../validate-change.md#native-and-process-requiremen
 
 Native UI fixtures disable default `imgui.ini` persistence. Layout and state assertions use memory or owned temporary inputs; no runtime state is written to compilation output. Fixtures release their own projects, modules and contexts in dependency order.
 
-[Browse the pinned workflow assertions](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/editor/features/Inno.Editor.Scripting.Tests). See [compiler tests](inno-scripting-compiler-tests.md) for language acceptance that does not require Editor presentation.
+[Browse the pinned workflow assertions](https://github.com/Wolfiora/InnoEngine/tree/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/editor/features/Inno.Editor.Scripting.Tests). See [compiler tests](inno-scripting-compiler-tests.md) for language acceptance that does not require Editor presentation.

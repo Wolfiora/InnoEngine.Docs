@@ -21,7 +21,7 @@ outdated: false
 
 ## Behavior covered
 
-`ConditionalInspectionTests` covers predicate-based drawer selection, ambiguous matches and property availability. [InspectionPipelineTests](https://github.com/Wolfiora/InnoEngine/blob/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/editor/presentation/Inno.Editor.Inspection.ImGui.Native.Tests/InspectionPipelineTests.cs) exercises the native ImGui context: nested controls submit a proposed value, disabled scopes remain balanced after a child failure, and a failed panel still ends its window.
+`ConditionalInspectionTests` covers predicate-based drawer selection, ambiguous matches and property availability. [InspectionPipelineTests](https://github.com/Wolfiora/InnoEngine/blob/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/editor/presentation/Inno.Editor.Inspection.ImGui.Native.Tests/InspectionPipelineTests.cs) exercises the native ImGui context: nested controls submit a proposed value, disabled scopes remain balanced after a child failure, and a failed panel still ends its window.
 
 ## Environment and execution
 

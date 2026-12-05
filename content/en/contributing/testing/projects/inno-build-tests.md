@@ -17,7 +17,7 @@ description: Verify portable build profile values and the persistence of valid p
 
 ## Profile validation
 
-The suite rejects persistent-data paths outside portable application folders and product names that are invalid on a supported target. It verifies that a valid profile survives a save and reload, an invalid replacement preserves the committed document, and corrupt current-format content fails to load. See [BuildProfileTests](https://github.com/Wolfiora/InnoEngine/blob/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/build/pipeline/Inno.Build.Tests/BuildProfileTests.cs).
+The suite rejects persistent-data paths outside portable application folders and product names that are invalid on a supported target. It verifies that a valid profile survives a save and reload, an invalid replacement preserves the committed document, and corrupt current-format content fails to load. See [BuildProfileTests](https://github.com/Wolfiora/InnoEngine/blob/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/build/pipeline/Inno.Build.Tests/BuildProfileTests.cs).
 
 ## Related integration tests
 

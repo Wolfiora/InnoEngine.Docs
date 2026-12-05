@@ -35,6 +35,18 @@ test('outdated projects remain advisory and are constrained to project guide pat
   assert.throws(() => editorialCheck(project, context), /Malformed/);
 });
 
+test('registered test project guides can report missing prose', () => {
+  const project = report(1);
+  const path = 'content/en/contributing/testing/projects/inno-editor-application-tests.md';
+  project.warnings[0] = { symbol: 'Inno.Editor.Application.Tests', path, code: 'ManualExplanationRequired',
+    message: 'This project guide uses generated source information.' };
+  const check = editorialCheck(project, context);
+  assert.equal(check.conclusion, 'neutral');
+  assert.equal(check.output.annotations[0].path, path);
+  project.warnings[0].code = 'XmlOnly';
+  assert.throws(() => editorialCheck(project, context), /Malformed/);
+});
+
 test('large reports are bounded and annotations are sent in API-sized batches', async () => {
   const calls = [];
   const github = { rest: { checks: {

@@ -32,4 +32,4 @@ dotnet test tests/support/Inno.Testing.Processes.Tests/Inno.Testing.Processes.Te
 
 The machine must permit local process creation and testhost communication. Fixtures own and drain their child processes; cancellation must not leave descendants running. Follow [suite maintenance](../../validate-change.md#extend-a-suite-safely). The reusable process-host library retains its own public API obligations even though these discovery classes are not product APIs.
 
-[Browse the pinned project and scenarios](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/support/Inno.Testing.Processes.Tests). This reference describes available assertions, not current-run certification.
+[Browse the pinned project and scenarios](https://github.com/Wolfiora/InnoEngine/tree/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/support/Inno.Testing.Processes.Tests). This reference describes available assertions, not current-run certification.

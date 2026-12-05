@@ -37,4 +37,4 @@ dotnet test tests/backends/FileSystem/runtime/Inno.Adapter.Content.FileSystem.Te
 
 The contract suite requires actual filesystem and child-process facilities. Fixtures own their temporary roots and release stream pins before cleanup. A cache pass is not platform packaging or device execution evidence.
 
-[Browse the pinned cache assertions](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/backends/FileSystem/runtime/Inno.Adapter.Content.FileSystem.Tests).
+[Browse the pinned cache assertions](https://github.com/Wolfiora/InnoEngine/tree/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/backends/FileSystem/runtime/Inno.Adapter.Content.FileSystem.Tests).

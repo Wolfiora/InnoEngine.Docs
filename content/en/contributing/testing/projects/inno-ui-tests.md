@@ -31,4 +31,4 @@ dotnet test tests/services/ui/Inno.UI.Tests/Inno.UI.Tests.csproj --configuration
 
 The xUnit entry is test infrastructure, not a public product or protected extension contract. Preserve the neutral backend boundary when extending the scenario.
 
-[Read the assertions and project references](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/tests/services/ui/Inno.UI.Tests).
+[Read the assertions and project references](https://github.com/Wolfiora/InnoEngine/tree/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/services/ui/Inno.UI.Tests).

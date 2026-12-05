@@ -93,6 +93,6 @@ The following is explanatory project-reference ownership, not a separately maint
 | Private compile dependencies | Inno.Editor.ImGui, Inno.Editor.Diagnostics, Inno.Editor.Interactions, Inno.Editor.PlayMode, Inno.Editor.Settings, Inno.Editor.Core, Inno.Core.Logging, Inno.Core.Diagnostics |
 | Public compile references declared by the project | Inno.Extensibility.Catalogs, Inno.Core.Serialization |
 
-See the [owning source project](https://github.com/Wolfiora/InnoEngine/tree/7eeefaf1c3fa432b2151f48c98f118f910f2b554/src/editor/panels/Inno.Editor.Panel.Logging) for the implementation. The site's engine binding identifies the source snapshot used for documentation; this project overview is not proof of a newly executed full API or product matrix.
+See the [owning source project](https://github.com/Wolfiora/InnoEngine/tree/04bce4783d15b698e81136b2e6ba48edb239e0fc/src/editor/panels/Inno.Editor.Panel.Logging) for the implementation. The site's engine binding identifies the source snapshot used for documentation; this project overview is not proof of a newly executed full API or product matrix.
 
 The panel dispatches `console/clear` through the diagnostics feature. Attached clients use that same action even when the Console panel is closed.
