@@ -8,13 +8,11 @@ owners: [Inno.Adapter.Presentation.ImGui.Sdl3]
 
 # Authoring metadata. Edit these fields and the text below.
 title: Inno.Adapter.Presentation.ImGui.Sdl3
-description: "Managed SDL/ImGui context, frame, font and viewport ownership with an explicitly selected renderer."
+description: "SDL3 application and window integration, frame driving, input and detached viewport lifetime."
 ---
 # Inno.Adapter.Presentation.ImGui.Sdl3
 
-Managed SDL/ImGui context, frame, font and viewport ownership with an explicitly selected renderer.
-
-Read the linked task or ownership explanation before using the exact API below.
+SDL3 application and window integration, frame driving, input and detached viewport lifetime.
 
 ## Compose and retire a context
 
@@ -26,14 +24,8 @@ Custom font styles require an explicit deployed file with the required glyphs an
 
 Render preparation runs after context/metric selection but before NewFrame. Reentry/Dispose is rejected during the operation. Failed drawing closes only the owned frame and never publishes partial data; callers balance their own scopes. Draw pointers expire on the next frame/retirement.
 
-## Preserve the engine boundary
-
-The complete source extraction retains the generated ImGuiIcon catalog for provenance. A capture-bound reviewed exclusion omits its upstream glyph member reference while retaining all managed adapter contracts. Inno and Shader icon usage remains explained in the context/widget guides; source signatures are not changed. Native tests and deployment/lifetime integrity remain required.
+The shared ImGui assembly owns the font registry, icon catalog and bundled files. SDL3 initializes the atlas for each new context and releases its registration when that context retires. Other live contexts keep their font handles.
 
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/022c4917f784020905c41e09c524420e0c22d3d9/backends/ImGui/runtime/Inno.Adapter.Presentation.ImGui.Sdl3/Inno.Adapter.Presentation.ImGui.Sdl3.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
-
-## API reference
-
-[Context, frame, font and renderer contracts](inno-adapter-presentation-imgui-sdl3.md) retain the engine-owned declarations and captured XML.
