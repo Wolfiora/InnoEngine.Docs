@@ -29,7 +29,7 @@ Explicit artifact scopes stay outside canonical material caches and release inde
 
 The project declares the `contract` layer. Use the actual runtime and reload fixture closure selected by the plan. Preserve generation and frame-retirement assertions; these protocol tests do not certify physical GPU numerical or pixel output.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Runtime.Tests/Inno.Rendering.Runtime.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Runtime.Tests/Inno.Rendering.Runtime.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
@@ -37,7 +37,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Content Render Target Artifact Provider
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Runtime.Tests/ContentRenderTargetArtifactProviderTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Runtime.Tests/ContentRenderTargetArtifactProviderTests.cs). Representative entry points:
 
 - `TextureTargetArtifactLoadsWithoutAnyAuthoringSourceMount`
 - `MissingDeployedTextureArtifactIsReportedAsUnavailable`
@@ -45,16 +45,19 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Empty Rendering Kernel
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Runtime.Tests/EmptyRenderingKernelTests.cs). Representative entry points:
+[EmptyRenderingKernelTests.cs](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Runtime.Tests/EmptyRenderingKernelTests.cs)
 
 - `OutputRouteAssignsEachWorldContentSourceOnlyOnce`
 - `ProductionRenderingAssemblyDoesNotDeclareConcreteRenderingWorldviews`
 - `OpenShaderProtocolsRemainBackendNeutral`
+
+[RenderResourceAdmissionTests.cs](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Runtime.Tests/RenderResourceAdmissionTests.cs)
+
 - `GeometryCandidatePublishesACompletePairAndPreservesOldPairAfterPartialAllocationFailure`
 
 ### Render Runtime Generation Tests.Contributors.cs
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Runtime.Tests/RenderRuntimeGenerationTests.Contributors.cs). Representative entry points:
+[RenderContributorTests.cs](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Runtime.Tests/RenderContributorTests.cs)
 
 - `CompletedOrRejectedFramesReleaseCollectibleSnapshotScratchAndGraphCallbacks`
 - `ContributorRegistrationChangesTakeEffectOnTheNextFrame`
@@ -63,7 +66,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Render Runtime Generation Tests.Presentation.cs
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Runtime.Tests/RenderRuntimeGenerationTests.Presentation.cs). Representative entry points:
+[RenderFramePresentationTests.cs](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Runtime.Tests/RenderFramePresentationTests.cs)
 
 - `UnavailablePrimaryOutputSkipsInputScalingAndKeepsOffscreenWork`
 - `RestoringPrimaryOutputPublishesRealExtentToTheNextCompleteFrame`
@@ -72,7 +75,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Shader Program Publication
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Runtime.Tests/ShaderProgramPublicationTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Runtime.Tests/ShaderProgramPublicationTests.cs). Representative entry points:
 
 - `ExplicitArtifactScopesDoNotPublishIntoCanonicalMaterialCachesAndReleaseIndependently`
 - `InvalidDraftProgramKeepsOnlyItsOwnLastGoodAndReportsOnlyToItsConsumer`

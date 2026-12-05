@@ -73,6 +73,8 @@ Host extensions use `Inno.Editor.Core`; Editor scripts use the selected `InnoEdi
 
 The reference below describes evaluated CLR source declarations. Script projection is separately validated and must not be inferred by renaming a namespace.
 
+Use `EditorPanel.SetOpen` to transition the panel. The panel's open and close hooks delimit resources tied to an open panel, including a preview or a subscription.
+
 ## API reference
 
 The bound source reference covers public and relevant protected contracts. Its type pages retain exact overloads and source XML; tasks explain the owning workflow.

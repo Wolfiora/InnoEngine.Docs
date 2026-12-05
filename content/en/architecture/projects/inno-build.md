@@ -83,6 +83,8 @@ static ValueTask<BuildResult> StartOnAuthoringThread(
 }
 ```
 
+Use `CaptureDocument` on the settings owner to obtain its document for the current request. Keep the captured value with the request whose settings it represents.
+
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/022c4917f784020905c41e09c524420e0c22d3d9/build/pipeline/Inno.Build/Inno.Build.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.

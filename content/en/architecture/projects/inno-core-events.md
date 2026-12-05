@@ -51,6 +51,8 @@ The task guide explains explicit rejection, the valid use of `DiscardPending`, a
 
 [Browse exact event, dispatcher and hub declarations](../../api/engine/core/events/index.md).
 
+Text composition and committed text are distinct events. A gamepad connection or disconnection also has its own event, allowing the session to release held controls when a device goes away.
+
 ## Logical script references
 
 The compiler-selected script declarations are separate from this project's host CLR surface. Read the script calling guide and the associated module contracts before using a projected member.

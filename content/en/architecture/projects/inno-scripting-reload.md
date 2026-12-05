@@ -44,6 +44,8 @@ The caller disposes the reload host to remove observations, cancel and drain com
 
 Progress contains no plugin instance, `Type` or delegate. Observing it does not weaken candidate publication, Missing recovery, GC/finalizer/weak-reference verification or the Faulted gate.
 
+The host supplies the diagnostic hub to `ScriptReloadHost`. The reload host owns its activation reporter and retires it with the generation's diagnostic routing.
+
 ## API reference
 
 [Browse exact types and members](../../api/engine/scripting/reload/index.md).

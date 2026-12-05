@@ -21,7 +21,7 @@ Scene and prefab round trips preserve canonical identity, hierarchy, state and d
 
 ## Environment and execution
 
-The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/scene/Inno.Scene.Tests/Inno.Scene.Tests.csproj) for package and project references.
+The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/scene/Inno.Scene.Tests/Inno.Scene.Tests.csproj) for package and project references.
 
 A focused diagnostic from the engine root is:
 
@@ -37,7 +37,7 @@ These representative methods are preserved from the original reference and check
 
 ### Engine Asset Integration
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/scene/Inno.Scene.Tests/EngineAssetIntegrationTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/scene/Inno.Scene.Tests/EngineAssetIntegrationTests.cs). Representative entry points:
 
 - `SceneAssetCaptureSaveLoadInstantiatePreservesCanonicalIdentity`
 - `PrefabAssetIsSceneIndependentAndRemapsInternalReferences`
@@ -46,7 +46,7 @@ These representative methods are preserved from the original reference and check
 
 ### Game Layer
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/scene/Inno.Scene.Tests/GameLayerTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/scene/Inno.Scene.Tests/GameLayerTests.cs). Representative entry points:
 
 - `GameLayerValidatesSupportedSlotRange`
 - `GameLayerMaskComposesAndFiltersLayers`
@@ -55,7 +55,7 @@ These representative methods are preserved from the original reference and check
 
 ### Game System
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/scene/Inno.Scene.Tests/GameSystemTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/scene/Inno.Scene.Tests/GameSystemTests.cs). Representative entry points:
 
 - `AddResetUniquenessAndMultiplePolicyUsePublicSceneApi`
 - `LifecycleDispatchesImmediateActivationAndEditModeRemovalDoesNotDestroy`
@@ -64,13 +64,13 @@ These representative methods are preserved from the original reference and check
 
 ### Plugin Scene Reload
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/scene/Inno.Scene.Tests/PluginSceneReloadTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/scene/Inno.Scene.Tests/PluginSceneReloadTests.cs). Representative entry points:
 
 - `RemovingAndRestoringAPluginGenerationPreservesItsComponentAsMissingState`
 
 ### Scene Facade
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/scene/Inno.Scene.Tests/SceneFacadeTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/scene/Inno.Scene.Tests/SceneFacadeTests.cs). Representative entry points:
 
 - `CreateObjectStoresDataInSceneStoreAndReturnsFacade`
 - `NameAndTagQueriesTrackObjectMetadataChangesInStorageOrder`
@@ -79,7 +79,7 @@ These representative methods are preserved from the original reference and check
 
 ### Scene Serialization
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/scene/Inno.Scene.Tests/SceneSerializationTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/scene/Inno.Scene.Tests/SceneSerializationTests.cs). Representative entry points:
 
 - `MissingSceneTypeDiagnosticPreservesStableIdentity`
 - `SceneRoundtripPreservesHierarchyOrderStateAndDirectReferences`
@@ -88,7 +88,7 @@ These representative methods are preserved from the original reference and check
 
 ### Transform
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/scene/Inno.Scene.Tests/TransformTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/scene/Inno.Scene.Tests/TransformTests.cs). Representative entry points:
 
 - `SetParentPreservesWorldTransformAndComputesLocalWithNonUniformScale`
 - `SetParentWithRotationPreservesWorldRotationWithLocalRotationByInverseParent`

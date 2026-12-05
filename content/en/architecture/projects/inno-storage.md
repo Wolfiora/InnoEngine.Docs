@@ -40,6 +40,8 @@ Atomic replacement applies to one operation. A write followed by a read, or a se
 
 `StorageExecutionContext` borrows a service through the shared strict last-in-first-out execution scope. The static `Storage` facade has no independent state and fails explicitly outside an active scope. Session integration owns the service and accepted asynchronous work; facade callers do not dispose it themselves. Await operations and pass the appropriate cancellation token. Completion does not promise a return to the UI owner thread.
 
+Store the encoded candidate as a complete value. On load, let the session decode and validate the candidate before replacing live game state; storage owns persistence and the codec owns decoding.
+
 ## API reference
 
 The selected source declarations describe the host CLR contract. Script use requires the actual Runtime projection and its own names and availability.

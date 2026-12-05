@@ -297,11 +297,6 @@
       "project": "Inno.Editor.Graph"
     },
     {
-      "path": "content/en/architecture/projects/inno-editor-hosting.md",
-      "uid": "project.inno-editor-hosting",
-      "project": "Inno.Editor.Hosting"
-    },
-    {
       "path": "content/en/architecture/projects/inno-editor-imgui.md",
       "uid": "project.inno-editor-imgui",
       "project": "Inno.Editor.ImGui"
@@ -710,11 +705,6 @@
       "path": "content/en/contributing/testing/projects/inno-editor-inspection-imgui-native-tests.md",
       "uid": "project.inno-editor-inspection-imgui-native-tests",
       "project": "Inno.Editor.Inspection.ImGui.Native.Tests"
-    },
-    {
-      "path": "content/en/contributing/testing/projects/inno-editor-inspection-native-tests.md",
-      "uid": "project.inno-editor-inspection-native-tests",
-      "project": "Inno.Editor.Inspection.Native.Tests"
     },
     {
       "path": "content/en/contributing/testing/projects/inno-editor-inspection-tests.md",

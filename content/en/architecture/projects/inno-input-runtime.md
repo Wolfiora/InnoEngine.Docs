@@ -22,7 +22,7 @@ This project integrates physical input with the runtime subsystem lifecycle. Eac
 
 ## Compose a session
 
-Add an `InputRuntimeFactory` to the composition root's `RuntimeSessionOptions.subsystemFactories`. Its callback receives the actual session context and must create a distinct, exclusively owned backend. A reusable factory can participate in Edit, Play and Player composition without sharing transient state between sessions.
+`RuntimeSessionOptions.createSubsystems` supplies the session's subsystem bindings. The standard input binding creates a backend from the selected input source and passes the owning session's identity allocator and event dispatcher to `InputRuntime`. Each session owns its backend and device connections.
 
 The factory's stable subsystem identity is `inno.runtime.input`, with order `-1000`. A null callback is rejected; a callback returning null fails session creation. Construction failure follows the runtime's compensation protocol for already-created subsystems.
 

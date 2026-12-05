@@ -52,6 +52,8 @@ The project depends on Core Serialization and IO for data, Extensibility Types/C
 
 [Browse setting identities, document stores, lookup and composer declarations](../../api/engine/core/settings/index.md).
 
+Capture a setting's value before applying a reversible edit. The owner can restore that captured value through the settings contract during rollback.
+
 ## Logical script references
 
 The compiler-selected script declarations are separate from this project's host CLR surface. Read the script calling guide and the associated module contracts before using a projected member.

@@ -24,6 +24,8 @@ outdated: false
 
 Graph canvas fixtures cover projection, hit testing, marquee selection, navigation and port geometry.
 
+[ShiftBoxSelectionKeepsTheExistingSelectionAndAddsIntersectingNodes](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/presentation/Inno.Editor.Graph.ImGui.Tests/GraphCanvasPointerTests.cs) is a source entry point for this suite.
+
 ## Environment and execution
 
 Inspect [the actual plan](../../validate-change.md) rather than interpreting a layer label as proof of native independence. Test filtering cannot remove a build dependency.

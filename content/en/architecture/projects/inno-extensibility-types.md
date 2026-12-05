@@ -42,6 +42,8 @@ Reverse-order retirement preserves dependencies. Ordinary errors aggregate; pend
 
 Clear is reusable only after successful retirement; Dispose ends registration. Catalog and registry owners must retire before their module host. Long-lived state stores stable references and neutral data, not old Type, delegate or instance caches.
 
+When activation fails, `TypeCacheSnapshot.CaptureActivationFailure` records the affected types in a `TypeActivationFailure`. Retain that diagnostic data when reporting a generation failure.
+
 ## API reference
 
 Browse the [exact type and member contracts](../../api/engine/extensibility/types/index.md) in the selected CLR surface. Declaration coverage does not certify runtime or collectible-unload behavior.

@@ -27,7 +27,7 @@ Material frame overrides contain logical values and can be cleared. Runtime asse
 
 The project declares the `contract` layer. Inspect the authoring tool and native requirements selected by the actual plan. Preserve real importer, source discovery and tool-result assertions; a runtime serialization pass does not replace shader authoring integration.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Assets.Authoring.Tests/Inno.Rendering.Assets.Authoring.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Assets.Authoring.Tests/Inno.Rendering.Assets.Authoring.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
@@ -35,7 +35,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Mesh And State
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Assets.Authoring.Tests/MeshAndStateTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Assets.Authoring.Tests/MeshAndStateTests.cs). Representative entry points:
 
 - `MaterialAndPipelineStateRoundTripsThroughAssetSerialization`
 - `MaterialResolverUsesProviderOwnedContractsRolesAndCapabilities`
@@ -44,7 +44,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Rendering Importer Integration
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Assets.Authoring.Tests/RenderingImporterIntegrationTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Assets.Authoring.Tests/RenderingImporterIntegrationTests.cs). Representative entry points:
 
 - `LoaderUsesGraphShaderMaterialAndPipelineAssetsWithOneCompilationModel`
 - `ShaderIncludesUseTheCandidateMountSnapshotAndDeclaredPluginDependencies`
@@ -53,7 +53,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Shader Compiler
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Assets.Authoring.Tests/ShaderCompilerTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Assets.Authoring.Tests/ShaderCompilerTests.cs). Representative entry points:
 
 - `FailedToolResultsCannotCarrySuccessfulBinaryBytes`
 - `ToolResultsCopyAdapterOwnedBytesBindingsAndDiagnostics`
@@ -62,7 +62,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Shader Graph Artifact
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Assets.Authoring.Tests/ShaderGraphArtifactTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Assets.Authoring.Tests/ShaderGraphArtifactTests.cs). Representative entry points:
 
 - `FrozenArtifactRecordsKeepTheirPersistentIdentitiesAfterOwnershipMoves`
 - `SemanticFingerprintIgnoresLayoutButIncludesPropertiesAndFrozenDependencies`
@@ -71,7 +71,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Shader Publication
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/rendering/Inno.Rendering.Assets.Authoring.Tests/ShaderPublicationTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/services/rendering/Inno.Rendering.Assets.Authoring.Tests/ShaderPublicationTests.cs). Representative entry points:
 
 - `ShaderCommitDetachesEveryNestedDeclarationOnInputAndOutput`
 - `FailedShaderCommitPreservesThePreviousDefinitionAndSerializedState`

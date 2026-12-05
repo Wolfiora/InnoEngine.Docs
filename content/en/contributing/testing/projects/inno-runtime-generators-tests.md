@@ -17,7 +17,7 @@ description: "Verify compiled catalogs, factory boundaries and generated accesso
 
 ## Behavior covered
 
-Module-catalog generation emits compilable metadata and factories, while a converter without a construction entry fails compilation. Subsystem generation updates a strongly typed catalog from local declarations, rejects duplicate stable IDs and invalid factory boundaries, and preserves caller parameter names.
+Module-catalog generation emits compilable metadata and factories, while a converter without a construction entry fails compilation.
 
 Serialization generation rejects invalid declarations, keeps external base accessors in their owning assembly and round-trips private members, hooks, structs and closed collections. Private declarations remain inside their partial owners. These tests compile generated output; a text comparison alone would not establish those contracts.
 
@@ -25,7 +25,7 @@ Serialization generation rejects invalid declarations, keeps external base acces
 
 The project declares the `contract` layer. Use the actual Roslyn and runtime project references. Fixture declarations remain test-owned; do not widen production visibility to make generated-access tests convenient.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Generators.Tests/Inno.Runtime.Generators.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/generators/Inno.Runtime.Generators.Tests/Inno.Runtime.Generators.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
@@ -33,23 +33,14 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Runtime Module Catalog Generator
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Generators.Tests/RuntimeModuleCatalogGeneratorTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/generators/Inno.Runtime.Generators.Tests/RuntimeModuleCatalogGeneratorTests.cs). Representative entry points:
 
 - `AConverterWithoutAConstructionEntryFailsDuringCompilation`
 - `GeneratedCatalogCompilesAndPublishesExactMetadataAndFactories`
 
-### Runtime Subsystem Generator
-
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Generators.Tests/RuntimeSubsystemGeneratorTests.cs). Representative entry points:
-
-- `AddingLocalDeclarationUpdatesStronglyTypedCatalogWithoutEditingHost`
-- `DuplicateStableIdsFailDuringCompilation`
-- `InvalidFactoryBoundaryFailsInsteadOfBeingSilentlyDiscovered`
-- `CatalogPreservesCallerParameterNames`
-
 ### Serialization Metadata Generator
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Generators.Tests/SerializationMetadataGeneratorTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/generators/Inno.Runtime.Generators.Tests/SerializationMetadataGeneratorTests.cs). Representative entry points:
 
 - `InvalidDeclarationsFailDuringGeneration`
 - `ExternalBaseMembersAndHooksUseTheirOwningAssemblyAccessors`

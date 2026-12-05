@@ -94,3 +94,5 @@ The following is explanatory project-reference ownership, not a separately maint
 | Public compile references declared by the project | Inno.Extensibility.Catalogs, Inno.Core.Serialization |
 
 See the [owning source project](https://github.com/Wolfiora/InnoEngine/tree/6315a9eea5a5004e352c8d709f7b5ff2b3469d9c/src/composition/editor/panels/Inno.Editor.Panel.Logging) for the implementation. The site's engine binding identifies the source snapshot used for documentation; this project overview is not proof of a newly executed full API or product matrix.
+
+The panel dispatches `console/clear` through the diagnostics feature. Attached clients use that same action even when the Console panel is closed.

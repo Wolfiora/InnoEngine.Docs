@@ -23,7 +23,7 @@ The normal solution builds this project as a library. The consuming host sets In
 
 ## Use through the owning test
 
-Build, load or start this fixture through [the consuming suite](../../../backends/projects/inno-adapter-content-filesystem-tests.md). Running `dotnet test` on this fixture alone does not validate its behavior. [The pinned project](https://github.com/Wolfiora/InnoEngine/blob/9a86549b9ed57ef77d3bcbb8fa78e745cc48ff6b/tests/content/fixtures/Inno.Content.CacheProbe/Inno.Content.CacheProbe.csproj) declares its actual inputs.
+Build, load or start this fixture through [the consuming suite](../../../backends/projects/inno-adapter-content-filesystem-tests.md). Running `dotnet test` on this fixture alone does not validate its behavior. [The pinned project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/backends/FileSystem/fixtures/Inno.Content.CacheProbe/Inno.Content.CacheProbe.csproj) declares its actual inputs.
 
 ## Lifetime and failure
 

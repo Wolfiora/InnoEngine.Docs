@@ -62,6 +62,8 @@ Dynamic product metadata declares logical library names and their actual deploym
 
 These ownership contracts apply even when tools fail or compilation is canceled. Read [build artifacts and consumer protection](../build-artifacts.md) before integrating a publisher or reader.
 
+Follow the [standard distribution project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/build/distributions/Inno.Build.Distribution.Standard/Inno.Build.Distribution.Standard.csproj) when tracing which product owns a target or tool registration. Session subsystem bindings are assembled by the selected runtime composition.
+
 ## API reference
 
 The source reference contains the public environment, host, distribution and cache boundaries. Internal Native-component composition above explains the mechanism; it is not a separately promised public API.

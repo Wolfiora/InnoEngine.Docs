@@ -67,6 +67,8 @@ static void PumpOnce(IPlatformApplication application)
 }
 ```
 
+Send the active window's `PlatformTextInputRequest` through `SetTextInput`. Its platform adapter owns native text entry and caret placement for that window.
+
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/services/platform/Inno.Platform/Inno.Platform.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.

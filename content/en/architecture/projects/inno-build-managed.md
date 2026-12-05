@@ -58,6 +58,8 @@ static ValueTask<ManagedDeploymentResult> CompileAsync(
 }
 ```
 
+A `ManagedDeploymentID` identifies a deployment provider across build steps. Its string representation is the portable provider ID; the default value formats as an empty string.
+
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/022c4917f784020905c41e09c524420e0c22d3d9/build/managed/Inno.Build.Managed/Inno.Build.Managed.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.

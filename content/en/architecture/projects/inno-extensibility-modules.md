@@ -34,6 +34,8 @@ Reload contexts and snapshots hold live generation references and belong only to
 
 Module handles identify runtime transactions, while module information is non-owning diagnostics. Foundation does not require a dynamic-loader cache directory or choose a process-wide source implicitly.
 
+Use `TryGetModule` to test whether a module is present in the selected owner. Resolve it again after a generation change before using its services.
+
 ## API reference
 
 Browse the [exact type and member contracts](../../api/engine/extensibility/modules/index.md) in the selected CLR surface. Declaration coverage does not certify runtime or collectible-unload behavior.

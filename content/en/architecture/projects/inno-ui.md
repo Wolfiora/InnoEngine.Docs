@@ -46,6 +46,8 @@ Read [UI lifetimes](../ui-lifetime.md) and [render-frame consumption](../../exte
 
 [Browse types and exact member contracts](../../api/engine/ui/index.md).
 
+A `UIInputSnapshot` retains the ordered input snapshot. Use `MapPointer` for an embedded surface so individual pointer transitions and the final mouse position use the same coordinate transform.
+
 ## Logical script references
 
 The compiler-selected script declarations are separate from this project's host CLR surface. Read the script calling guide and the associated module contracts before using a projected member.

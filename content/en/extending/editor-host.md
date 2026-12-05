@@ -5,9 +5,9 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Hosting
+  - Inno.Editor.Interactive
 contracts:
-  - project.inno-editor-hosting
+  - project.inno-editor-interactive
 
 # Authoring metadata. Edit these fields and the text below.
 title: Compose and retire an Editor host
@@ -16,7 +16,7 @@ description: Supply product capabilities explicitly, preflight before creating
 ---
 # Compose and retire an Editor host
 
-Use `EditorApplication.RunAsync` to compose the shared Editor lifecycle with explicit product services. The Hosting library has no executable entry, platform default, standard distribution registration or public internal-host escape hatch. Ordinary users start the [Editor entry](../contributing/development-entries.md).
+The visible Editor starts through `Inno.Editor.Interactive.EditorApplication.RunAsync`. Its launch options identify the project and the current user's automation discovery directory. Once the session is discoverable, CLI and MCP clients attach to the live Editor and use its action and query catalog. The Editor retains the project write lease. See [the Editor entry](../contributing/development-entries.md).
 
 ## Supply the selected product
 
@@ -24,7 +24,7 @@ Provide launch options for the project, catalog/selection, window, frame driver,
 
 Pre-cancellation does not create a Project, prepare Native code or invoke resource factories. Invalid configuration must fail before writing a partial project. A different game export target does not change the currently selected Editor Native or ImGui shader target.
 
-The common `EditorProduct.props` owns built-in feature, panel and presentation dependencies. Windows and macOS products import it so attribute-only extensions still reach deployment and its dependency manifest. Hosting references describe actual implementation/contracts, not a second feature list. Do not add type anchors or runtime directory scanning to compensate for a missing product dependency.
+The common `EditorProduct.props` owns built-in feature, panel and presentation dependencies. Windows and macOS products import it so attribute-only extensions still reach deployment and its dependency manifest. The interactive composition owns the window, input and frame driver. Shared application services own authoring actions and queries. Do not add type anchors or runtime directory scanning to compensate for a missing product dependency.
 
 ## Respect existing layout state
 

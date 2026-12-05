@@ -15,7 +15,7 @@ description: Check Editor export workflows, their outcomes and the native presen
 
 Check Editor export workflows, their outcomes and the native presentation of the export feature.
 
-- [Project definition for `Inno.Editor.Exporting.Native.Tests`](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.Exporting.Native.Tests/Inno.Editor.Exporting.Native.Tests.csproj)
-- [`ExportWorkflowTests` source](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.Exporting.Native.Tests/ExportWorkflowTests.cs)
-- [`ExportPresentationTests` source](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.Exporting.Native.Tests/ExportPresentationTests.cs)
+- [Project definition for `Inno.Editor.Exporting.Native.Tests`](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/features/Inno.Editor.Exporting.Native.Tests/Inno.Editor.Exporting.Native.Tests.csproj)
+- [`ExportWorkflowTests` source](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/features/Inno.Editor.Exporting.Native.Tests/ExportWorkflowTests.cs)
+- [`ExportPresentationTests` source](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/features/Inno.Editor.Exporting.Native.Tests/ExportPresentationTests.cs)
 - [Select checks for your engine change](../../validate-change.md)

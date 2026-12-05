@@ -21,7 +21,7 @@ The scheduler tests distinguish the next tick from elapsed-time waits, evaluate 
 
 ## Environment and execution
 
-The project declares the `domain` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/core/Inno.Core.Coroutines.Tests/Inno.Core.Coroutines.Tests.csproj) for package and project references.
+The project declares the `domain` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/core/Inno.Core.Coroutines.Tests/Inno.Core.Coroutines.Tests.csproj) for package and project references.
 
 A focused diagnostic from the engine root is:
 
@@ -37,7 +37,7 @@ These representative methods are preserved from the original reference and check
 
 ### Coroutine Scheduler
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/core/Inno.Core.Coroutines.Tests/CoroutineSchedulerTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/core/Inno.Core.Coroutines.Tests/CoroutineSchedulerTests.cs). Representative entry points:
 
 - `StartCoroutineNullYieldRunsOnNextTick`
 - `WaitForSecondsWaitsByTime`

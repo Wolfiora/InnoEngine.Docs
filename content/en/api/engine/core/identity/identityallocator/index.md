@@ -19,4 +19,4 @@ outdated: false
 aliases: []
 ---
 
-[Register and release an identity object](../../../../../manual/register-identity.md) shows the owner and lifetime sequence. Read the [shared lifecycle and failure contracts](../../../../../architecture/projects/inno-core-identity.md#lifecycle-and-failure-contracts) before using these members.
+Use the allocator owned by the session that registered the object. Its domain qualifies each runtime ID so another session cannot resolve the same integer as that object.

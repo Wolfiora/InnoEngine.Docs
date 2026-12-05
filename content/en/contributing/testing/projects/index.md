@@ -78,9 +78,9 @@ Find verification owners, fixture lifetimes and prerequisites. These are contrib
 
 - [Editor asset history and audio preview tests](inno-editor-features-tests.md)
 - [Editor graph transaction tests](inno-editor-graph-tests.md)
-- [Editor startup and script projection tests](inno-editor-hosting-tests.md)
+- [Editor startup and script projection tests](inno-editor-interactive-tests.md)
 - [Editor viewport and native context tests](inno-editor-imgui-native-tests.md)
-- [Conditional inspection selection tests](inno-editor-inspection-native-tests.md)
+- [Conditional inspection selection tests](inno-editor-inspection-imgui-native-tests.md)
 - [Editor history and navigation tests](inno-editor-interactions-tests.md)
 - [Play Mode behavior tests](inno-editor-playmode-native-tests.md)
 - [Native Editor panel tests](inno-editor-panels-native-tests.md)

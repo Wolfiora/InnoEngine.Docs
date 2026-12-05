@@ -36,6 +36,8 @@ Color construction clamps channels, but byte conversion assumes already normaliz
 
 The Runtime script export declarations select the main math types under `InnoEngine.Mathematics`; the lower-level `SimdMath` helper is an internal implementation detail, not a public API. This CLR inventory is not a script compilation or platform execution certificate.
 
+Construct a `RandomStream` with an explicit seed when a preview or test must reproduce a sequence. Keep the stream with its owner so another session cannot advance it.
+
 ## API reference
 
 Browse the [exact types and member contracts](../../api/engine/core/mathematics/index.md) in the selected CLR surface. Each declaration links to its captured source and preserves its shared constraints.

@@ -92,6 +92,8 @@ static Task RunPreparedShell(
 }
 ```
 
+Use the Shell's text-input request for the window that owns the active text session. The focused surface supplies the caret rectangle; ending that session releases its ownership.
+
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/shell/Inno.Shell/Inno.Shell.csproj) defines the host declarations. Source API extraction does not establish script visibility, native behavior or completed generation retirement.

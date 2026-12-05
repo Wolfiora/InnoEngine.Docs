@@ -48,6 +48,8 @@ A new provider implements the neutral creation boundary and registers a stable I
 
 See [frame snapshots](inno-input.md) and [runtime ownership](inno-input-runtime.md) before implementing a provider. Native translation needs the relevant platform integration evidence in addition to neutral tests.
 
+When an input backend attaches, the event source supplies the connected gamepads. Subsequent connections, disconnections and text-input requests follow the existing session and window owners.
+
 ## API reference
 
 The exact reference includes provider, source, backend and catalog contracts. Registration describes a capability; it does not certify a platform device.

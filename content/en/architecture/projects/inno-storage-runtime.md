@@ -22,7 +22,7 @@ This project binds application storage to a runtime session and tracks every acc
 
 ## Compose the service
 
-`StorageRuntimeFactory` accepts a composition callback that creates a distinct service for each Edit, Play or Player session. A null result fails startup. Duplicate subsystem identities and dependency cycles are rejected by runtime-session composition rather than entering a partially initialized session.
+The standard distribution creates a `StorageRuntime` binding for each session and supplies its storage service. The session retires its binding when it stops. File layout and atomic persistence remain the storage provider's responsibility.
 
 `StorageRuntime` transfers ownership of a disposable backend into the operation lifetime. The default capacity is 128 simultaneous operations and 67,108,864 bytes per write. Both budgets must be positive. They control accepted work and value size, not filesystem quota or platform availability.
 

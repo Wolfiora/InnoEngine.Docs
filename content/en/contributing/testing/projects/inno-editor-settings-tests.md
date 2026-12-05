@@ -24,6 +24,8 @@ outdated: false
 
 `EditorSettingsTests` retains actual Console module discovery, persistent settings, shared history and failure-event assertions. A metadata-only fake would not verify the same behavior.
 
+[ActionCaptureRejectsStaleValuesAndCancellationRestoresTheOwner](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/framework/Inno.Editor.Settings.Tests/EditorSettingsTests.cs) is a source entry point for this suite.
+
 ## Environment and execution
 
 Inspect [the actual plan](../../validate-change.md) for the dependencies this owner selects. Fixtures own their directories and modules. No production visibility or script surface is widened for these tests.

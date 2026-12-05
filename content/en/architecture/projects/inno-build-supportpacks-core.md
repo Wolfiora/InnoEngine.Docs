@@ -59,7 +59,7 @@ static PlayerSupportPackPublisher CreatePublisher(IEnumerable<IPlayerSupportPack
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/022c4917f784020905c41e09c524420e0c22d3d9/build/support/Inno.Build.SupportPacks.Core/Inno.Build.SupportPacks.Core.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/build/support/Inno.Build.SupportPacks.Core/Inno.Build.SupportPacks.Core.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
 
 ## API reference
 

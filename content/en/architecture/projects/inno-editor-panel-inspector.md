@@ -65,7 +65,7 @@ public sealed class TextAssetDrawer : InspectionDrawer<TextAsset>
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/panels/Inno.Editor.Panel.Inspector/Inno.Editor.Panel.Inspector.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/panels/Inno.Editor.Panel.Inspector/Inno.Editor.Panel.Inspector.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
 
 ## API reference
 

@@ -69,8 +69,6 @@ Toolbar models are immutable and contain semantic icons, order, tooltip and acti
 
 ## Handle operations spanning frames
 
-Use `EditorPresentationAction<TTarget, TPresentation>` for confirmation, rename or preview. `Execute` activates it; the view calls `Present` with typed presentation data. The action completes or cancels the operation. It remains an ordinary action, not a global rename service.
-
-When selection changes, the old target's active presentation loses its view. The default `OnPresentationLost` cancels. An override can validate and complete a temporary value; returning while still active causes cancellation so invisible input does not remain active indefinitely. Execution/presentation failures attempt cancellation, and cancellation failures are reported independently.
+Dispatch the registered action with its typed arguments. When execution returns a running result, retain its operation ID and query the operation until it completes or fails. Route cancellation through the operation's owner. A view closing or losing focus must release any input or presentation resources it owns.
 
 Asset opening follows this same path: File Browser identifies a source entry and delegates a stable semantic action such as `editor/open` to its asset owner. Double-click and the menu therefore share execution. Add an asset-specific contribution rather than another renderer type switch.

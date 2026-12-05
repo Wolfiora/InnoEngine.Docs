@@ -21,7 +21,7 @@ Unload barriers complete only after every probe completes and retain terminal fa
 
 ## Environment and execution
 
-The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/extensibility/Inno.Extensibility.Reload.Tests/Inno.Extensibility.Reload.Tests.csproj) for package and project references.
+The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/extensibility/Inno.Extensibility.Reload.Tests/Inno.Extensibility.Reload.Tests.csproj) for package and project references.
 
 A focused diagnostic from the engine root is:
 
@@ -37,14 +37,14 @@ These representative methods are preserved from the original reference and check
 
 ### Assembly Unload Barrier
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/extensibility/Inno.Extensibility.Reload.Tests/AssemblyUnloadBarrierTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/extensibility/Inno.Extensibility.Reload.Tests/AssemblyUnloadBarrierTests.cs). Representative entry points:
 
 - `AdvanceCompletesOnlyAfterEveryProbeCompletes`
 - `AdvanceRetainsFaultAndRejectsEveryLaterSuccessAttempt`
 
 ### Generation Coordinator
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/extensibility/Inno.Extensibility.Reload.Tests/GenerationCoordinatorTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/extensibility/Inno.Extensibility.Reload.Tests/GenerationCoordinatorTests.cs). Representative entry points:
 
 - `CommitDoesNotReopenAdmissionUntilAllRetirementsComplete`
 - `FailedApplyRollsBackStructureBeforePublicationAndThenRestoresValues`

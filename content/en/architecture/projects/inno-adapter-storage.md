@@ -40,6 +40,8 @@ The [filesystem provider](../../backends/projects/inno-adapter-storage-filesyste
 
 Read [save and load application data](../../manual/storage/save-data.md) for service consumption and [runtime storage ownership](inno-storage-runtime.md) before transferring a backend.
 
+Use `TransientApplicationStorage` when the session needs an isolated store that it can discard on disposal. Supply file storage when a later session must recover the saved value.
+
 ## API reference
 
 The exact reference describes IDs, provider extension points, catalog validation and factory contracts.

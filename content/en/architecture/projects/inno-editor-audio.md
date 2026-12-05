@@ -55,7 +55,7 @@ static AudioVoiceHandle Preview(
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/features/Inno.Editor.Audio/Inno.Editor.Audio.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/features/Inno.Editor.Audio/Inno.Editor.Audio.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
 
 ## API reference
 

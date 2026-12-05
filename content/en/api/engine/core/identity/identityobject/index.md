@@ -19,4 +19,4 @@ outdated: false
 aliases: []
 ---
 
-[Register and release an identity object](../../../../../manual/register-identity.md) shows the owner and lifetime sequence. Read the [shared lifecycle and failure contracts](../../../../../architecture/projects/inno-core-identity.md#lifecycle-and-failure-contracts) before using these members.
+A derived object receives a persistent GUID at construction. Its `identity` property reflects registration and release through the owning allocator.

@@ -21,7 +21,7 @@ The suite checks both assembly classification dimensions and rejects missing met
 
 ## Environment and execution
 
-The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/extensibility/Inno.Extensibility.Types.Tests/Inno.Extensibility.Types.Tests.csproj) for package and project references.
+The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/extensibility/Inno.Extensibility.Types.Tests/Inno.Extensibility.Types.Tests.csproj) for package and project references.
 
 A focused diagnostic from the engine root is:
 
@@ -37,21 +37,21 @@ These representative methods are preserved from the original reference and check
 
 ### Assembly Extensions
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/extensibility/Inno.Extensibility.Types.Tests/AssemblyExtensionsTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/extensibility/Inno.Extensibility.Types.Tests/AssemblyExtensionsTests.cs). Representative entry points:
 
 - `AssemblyClassificationReadsBothMetadataDimensions`
 - `MissingClassificationIsRejected`
 
 ### Registry Retirement
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/extensibility/Inno.Extensibility.Types.Tests/RegistryRetirementTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/extensibility/Inno.Extensibility.Types.Tests/RegistryRetirementTests.cs). Representative entry points:
 
 - `PendingBatchDoesNotRepeatCompletedResourcesOrReleaseLowerDependenciesEarly`
 - `DeadlineFailureRetainsDependenciesAndPermanentlyRejectsFurtherRetirement`
 
 ### Type Cache
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/extensibility/Inno.Extensibility.Types.Tests/TypeCacheTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/extensibility/Inno.Extensibility.Types.Tests/TypeCacheTests.cs). Representative entry points:
 
 - `CandidateConstructionRollbackReleasesAllNewResourcesAndKeepsLastGood`
 - `CandidateRollbackCleanupFailureFaultsGateAfterEveryResourceIsAttempted`

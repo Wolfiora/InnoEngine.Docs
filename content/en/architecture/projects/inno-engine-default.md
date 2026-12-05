@@ -42,6 +42,8 @@ The incremental generator is an Analyzer with `ReferenceOutputAssembly=false`, n
 
 Duplicate IDs, invalid owner lifetimes, missing required dependencies and cycles reject startup. This policy does not install or activate arbitrary gameplay plugins, expose concrete adapters through host APIs or create a global service locator.
 
+The standard distribution builds a separate subsystem binding list for each session. Input receives the session's identity allocator and event dispatcher; UI uses the selected input and presentation services.
+
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/default/Inno.Engine.Default/Inno.Engine.Default.csproj) defines the host declarations. Source API extraction does not establish script visibility, native behavior or completed generation retirement.

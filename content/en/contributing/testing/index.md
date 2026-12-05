@@ -46,7 +46,7 @@ When writing a new case, start with [reusable test support and fixtures](support
 
 - [Graph transactions](projects/inno-editor-graph-tests.md): managed document history and Missing recovery.
 - [History and navigation](projects/inno-editor-interactions-tests.md): managed undo/redo and pointer capture.
-- [Conditional inspection](projects/inno-editor-inspection-native-tests.md): predicate selection and ambiguity.
+- [Conditional inspection](projects/inno-editor-inspection-imgui-native-tests.md): predicate selection and ambiguity.
 - [Editor runtime](projects/inno-editor-core-tests.md): Workbench lifecycle, commands, selection and panel retirement.
 - [Graph canvas](projects/inno-editor-graph-imgui-tests.md): projection, hit testing, selection and port geometry.
 - [Editor settings](projects/inno-editor-settings-tests.md): Console discovery, persistent settings and shared history.
@@ -54,7 +54,7 @@ When writing a new case, start with [reusable test support and fixtures](support
 - [Play Mode](projects/inno-editor-playmode-native-tests.md): compilation transitions, game input and retained diagnostics.
 - [Native panels](projects/inno-editor-panels-native-tests.md): Console card layout and popup placement.
 - [Asset history and audio preview](projects/inno-editor-features-tests.md): file undo/redo and independent Edit/Play lifetimes.
-- [Startup and script projection](projects/inno-editor-hosting-tests.md): early rejection and the actual product API surfaces.
+- [Startup and script projection](projects/inno-editor-interactive-tests.md): early rejection and the actual product API surfaces.
 - [Scripting and authoring](projects/inno-editor-scripting-tests.md): Inspector, viewport and Shader Editor workflows.
 
 Managed domain success does not stand in for native presentation or scale evidence. Each page states the relevant distinction.

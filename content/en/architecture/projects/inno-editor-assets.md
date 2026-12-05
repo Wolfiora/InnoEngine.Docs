@@ -29,7 +29,7 @@ Reusable source asset drafts, creation templates, file edits and operation-scope
 
 ## Keep editing and saving distinct
 
-Replace/ReplaceMany records a sample immediately. Continuous gestures share a transaction/merge key; Commit ends a gesture without saving, and Cancel uses the same History rollback. Multi-document History is not cross-file crash-atomic saving. Canonical reference assets remain read-only, and detached values are callback-scoped.
+The owning feature dispatches a batch of versioned assignments through its edit action. Continuous gestures share a transaction/merge key; Commit ends a gesture without saving, and Cancel uses the same History rollback. Multi-document History is not cross-file crash-atomic saving. Canonical reference assets remain read-only, and detached values are callback-scoped.
 
 Save/Revert/dirty close belong to the shared document service. Save publishes source atomically and later import may still fail visibly. Recovery preserves source identity, baseline and draft; conflicting external edits refuse overwrite. Installed assets remain read-only. Batch file edits prevalidate the normalized selection and compensate failures. Sample progress and cancellation identify one live operation.
 
@@ -44,16 +44,17 @@ using Inno.Editor.Assets;
 
 public static class Example0
 {
-    static void ReplaceEditedDraft<T>(
+    static AssetDraftAssignment PrepareEdit<T>(
         AssetDraftDocuments<T> documents,
         AssetPath path,
         Action<T> editDetachedDraft
     ) where T : AssetObject
     {
         var id = documents.Open(path);
+        Guid revision = documents.GetDraft(id).revision;
         T draft = documents.Read(id);
         editDetachedDraft(draft);
-        documents.Replace(id, draft);
+        return documents.CaptureAssignment(id, draft, revision);
     }
 }
 ```
@@ -64,7 +65,7 @@ public static class Example0
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/features/Inno.Editor.Assets/Inno.Editor.Assets.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/features/Inno.Editor.Assets/Inno.Editor.Assets.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
 
 ## API reference
 

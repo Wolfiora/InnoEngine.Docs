@@ -59,6 +59,8 @@ static IPresentationContext CreateOwnedPresentation(
 }
 ```
 
+Use `PresentationViewportInput` to describe the displayed image. Its origin and size are in window-local logical pixels; its focused and hovered flags describe that image after presentation.
+
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/adapters/presentation/Inno.Adapter.Presentation/Inno.Adapter.Presentation.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.

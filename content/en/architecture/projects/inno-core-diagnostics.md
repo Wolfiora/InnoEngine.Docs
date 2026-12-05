@@ -46,6 +46,8 @@ Use diagnostics for persistent current conditions and [Logging](inno-core-loggin
 
 [Browse exact diagnostic, producer and sink declarations](../../api/engine/core/diagnostics/index.md).
 
+Preserve the diagnostic origin when forwarding a record. The captured origin can identify the producer even when its live project or script generation has retired.
+
 ## Logical script references
 
 The compiler-selected script declarations are separate from this project's host CLR surface. Read the script calling guide and the associated module contracts before using a projected member.

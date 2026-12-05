@@ -95,7 +95,7 @@ Understand engine, Editor, Build and tooling responsibilities. Start with a Manu
 - [Inno.Editor.Exporting](inno-editor-exporting.md)
 - [Inno.Editor.Graph.ImGui](inno-editor-graph-imgui.md)
 - [Inno.Editor.Graph](inno-editor-graph.md)
-- [Inno.Editor.Hosting](inno-editor-hosting.md)
+- [Inno.Editor.Hosting](inno-editor-interactive.md)
 - [Inno.Editor.ImGui](inno-editor-imgui.md)
 - [Inno.Editor.Inspection](inno-editor-inspection.md)
 - [Inno.Editor.Interactions](inno-editor-interactions.md)

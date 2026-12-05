@@ -36,7 +36,7 @@ Reload uses the common reference-recovery transaction and validates complete gra
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/framework/Inno.Editor.Graph/Inno.Editor.Graph.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/framework/Inno.Editor.Graph/Inno.Editor.Graph.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
 
 ## API reference
 

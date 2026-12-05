@@ -21,7 +21,7 @@ The suite rejects nonportable keys while preserving exact case and source names.
 
 ## Environment and execution
 
-The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/content/Inno.Content.Tests/Inno.Content.Tests.csproj) for package and project references.
+The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/deployment/Inno.Content.Tests/Inno.Content.Tests.csproj) for package and project references.
 
 A focused diagnostic from the engine root is:
 
@@ -37,20 +37,20 @@ These representative methods are preserved from the original reference and check
 
 ### Content Key
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/content/Inno.Content.Tests/ContentKeyTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/deployment/Inno.Content.Tests/ContentKeyTests.cs). Representative entry points:
 
 - `NonportableKeysAreRejected`
 - `ExactCaseAndSourceNamesRemainSignificant`
 
 ### Content Pack Index
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/content/Inno.Content.Tests/ContentPackIndexTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/deployment/Inno.Content.Tests/ContentPackIndexTests.cs). Representative entry points:
 
 - `IndexCopiesSortsAndRejectsCollisionsAndFileDirectoryConflicts`
 
 ### Pack Content Store
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/content/Inno.Content.Tests/PackContentStoreTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/deployment/Inno.Content.Tests/PackContentStoreTests.cs). Representative entry points:
 
 - `IndependentReadersRetainPackAfterStoreAndLeaseClose`
 - `MalformedPacksAreRejectedAndTheirInputIsDisposed`

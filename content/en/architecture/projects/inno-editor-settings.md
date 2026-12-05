@@ -56,6 +56,8 @@ Candidate settings/drawers are constructed under TypeRegistry ownership and vali
 
 Do not statically retain generation-specific setting objects or subscribe without an owner. Changing a path requires migrating its current callers/data in the approved change rather than retaining an indefinite alias. Export dialogs borrow copied Build defaults as temporary drafts, not another persisted store.
 
+Dispatch `settings/apply-editor` for an Editor preference and `settings/apply-project` for project settings. The owning action records the result in shared history.
+
 ## API reference
 
 The source reference covers definitions, paths, staging objects, editor stores and Project drawer contracts. Script-facing namespaces and erasure/export rules are checked independently from the CLR surface.

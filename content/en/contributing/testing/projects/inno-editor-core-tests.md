@@ -24,6 +24,8 @@ outdated: false
 
 Editor runtime fixtures exercise discovery, commands, selection, panel retirement, failure compensation and state restoration. Graph canvas geometry belongs to [Graph canvas tests](inno-editor-graph-imgui-tests.md), asset history to [Editor feature tests](inno-editor-features-tests.md) and settings to [Editor settings tests](inno-editor-settings-tests.md).
 
+[MissingProjectDocumentReceivesOnlyTheStandardLayout](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/framework/Inno.Editor.Core.Tests/EditorLayoutInitializationTests.cs) is a source entry point for this suite.
+
 ## Environment and execution
 
 The project declares the contract layer but consumes the development product's native inputs. Inspect [the actual plan](../../validate-change.md) rather than interpreting a layer label as proof of native independence. Test filtering cannot remove a build dependency.
