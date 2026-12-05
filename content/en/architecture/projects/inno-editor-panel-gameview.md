@@ -6,8 +6,9 @@ title: Inno.Editor.Panel.GameView
 kind: project
 owners:
 - Inno.Editor.Panel.GameView
-sourceFingerprint: ea1c97ddc323558224fea34d0a8fcdfae3a0be02e9fab26eb18a6ab710f9bdcc
+sourceFingerprint: 38cc7fa9435c68e726029b659ee4954bc79133cfb33ee242ac6047c775a3fb39
 contracts: []
+outdatedFor: bc64f8ea0c1fa502271a2189b0ae6c202de7d5a026a4e680474e0a1353922ffb
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

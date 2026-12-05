@@ -78,6 +78,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [IAudioBlockProcessorDevice](iaudioblockprocessordevice/index.md) | Admits external sample processing on devices that provide buffered mixer output. |
 | [IAudioClipSource](iaudioclipsource/index.md) | Supplies immutable encoded audio independently of any backend&#39;s input layout. |
 | [IAudioDevice](iaudiodevice/index.md) | Owns one replaceable audio backend generation and all device-side audio objects. |
+| [IAudioOfflineRenderer](iaudioofflinerenderer/index.md) | Renders interleaved samples from an audio device configured without hardware output. |
 | [IAudioService](iaudioservice/index.md) | Provides backend-neutral audio playback, caching, mixer, and device-state services. |
 | [IAudioStreamClipDevice](iaudiostreamclipdevice/index.md) | Accepts independent decoder cursors for incremental playback. |
 | [SerializedAudioExtensionState](serializedaudioextensionstate/index.md) | Stores reload-safe configuration for one mixer or feature extension generation. |

@@ -6,7 +6,7 @@ title: Inno.Runtime
 kind: project
 owners:
 - Inno.Runtime
-sourceFingerprint: da88642dbad81403c69fa3aae5ddfcc8b69937c2b1a8ef1a581d780f8c9a45fb
+sourceFingerprint: b772897963f945a7cdcec74bf98d8303be8ce6ca9ea0e586b0ef87759061be64
 contracts: []
 outdatedFor: efd45227f69e3bf746b23aa673d2a365307ef9cfddeffb0a5b513b5962efb2a9
 

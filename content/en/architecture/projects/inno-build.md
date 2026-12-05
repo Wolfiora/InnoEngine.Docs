@@ -6,9 +6,9 @@ title: Inno.Build
 kind: project
 owners:
 - Inno.Build
-sourceFingerprint: 0156df6506662cba557ab92b335b9c7850f66fccbbfdd1808f08dcbb2b8b7704
+sourceFingerprint: 6d4e0a72b66c78d434143d50dcf1d87896d08bbda94f49d9482c755582fec304
 contracts: []
-outdatedFor: c72a4a1c33cc3e8fdf637cfa368c7d6d3fa782dfe86121fc2cc430e434076247
+outdatedFor: bea576aa3ea475e8a3c13158e1d07fc44743b9ad48f0f7735fea73a6d6fc3791
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

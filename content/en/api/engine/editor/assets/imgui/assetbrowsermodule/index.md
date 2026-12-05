@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Assets.ImGui
 apiSurface: source-clr
-sourceFingerprint: 04982a54a24fc30ad31f6c361ca843c956e68ed47c592ecfaa618999861de18b
+sourceFingerprint: 3a4fb6fcb7578dd1af2d47145c88f43a8b465aa45a22bd1b13e6de2f7eb200bc
 contracts:
 - project.inno-editor-assets-imgui
 

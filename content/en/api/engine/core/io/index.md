@@ -15,7 +15,9 @@ Find types in this project category. Each type links to its exact declarations a
 | --- | --- |
 | [AtomicDirectory](atomicdirectory/index.md) | Provides rollback-safe installation of complete directory trees. |
 | [AtomicFile](atomicfile/index.md) | Provides durable same-directory file replacement without exposing partial destination content. |
+| [AtomicFilePublication](atomicfilepublication/index.md) | Owns one flushed file candidate until atomic installation or disposal. |
 | [CoordinatedFileLease](coordinatedfilelease/index.md) | Holds a persistent owner gate throughout waiting for and using a retireable leaf lease. |
+| [CurrentUserDirectory](currentuserdirectory/index.md) | Creates or restricts a dedicated directory to the current operating-system user. |
 | [DirectoryCleanupException](directorycleanupexception/index.md) | Reports backup cleanup failure after a complete directory installation has already committed. The installed tree remains authoritative and must not be treated as a failed installation. |
 | [FileByteDocumentStore](filebytedocumentstore/index.md) | Stores one file document with atomic replacement using the common filesystem boundary. |
 | [FileLease](filelease/index.md) | Owns shared reading or exclusive writing rights coordinated by independent processes. |

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 765790a08d4a899a1a5e99c34e5fdd90b05942d71c83c803d6fb1b976decde3f
+sourceFingerprint: d8c869873ec134161b4deded4906b690379fd97d6692b71d14066fd2c56ac89f
 apiScope: Editor
 contracts: []
 
@@ -20,3 +20,7 @@ outdated: false
 ## Parameters
 
 **Parameter `context`:** The context that supplies state and services for this operation.
+
+## Returns
+
+The operation outcome and any produced identities.

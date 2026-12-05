@@ -1,21 +1,18 @@
 ---
 # Generated metadata. Maintained by API synchronization tooling.
-uid: api.inno.editor.inspection.editor-script.c2cc3b4f190e9835
-symbol: scripting:Inno.Editor.Inspection:T:InnoEditor.Inspection.SerializedPropertyRenderer
+uid: api.fac767690e4984c63c8a66f861ac66c3f2db96e488b6e1748db7e13bd08a4129
+symbol: scripting:Inno.Editor.Inspection.ImGui:T:InnoEditor.Inspection.ImGui.SerializedPropertyRenderer
 title: SerializedPropertyRenderer
 kind: api
 owners:
-- Inno.Editor.Inspection
+- Inno.Editor.Inspection.ImGui
 apiSurface: editor-script
-sourceFingerprint: 7258a53e4b87b29518d37f0c09a51af189bc915256ea9881164c297e5edc51b6
+sourceFingerprint: 9acd9ca70c68440613c929e1e0a65ff7401a48889fbf980a8daead0b3846356a
 apiScope: Editor
-contracts:
-- manual.scripting.use-script-api
-- project.inno-editor-inspection
+contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: xml
 description: null
 outdated: false
-aliases: []
 ---

@@ -6,8 +6,9 @@ title: Inno.Editor.Workbench
 kind: project
 owners:
 - Inno.Editor.Workbench
-sourceFingerprint: 91f1378ba2fe9c412bc222e075e000e86f57934a67652ef16cacbb6cfe56b909
+sourceFingerprint: 44cb9371a33a2100ac441dc7a36fd2c2eb8b945abd0e3b18a8a7fe67e7d15420
 contracts: []
+outdatedFor: ba53ed2dd38eaec32ac871b730ae68321c975f39ddc516ce13c27a0a36bab28b
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

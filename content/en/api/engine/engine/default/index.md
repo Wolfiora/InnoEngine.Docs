@@ -13,6 +13,6 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
-| [DefaultEngine](defaultengine/index.md) | Provides build-generated default engine assembly, independent of Editor and Player loop implementations. |
+| [DefaultEngine](defaultengine/index.md) | Provides explicit default product composition, independent of Editor and Player loop implementations. |
 | [EngineSessionComposition](enginesessioncomposition/index.md) | Supplies strongly typed product-owned inputs to the default engine composition without exposing concrete backends. |
 

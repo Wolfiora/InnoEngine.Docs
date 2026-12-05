@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: da0917f3b8f3ec1c7a3254cb7ac1c191fd19a115cbd0c895e78a9738628e1f6c
+sourceFingerprint: 51eba0ad185024ec79845d61a4289490d3fddd5151584bb164bbc689aa6f48e1
 apiScope: Editor
 contracts: []
 
@@ -23,4 +23,4 @@ outdated: false
 
 ## Returns
 
-The current presentation and availability state.
+The current execution availability and its explicit refusal reason.

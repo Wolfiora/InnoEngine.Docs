@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.IO
 apiSurface: source-clr
-sourceFingerprint: 83eeb9a624fd9926fd35a5eb3344b53d10d9a6e90101f4b73d2b0e5eb967617f
+sourceFingerprint: 7e697475346a0aef249e0c8b3d8ed7e4fbbcefa300659a3da5e28a7b6f20423d
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,6 +26,8 @@ outdated: false
 
 ## Exceptions
 
-**Exception `T:System.IO.IOException`:** Publication or cleanup fails, the destination already exists in create-only mode, or the filesystem cannot atomically publish a complete file. No copy fallback exposes partial content.
+**Exception `T:System.ArgumentException`:** The destination path is invalid or does not lexically name a file.
+
+**Exception `T:System.IO.IOException`:** Staging, publication, or cleanup fails, the destination is an existing directory or already exists in create-only mode, or the filesystem cannot atomically publish a complete file. No copy fallback exposes partial content.
 
 **Exception `T:System.PlatformNotSupportedException`:** The host does not provide an atomic create-only filesystem primitive.

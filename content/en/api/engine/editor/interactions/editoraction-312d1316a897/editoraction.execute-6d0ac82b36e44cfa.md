@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: a647251da2ad22bdff6bd2cddff2a9e9fc2244efd21a8ccca60a1c458db08663
+sourceFingerprint: dbfc9085c48ce99fc525e339003839432299d4faf3768f0af615008f7ea2f1a0
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -19,3 +19,7 @@ outdated: false
 ## Parameters
 
 **Parameter `context`:** The contextual request containing the typed target.
+
+## Returns
+
+The operation outcome and any produced identities.

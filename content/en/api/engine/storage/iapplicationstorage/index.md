@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Storage
 apiSurface: source-clr
-sourceFingerprint: bbc0f8073377793efda1930bb6e67d8ce9b2985ff413c2a25d11667d3be53617
+sourceFingerprint: 297bcca38d11e1fa6415f3c42719059ec018ac8b4a855e4119388dca9ea10b2c
 contracts:
 - project.inno-storage#operation-and-ownership-contract
 
@@ -17,3 +17,7 @@ description: null
 outdated: false
 aliases: []
 ---
+
+## Remarks
+
+The product selects the sandbox's retention policy. Normal game sessions use persistent storage; isolated temporary sessions may use an independent sandbox discarded at session retirement.

@@ -26,5 +26,6 @@ Find types in this project category. Each type links to its exact declarations a
 | [ScriptCompilerOptions](scriptcompileroptions/index.md) | Identifies the project and derived-cache locations used by one script compiler. |
 | [ScriptDiagnostic](scriptdiagnostic/index.md) | Represents one source-oriented script compilation diagnostic. |
 | [ScriptModuleDeployment](scriptmoduledeployment/index.md) | Describes the immutable assembly artifacts and dependency topology of one compiled script module. The receiving host chooses how these artifacts enter its module catalog. |
+| [ScriptRuntimeDeploymentInputs](scriptruntimedeploymentinputs/index.md) | Identifies the verified runtime references and registration generators selected by the owning product. |
 | [ScriptSourceAsset](scriptsourceasset/index.md) | Describes an imported C# source snapshot and its parse diagnostics. |
 

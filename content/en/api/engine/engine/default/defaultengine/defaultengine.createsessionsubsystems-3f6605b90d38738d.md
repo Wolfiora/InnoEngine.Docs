@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Engine.Default
 apiSurface: source-clr
-sourceFingerprint: 7e79a27c0fce26cf50be04ea5cdb59cf61b600be92cb8d8bebdf434457196624
+sourceFingerprint: 1f52141d21c76dcdde1a869749f80aefd18f5c29fb1be45d72fbbec3ac72e29a
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,8 +18,8 @@ outdated: false
 
 ## Parameters
 
-**Parameter `context`:** The strongly typed composition inputs borrowed during factory creation.
+**Parameter `context`:** The strongly typed composition inputs borrowed during composition.
 
 ## Returns
 
-A frozen deterministic factory list; the receiving RuntimeSession owns the created subsystems.
+The bindings whose instances the receiving session owns.

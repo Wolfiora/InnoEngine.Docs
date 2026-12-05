@@ -31,6 +31,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [GameRuntimeManifest](gameruntimemanifest/index.md) | Stores the immutable startup contract consumed by a deployed game Player. |
 | [GameRuntimeModule](gameruntimemodule/index.md) | Describes one dependency-ordered managed module in a frozen Player generation. |
 | [GameRuntimePlugin](gameruntimeplugin/index.md) | Stores one Plugin&#39;s runtime-only project setting contribution. |
+| [Random](random/index.md) | Provides Unity-style pseudo-random values from the stream of the runtime session bound to the current execution context. |
 | [RuntimeContentCatalog](runtimecontentcatalog/index.md) | Describes the single immutable content pack deployed with a Player build. |
 | [RuntimeJobExecutionMode](runtimejobexecutionmode/index.md) | Selects how one runtime session executes its frame jobs. |
 | [RuntimeManifestEnvelope](runtimemanifestenvelope/index.md) | Frames the serialized runtime manifest with the application identity required before engine startup. |
@@ -39,6 +40,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [RuntimeSessionOptions](runtimesessionoptions/index.md) | Defines storage, scheduling, and timing policy for one runtime session. |
 | [RuntimeSubsystemPipeline](runtimesubsystempipeline/index.md) | Owns the dependency-ordered runtime subsystem generation for one Host or Session scope. |
 | [SessionCoroutines](sessioncoroutines/index.md) | Runs owner-bound routines in the current session and script generation. |
+| [SessionSnapshots](sessionsnapshots/index.md) | Encodes neutral save-state models and decodes candidates through the current session&#39;s serialization and asset owners. |
 | [StaticAssemblyCatalogSource](staticassemblycatalogsource/index.md) | Supplies an explicit linked host closure without runtime assembly probing or dynamic loading. |
 | [StaticModuleSource](staticmodulesource/index.md) | Contributes statically linked module code to the same catalog transactions used by authoring hosts. |
 | [StaticTypeCatalogSource](statictypecatalogsource/index.md) | Resolves type metadata and factories from linked registrations without runtime type discovery. |

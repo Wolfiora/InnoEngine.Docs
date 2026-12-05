@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 80f2755d1a4306629536cfd048743624a47acbe0c3086f422761b3af37ccbe6c
+sourceFingerprint: dbdf7114bfea9f73ab781426ff18b2ed1b10e25eaaedee0cbe5edaab94b3d85d
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,4 +22,4 @@ outdated: false
 
 ## Returns
 
-The current presentation and availability state.
+The current execution availability and its explicit refusal reason.

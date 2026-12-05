@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 6efddbaf139d6f125806871ada5a426070347d278b619c77a9b1478e88ca54d9
+sourceFingerprint: 9f93b1e3e08ca371675381398f103f2c76b6ccf38cbfc85155c15301e673eaa0
 apiScope: Editor
 contracts: []
 
@@ -19,4 +19,4 @@ outdated: false
 
 ## Exceptions
 
-**Exception `T:System.InvalidOperationException`:** The gesture is finished or a nested transaction remains active.
+**Exception `T:System.InvalidOperationException`:** The gesture has ended, retired, or cannot currently commit; a blocked operation retains ownership.

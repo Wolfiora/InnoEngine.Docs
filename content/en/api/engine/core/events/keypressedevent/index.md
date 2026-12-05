@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Events
 apiSurface: source-clr
-sourceFingerprint: 941854e458792c785d15a2a37d1d0b72dc17200affebc83366e63f0d20e0d232
+sourceFingerprint: eafcac10afd70cf00b453ae9d0aaa362baa76d336121e1a139fc4ea61dab2601
 contracts:
 - project.inno-core-events#dispatch-and-lifetime-contract
 
@@ -27,3 +27,5 @@ aliases: []
 **Parameter `modifiers`:** The modifiers used to initialize this instance.
 
 **Parameter `repeat`:** The repeat used to initialize this instance.
+
+**Parameter `isTextInput`:** Whether this key belongs to input-method composition and must not activate gameplay or shortcuts.

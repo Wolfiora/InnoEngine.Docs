@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 00caf57a5827a801cc56fe9210ae4afac7dfe9518dfb6fd8defac61c663d12dc
+sourceFingerprint: ce3d7ca35647dc5ce01698a3dd7f1ba77c3a8c132c1cd8f8fe7eb13f7794f1b6
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,8 +18,4 @@ outdated: false
 
 ## Returns
 
-The rollback outcome; a state-preserving failure keeps this gesture active for retry.
-
-## Exceptions
-
-**Exception `T:System.InvalidOperationException`:** The gesture is finished or a nested transaction remains active.
+The rollback outcome, including an explicit unavailable result for an already retired operation.

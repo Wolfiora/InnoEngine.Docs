@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 9b793dead66b4f9d2f7fb932e8d0b314e009198e506599260aa8eca288c930f9
+sourceFingerprint: cf6bfafba0388e6d2cc78b9668cb4f803768ff694b1a71aff028ad45f0a06eff
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -16,6 +16,6 @@ description: null
 outdated: false
 ---
 
-## Exceptions
+## Remarks
 
-**Exception `T:System.InvalidOperationException`:** Rollback is blocked or a nested transaction remains active.
+A retirement barrier retains the client for retry. Repeated successful disposal is harmless.

@@ -20,7 +20,7 @@ Browse public C# contracts from src/ and build/ by their owning project. All oth
 | [Build](build/index.md) | Browse Build contracts from Inno.Build, Inno.Build.Bindings, Inno.Build.Cli, Inno.Build.Composition and related projects. |
 | [Content](content/index.md) | Verified deployment packs, portable content identities and independent read leases. |
 | [Core](core/index.md) | Browse Core contracts from Inno.Core.Collections, Inno.Core.Coroutines, Inno.Core.Diagnostics, Inno.Core.Events and related projects. |
-| [Editor](editor/index.md) | Browse Editor contracts from Inno.Editor.Annotations, Inno.Editor.Assets, Inno.Editor.Assets.ImGui, Inno.Editor.Audio and related projects. |
+| [Editor](editor/index.md) | Browse Editor contracts from Inno.Editor.Annotations, Inno.Editor.Application, Inno.Editor.Assets, Inno.Editor.Assets.ImGui and related projects. |
 | [Engine](engine/index.md) | Default subsystem composition without a global service locator or duplicated product lists. |
 | [Extensibility](extensibility/index.md) | Browse Extensibility contracts from Inno.Extensibility.Catalogs, Inno.Extensibility.Modules, Inno.Extensibility.Reload, Inno.Extensibility.Types. |
 | [Input](input/index.md) | Browse Input contracts from Inno.Input, Inno.Input.Runtime. |

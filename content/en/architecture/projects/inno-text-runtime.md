@@ -6,8 +6,9 @@ title: Inno.Text.Runtime
 kind: project
 owners:
 - Inno.Text.Runtime
-sourceFingerprint: b4a7c9d9750f02058064b217f95d9b7b3d06850e4a3eb3577b4420430317b76c
+sourceFingerprint: 4d80c1401661732d1111d6b91ea9df4b2a7287ae2fafdf9c295206208297206b
 contracts: []
+outdatedFor: b34fe9cb2bc87c9ba43f2fe8455062f7d3aa76e91fe6212566c328af7bc383c4
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

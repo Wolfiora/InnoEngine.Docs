@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 2f0533c54239bb4710abcd4a7976fcdc57da40dc773e06ee2b7b3aefa049a1e9
+sourceFingerprint: 26af067d098bb95e618c6780949e87c03b4971d902c2672ea98a1239dddd9a9c
 apiScope: Editor
 contracts: []
 
@@ -25,7 +25,7 @@ outdated: false
 
 ## Returns
 
-The current action state.
+Whether the action can execute and the explicit refusal reason shared with automation clients.
 
 ## Exceptions
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: source-clr
-sourceFingerprint: 97477164287426555b6bb7e7b8d3322fb1f2e98a3636f22e19b5c4fef321faa7
+sourceFingerprint: fa50b9c13c6fec740adf3fec1c50f440738faac7ccd029daf00cf2ede6213bfb
 contracts:
 - project.inno-rendering-runtime
 

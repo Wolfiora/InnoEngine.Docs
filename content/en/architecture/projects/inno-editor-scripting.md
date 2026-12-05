@@ -6,8 +6,9 @@ title: Inno.Editor.Scripting
 kind: project
 owners:
 - Inno.Editor.Scripting
-sourceFingerprint: 1aec0de1db38231c301b5078951f0eb300073ecd1517529271148754626c601d
+sourceFingerprint: c235bc1f2a9b7c0ea011bec5043e7e07f7615658567bb299f1e1f7c032719bcc
 contracts: []
+outdatedFor: ef801a0ed3b7785f4c3421933804a5d688a1db960325ea69395cbdef9f93d127
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

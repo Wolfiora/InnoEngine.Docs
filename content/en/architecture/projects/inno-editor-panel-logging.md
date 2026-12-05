@@ -6,10 +6,11 @@ title: Inno.Editor.Panel.Logging
 kind: project
 owners:
 - Inno.Editor.Panel.Logging
-sourceFingerprint: ec862487fc0ede1ad9c535c83807310465252f1d1d0780a280ff7686aa6bf700
+sourceFingerprint: 57fda6cd05de8c392bf1caaa4e663a99436668e02ef9c1e395c63e570de55af8
 contracts:
 - manual.editor.console
 - architecture.ownership
+outdatedFor: 38789545c74b4036777280065ca8a72d10cbfd0f216803d59fbd6103a0821495
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

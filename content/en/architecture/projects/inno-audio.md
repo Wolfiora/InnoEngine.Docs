@@ -6,7 +6,7 @@ title: Inno.Audio
 kind: project
 owners:
 - Inno.Audio
-sourceFingerprint: 774c469ec4bda96956d15f0730271938af1d2d8f664a6ec1196715d6e2a4b8a6
+sourceFingerprint: a540c9c9a808c491493b14b6b75a5195c40ce026e7fc2bd18d2898996d81cf6d
 contracts:
 - architecture.audio-lifetime#ownership-and-generation-contract
 outdatedFor: e21c9e6937412d30e8d21bd3eac4f54292f9a88b66dd2374a0d724a047c5b587

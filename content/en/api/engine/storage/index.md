@@ -19,7 +19,7 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
-| [IApplicationStorage](iapplicationstorage/index.md) | Provides asynchronous atomic access to one application-specific persistent sandbox. |
+| [IApplicationStorage](iapplicationstorage/index.md) | Provides asynchronous atomic access to one application-specific sandbox. |
 | [Storage](storage/index.md) | Provides script-friendly access to the current application storage sandbox. |
 | [StorageExecutionContext](storageexecutioncontext/index.md) | Binds application storage to the current asynchronous execution context. |
 | [StorageKey](storagekey/index.md) | Identifies one sandbox-relative application storage value. |

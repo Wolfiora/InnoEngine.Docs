@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 2fec1dc6a33c0428f1af434a3c2d0c4aeb1ff45181ddcdeb9e56a4323f18cb3a
+sourceFingerprint: 509cb836edb0eab046258045eadf1f2814ac89012a88980db666a6469455c518
 apiScope: Editor
 contracts: []
 
@@ -19,7 +19,7 @@ outdated: false
 
 ## Parameters
 
-**Parameter `area`:** The exact focused area that accepts the shortcut, or an empty string for any area.
+**Parameter `action`:** Stable action ID to invoke; the annotated presentation type does not implement the action.
 
 **Parameter `key`:** The non-modifier key that triggers the action.
 
