@@ -23,4 +23,4 @@ The suite requests the `editor` native product for the selected target and confi
 
 Keep owned and borrowed state distinct during cleanup, including failure paths. Native smoke tests do not replace gizmo interaction, camera, scene or Editor product acceptance.
 
-[Browse the pinned assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/backends/ImGui/tests/Inno.Native.ImGuizmo.Tests/ImGuizmoInitTests.cs) and [engine integration boundary](inno-native-imguizmo.md).
+[Browse the pinned assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/backends/ImGui/native/Inno.Native.ImGuizmo.Tests/ImGuizmoInitTests.cs) and [engine integration boundary](inno-native-imguizmo.md).

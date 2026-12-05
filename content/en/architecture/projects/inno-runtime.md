@@ -61,6 +61,8 @@ static RuntimeSession CreateSession(
 }
 ```
 
+An isolated preview has `RuntimeSessionKind.Preview`. Session-scoped services, input and storage belong to that preview's lifetime. Retire the session when the preview closes.
+
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/runtime/engine/Inno.Runtime/Inno.Runtime.csproj) defines the host declarations. Source API extraction does not establish script visibility, native behavior or completed generation retirement.

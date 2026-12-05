@@ -10,24 +10,51 @@ sourceFingerprint: a1806e0c2e5780b9aa98cca71b6406b5ab5e25269cfafd28c9968b5ca9325
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
-source: xml
-description: null
+source: FLwolfy
+description:
+- Explicit Editor product composition, preflight, default layout and complete host retirement.
 outdated: false
+exampleMode: host
+exampleProjects:
+- Inno.Editor.Interactive
 ---
-
 # Inno.Editor.Interactive
 
-## Source contracts
+Explicit Editor product composition, preflight, default layout and complete host retirement.
 
-### Inno.Editor.Interactive.EditorApplication (engine)
+Read the linked task or ownership explanation before using the exact API below.
 
-Runs the shared Editor product with explicitly supplied platform and publication composition.
+## Compose through the public entry
 
-### Inno.Editor.Interactive.EditorCommandLineOptions (engine)
+[Compose and retire an Editor host](../../extending/editor-host.md) describes explicit launch options, pre-cancellation, configuration validation, product dependency ownership and lifecycle smoke limits. EditorApplication.RunAsync is the entry; EditorHost remains private. Hosting does not select a default platform/backend or standard distribution.
 
-Parses the shared Editor project and verification workflow before platform composition starts.
+The shared EditorProduct.props owns built-in features/panels/presentation closure, including attribute-discovered extensions. Platform products import it. Hosting references cannot be replaced with runtime directory scanning or artificial type anchors.
 
-### Inno.Editor.Interactive.EditorLaunchOptions (engine)
+## Preserve user state and ownership
 
-Supplies product-owned composition to the shared Editor lifecycle without selecting a platform or backend.
+The embedded default layout initializes only projects without an existing editor.ini. It is a dock layout, not another workspace or a container for transient selection/history/modal state. Borrowed catalogs/configuration remain caller-owned; factory-created engine/session/device/task/callback resources transfer to the host.
 
+Shutdown drains tasks, unregisters callbacks, saves state/layout and retires resources before windows/Native owners. A product-resource log alone does not certify full device disposal or process exit. Exceptions and Pending/Faulted retirement remain visible.
+
+## Executable usage
+
+Supply existing live dependencies on the declared API surface. Compiling the example does not initialize a product or certify a physical device.
+
+```csharp
+using System.Threading;
+using System.Threading.Tasks;
+using Inno.Editor.Interactive;
+
+static Task<int> Run(EditorLaunchOptions options, CancellationToken cancellation)
+{
+    return EditorApplication.RunAsync(options, cancellation);
+}
+```
+
+## Source boundary
+
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/composition/editor/Inno.Editor.Interactive/Inno.Editor.Interactive.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+
+## API reference
+
+[Types and exact member contracts](../../api/engine/editor/interactive/index.md) preserve captured declarations and source XML.

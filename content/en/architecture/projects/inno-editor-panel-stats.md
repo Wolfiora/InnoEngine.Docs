@@ -32,6 +32,8 @@ The panel groups stable contributions and uses shared section headers, content p
 
 Host-driven attach, draw and detach hooks own its lifecycle. A draw failure quarantines this panel; cleanup still follows the shared retirement protocol. The implementation does not retain feature instances through its string-based statistics.
 
+Read the current Editor statistics snapshot when rendering the panel. Its displayed values belong to the frame sampled by the statistics owner.
+
 ## API reference
 
 The evaluated assembly has no externally visible types. It declares no script API. The supported extension contract belongs to [Editor Core](inno-editor-core.md), and exposing internal sampler or panel classes is not necessary to contribute a value.

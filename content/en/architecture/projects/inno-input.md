@@ -38,6 +38,8 @@ Snapshots copy their supplied collections. Query order does not consume a key pr
 
 The current contract includes keyboard, pointer buttons/motion/wheel and committed text. IME pre-edit/candidate UI, gamepad and touch are not part of this stable contract. Do not infer an Input Action system from the physical-key facade.
 
+Use the ordered changes in an input snapshot when composition, confirmation and button transitions occur in the same frame. A gamepad connection has its own identity; clear held state when that device disconnects.
+
 ## API reference
 
 The host declarations below are a source CLR surface. Script names and selected members come from the real script projection, not a namespace rewrite.

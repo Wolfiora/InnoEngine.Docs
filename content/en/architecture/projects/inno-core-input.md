@@ -30,6 +30,8 @@ This project defines input values shared by runtime services and host event boun
 
 KeyCode, KeyModifier and MouseButton are explicitly exported to Runtime scripts under `InnoEngine.Input`. MouseCursor remains outside that export list. This CLR reference does not imply script visibility for every public type. Text entry uses committed Unicode text from the input service, not conversion of a KeyCode into a character.
 
+Use `TextComposition` for preedit state and `TextInputRequest` for a text-entry request. The caret area and the selected gamepad control are neutral values at this boundary.
+
 ## API reference
 
 Browse the [exact types and member contracts](../../api/engine/core/input/index.md) in the selected CLR surface. Each declaration links to its captured source and preserves its shared constraints.

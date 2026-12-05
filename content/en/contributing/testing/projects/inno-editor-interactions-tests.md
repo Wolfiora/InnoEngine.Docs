@@ -27,7 +27,7 @@ This domain owner excludes native preparation from transitive dependencies. Pane
 
 The project declares the `domain` layer. Run the managed domain contracts through their actual dependencies. Keep resource, capture and failure cleanup even when a focused case uses no real window.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/editor/Inno.Editor.Interactions.Tests/Inno.Editor.Interactions.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/framework/Inno.Editor.Interactions.Tests/Inno.Editor.Interactions.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
@@ -35,7 +35,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Editor History
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/editor/Inno.Editor.Interactions.Tests/EditorHistoryTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/framework/Inno.Editor.Interactions.Tests/EditorHistoryTests.cs). Representative entry points:
 
 - `ExecuteUndoAndRedoMoveNeutralChangeBetweenStacks`
 - `FailedTransitionRemainsAvailableForRetry`
@@ -44,7 +44,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Editor Planar Navigation
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/editor/Inno.Editor.Interactions.Tests/EditorPlanarNavigationTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/framework/Inno.Editor.Interactions.Tests/EditorPlanarNavigationTests.cs). Representative entry points:
 
 - `PanOwnsPointerOutsideCanvasAndReleasesWithoutLocalReleaseEvent`
 - `AltOrbitDoesNotStealPanAndCancelReleasesCapture`
@@ -52,7 +52,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Scene History
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/editor/Inno.Editor.Interactions.Tests/SceneHistoryTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/framework/Inno.Editor.Interactions.Tests/SceneHistoryTests.cs). Representative entry points:
 
 - `PropertyUndoRestoresOnlyThePropertyOnTheExistingSceneGraph`
 - `PropertyUndoRestoresEverySiblingChangedByThePrimarySetter`

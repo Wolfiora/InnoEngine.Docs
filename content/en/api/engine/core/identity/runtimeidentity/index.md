@@ -19,6 +19,6 @@ outdated: false
 aliases: []
 ---
 
-This value is suitable for transient interaction payloads only and must never be persisted. Equality compares the stored domain and runtime identifier; it does not verify that an object is still live.
+Resolve the address through its owning allocator before using the object. Equality compares the domain and runtime ID even after the allocation has been released.
 
 [Register and release an identity object](../../../../../manual/register-identity.md) shows the owner and lifetime sequence. Read the [shared lifecycle and failure contracts](../../../../../architecture/projects/inno-core-identity.md#lifecycle-and-failure-contracts) before using these members.

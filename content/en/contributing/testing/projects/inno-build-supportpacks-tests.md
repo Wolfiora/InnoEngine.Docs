@@ -15,6 +15,6 @@ description: Check closure validation, preparation cache behavior and publicatio
 
 Check closure validation, preparation cache behavior and publication in the support pack workflow.
 
-- [Project definition for `Inno.Build.SupportPacks.Tests`](https://github.com/Wolfiora/InnoEngine/blob/1fade7f94a78a9cafe21dab53e82a45418753238/tests/build/Inno.Build.SupportPacks.Tests/Inno.Build.SupportPacks.Tests.csproj)
-- [`SupportPackClosureValidationTests` source](https://github.com/Wolfiora/InnoEngine/blob/1fade7f94a78a9cafe21dab53e82a45418753238/tests/build/Inno.Build.SupportPacks.Tests/SupportPackClosureValidationTests.cs)
+- [Project definition for `Inno.Build.SupportPacks.Tests`](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/build/pipeline/Inno.Build.SupportPacks.Tests/Inno.Build.SupportPacks.Tests.csproj)
+- [`SupportPackClosureValidationTests` source](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/build/pipeline/Inno.Build.SupportPacks.Tests/SupportPackClosureValidationTests.cs)
 - [Select checks for your engine change](../../validate-change.md)

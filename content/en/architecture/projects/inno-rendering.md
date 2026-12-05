@@ -64,6 +64,8 @@ static RenderGraphValidationResult ValidateGraph(RenderGraphBuilder graph)
 }
 ```
 
+Keep a pending readback with its device until it completes or retires. The caller that requested the readback must observe its result before releasing the dependent resources.
+
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/services/rendering/Inno.Rendering/Inno.Rendering.csproj) defines the host declarations. Source API extraction does not establish script visibility, native behavior or completed generation retirement.

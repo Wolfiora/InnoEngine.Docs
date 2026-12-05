@@ -44,6 +44,8 @@ Reload preparation, provisional replacement, publication and retirement belong t
 
 The reference below describes the actual CLR surface, including host state-transfer and serialization APIs. Runtime scripts use the explicitly exported scene types under `InnoEngine.Scene`; namespace projection does not export the entire assembly. `SceneWorld`, host serialization helpers and Missing placeholder constructors are not general game-script entry points. Scene asset importers belong to [Inno.Scene.Assets](inno-scene-assets.md).
 
+Use the scene owner's restore and duplicate operations when preserving object identity or making an independent copy. Choose the operation according to whether references must resolve to the original identities.
+
 ## API reference
 
 [Types and exact member contracts](../../api/engine/scene/index.md) include the host and relevant protected extension surface. Member-specific contracts supplement the shared ownership and recovery rules above.

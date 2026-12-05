@@ -39,6 +39,6 @@ Use [the validation plan](../../validate-change.md), or diagnose a bounded SDK r
 dotnet test tests/build/bindings/Inno.Build.Bindings.Integration.Tests/Inno.Build.Bindings.Integration.Tests.csproj --configuration Debug --disable-build-servers -m:1 -nodeReuse:false
 ```
 
-A missing SDK or worker fails; a managed test host does not mean the SDK has no native worker. Parent fixtures wait for child processes before cleaning their own files. Compiler deployment, MSBuild binding consumption and real product export stay with [product integration tests](inno-build-tests.md).
+A missing SDK or worker fails; a managed test host does not mean the SDK has no native worker. Parent fixtures wait for child processes before cleaning their own files. Compiler deployment, MSBuild binding consumption and real product export stay with [product integration tests](inno-build-integration-tests.md).
 
 [Browse the pinned binding fixtures](https://github.com/Wolfiora/InnoEngine/tree/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/build/bindings/Inno.Build.Bindings.Integration.Tests).

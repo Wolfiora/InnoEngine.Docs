@@ -21,7 +21,7 @@ The suite covers absent versus empty documents, immutable read-only bytes, indep
 
 ## Environment and execution
 
-The project declares the `domain` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/core/Inno.Core.IO.Tests/Inno.Core.IO.Tests.csproj) for package and project references.
+The project declares the `domain` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/core/Inno.Core.IO.Tests/Inno.Core.IO.Tests.csproj) for package and project references.
 
 Windows directory-sharing, cancellation and rollback cases carry `SupportedOSPlatform("windows")`. An early return or skip on another host is not evidence that the Windows contract passed.
 
@@ -39,14 +39,14 @@ These representative methods are preserved from the original reference and check
 
 ### Byte Document Store
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/core/Inno.Core.IO.Tests/ByteDocumentStoreTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/core/Inno.Core.IO.Tests/ByteDocumentStoreTests.cs). Representative entry points:
 
 - `ReadOnlyDocumentsOwnBytesAndRejectReplacement`
 - `FilesDistinguishAbsentAndEmptyAndReplaceCompleteDocuments`
 
 ### File Lease
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/core/Inno.Core.IO.Tests/FileLeaseTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/core/Inno.Core.IO.Tests/FileLeaseTests.cs). Representative entry points:
 
 - `ReadersShareOwnershipAndExcludeWritersUntilEveryReaderCloses`
 - `CompetingOwnershipWaitsForDisposalAndRetainsTheSameLeaseFile`
@@ -55,7 +55,7 @@ These representative methods are preserved from the original reference and check
 
 ### File System Safety
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/core/Inno.Core.IO.Tests/FileSystemSafetyTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/core/Inno.Core.IO.Tests/FileSystemSafetyTests.cs). Representative entry points:
 
 - `WriteAllBytesReplacesTheCompletePayloadWithoutLeavingStagingFiles`
 - `InstallRequiresASameDirectoryCandidateAndPreservesTheDestinationOnFailure`
@@ -64,7 +64,7 @@ These representative methods are preserved from the original reference and check
 
 ### Owned Read Stream
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/core/Inno.Core.IO.Tests/OwnedReadStreamTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/foundation/core/Inno.Core.IO.Tests/OwnedReadStreamTests.cs). Representative entry points:
 
 - `ReaderClosesBeforeItsIndependentOwnerAndReleaseCanBeRetried`
 

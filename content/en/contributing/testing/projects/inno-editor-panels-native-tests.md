@@ -30,7 +30,7 @@ Daily native panel behavior belongs here; Play Mode transitions and captured gam
 
 Prepare the selected Editor native product and deployment through the plan. Disable automatic imgui.ini output; persistence scenarios own temporary state rather than writing into compilation output.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/panels/Inno.Editor.Panels.Native.Tests/Inno.Editor.Panels.Native.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/panels/Inno.Editor.Panels.Native.Tests/Inno.Editor.Panels.Native.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
@@ -38,18 +38,18 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Console Entry Layout
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/panels/Inno.Editor.Panels.Native.Tests/ConsoleEntryLayoutTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/panels/Inno.Editor.Panels.Native.Tests/ConsoleEntryLayoutTests.cs). Representative entry points:
 
 - `DistinctEntryDomainsDoNotReuseImGuiCardIdentity`
 - `CollapsedCardsUseOneUniformNativeItemSpacing`
 
 ### Console Panel Native Layout
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/panels/Inno.Editor.Panels.Native.Tests/ConsolePanelNativeLayoutTests.cs).
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/panels/Inno.Editor.Panels.Native.Tests/ConsolePanelNativeLayoutTests.cs).
 
 ### Editor Popup Layout
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/panels/Inno.Editor.Panels.Native.Tests/EditorPopupLayoutTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/panels/Inno.Editor.Panels.Native.Tests/EditorPopupLayoutTests.cs). Representative entry points:
 
 - `ContextMenuSearchUsesCompletePopupContentWidth`
 - `TwoItemSelectorOpensBelowControlWithoutOverflow`

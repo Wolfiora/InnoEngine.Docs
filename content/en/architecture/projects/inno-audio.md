@@ -51,6 +51,8 @@ Mixer extensions and features persist stable identities and neutral serialized b
 
 Runtime completion events distinguish natural end, explicit stop, stealing, decode failure and device loss. They travel through Core Events at a control-thread update point. See [audio ownership and retirement](../audio-lifetime.md) before implementing a service or device.
 
+For offline rendering, pass a caller-owned buffer containing whole interleaved frames to `IAudioOfflineRenderer.RenderOffline`. This path renders the active graph without opening a hardware output.
+
 ## API reference
 
 The reference contains selected host CLR declarations and source XML. Script projection availability is a separate contract; source presence alone does not certify a script surface.

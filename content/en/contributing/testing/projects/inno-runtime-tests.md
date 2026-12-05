@@ -27,9 +27,9 @@ Static deployment freezes manifests, checks linked code identity before activati
 
 ## Environment and execution
 
-The project declares the `contract` layer. Use actual module, content and session dependencies. Successful memory-backed startup is evidence for that declared fixture, not every platform, adapter or device. Keep failing-frame and pending-retirement cleanup intact.
+The project declares the `domain` layer. Use actual module, content and session dependencies. Successful memory-backed startup is evidence for that declared fixture, not every platform, adapter or device. Keep failing-frame and pending-retirement cleanup intact.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/Inno.Runtime.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/Inno.Runtime.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
@@ -37,7 +37,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Adapter Catalog
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/AdapterCatalogTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/AdapterCatalogTests.cs). Representative entry points:
 
 - `PresentationRegistrationUsesAnImmutableOpenCatalog`
 - `CustomIdentitiesAreAcceptedWithoutCreatingServices`
@@ -46,7 +46,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Game Presentation Settings
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/GamePresentationSettingsTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/GamePresentationSettingsTests.cs). Representative entry points:
 
 - `DefaultPresentationCentersCompleteSixteenByNineFrame`
 - `StretchPresentationUsesCompleteAvailableSurface`
@@ -55,7 +55,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Player Content Source
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/PlayerContentSourceTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/PlayerContentSourceTests.cs). Representative entry points:
 
 - `PreparedContentIsCheckedAndRetiredBeforeAnyPlatformAdapterStarts`
 - `MetadataCopiesBothDocumentsBeforeTheBorrowedSourceCanReuseItsBuffers`
@@ -64,20 +64,20 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Player Without File System
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/PlayerWithoutFileSystemTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/PlayerWithoutFileSystemTests.cs). Representative entry points:
 
 - `PlayerSessionsReadOwnedMemoryContentAndRetireOnlyTheirOwnLogSinks`
 - `AFailingHostLogFactoryCompensatesStartupAndKeepsTheHostUsable`
 
 ### Player Without File System Tests.Startup.cs
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/PlayerWithoutFileSystemTests.Startup.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/PlayerWithoutFileSystemTests.Startup.cs). Representative entry points:
 
 - `CompletePlayerStartsFromOwnedMemoryAndRetiresAfterSuccessfulOrFailingFrames`
 
 ### Runtime Retirement
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/RuntimeRetirementTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/RuntimeRetirementTests.cs). Representative entry points:
 
 - `FailedStartupDrainsBeforeReleasingFactoryResources`
 - `StopHookPendingRetainsDependenciesWithoutRepeatingCompletedOwners`
@@ -85,7 +85,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Runtime Session
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/RuntimeSessionTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/RuntimeSessionTests.cs). Representative entry points:
 
 - `InlineHostDeliveryPersistsSessionLogsBeforeTheProducerReturns`
 - `MultipleHostsAndSessionsKeepSceneAndTimeStateIsolated`
@@ -94,16 +94,14 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Runtime Subsystem Policy
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/RuntimeSubsystemPolicyTests.cs). Representative entry points:
+[RuntimeSubsystemPolicyTests.cs](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/RuntimeSubsystemPolicyTests.cs)
 
-- `MissingRequiredCapabilityRejectsBeforeFactoryAllocation`
-- `SuppliedCapabilitiesAndDescriptorCollectionsAreImmutableSnapshots`
 - `OptionalUnavailabilityPropagatesToOptionalConsumers`
 - `RequiredConsumerCannotRunWithoutFailedOptionalDependency`
 
 ### Static Deployment
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/StaticDeploymentTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/StaticDeploymentTests.cs). Representative entry points:
 
 - `ManifestMutationCannotChangeFrozenDeployment`
 - `LinkedIdentityRejectsDifferentCodeBeforeModuleActivation`
@@ -112,7 +110,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Static Generic Factory
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/StaticGenericFactoryTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/StaticGenericFactoryTests.cs). Representative entry points:
 
 - `FactoriesDoNotIntroduceClosedConstructionsIntoDiscovery`
 - `AConstructionRequiresItsOwningDeclaration`
@@ -121,7 +119,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Static Project Settings
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/runtime/Inno.Runtime.Tests/StaticProjectSettingsTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/engine/Inno.Runtime.Tests/StaticProjectSettingsTests.cs). Representative entry points:
 
 - `SettingsUseContributedMetadataAndFactoryWithoutReflectiveDeclarations`
 - `SettingsRejectMissingFactoriesDuringCandidatePreparation`

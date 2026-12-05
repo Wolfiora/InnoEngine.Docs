@@ -62,12 +62,14 @@ using Inno.Editor.Assets;
 using Inno.Editor.Interactions;
 
 [EditorAction("example.source.reimport", "panel/asset.file-browser")]
-[EditorMenu("panel/asset.file-browser", "Source/Reimport", order: 400)]
+[EditorMenu("example.source.reimport", "panel/asset.file-browser", "Source/Reimport", order: 400)]
 public sealed class ReimportSourceAction(AssetPipeline assets) : EditorAction<AssetFileEntry>
 {
-    protected override void Execute(EditorActionContext<AssetFileEntry> context)
+    protected override EditorActionResult Execute(EditorActionContext<AssetFileEntry> context)
     {
-        assets.Import(context.target.assetPath);
+        return assets.Import(context.target.assetPath)
+            ? EditorActionResult.Success()
+            : EditorActionResult.Failure(EditorActionStatus.Failed, "The asset could not be imported.");
     }
 }
 ```
@@ -86,4 +88,4 @@ internal static class TextAssetIcons
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/panels/Inno.Editor.Panel.FileBrowser/Inno.Editor.Panel.FileBrowser.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/panels/Inno.Editor.Panel.FileBrowser/Inno.Editor.Panel.FileBrowser.csproj). Declarations, script selection and runtime behavior require separate matching evidence.

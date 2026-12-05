@@ -51,3 +51,5 @@ The owning project's tests cover publication, lease coordination, path spelling,
 ## Reference
 
 [Browse atomic publishers, leases, documents, streams and process claims](../../api/engine/core/io/index.md).
+
+Use `AtomicFile.StageBytes` to write a candidate before making a commit decision. The returned `AtomicFilePublication` owns the staged file. Call `TryCommit` once and dispose the publication when abandoning it.

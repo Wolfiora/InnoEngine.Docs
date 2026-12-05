@@ -18,7 +18,7 @@ outdated: false
 ---
 # Inno.UI.Runtime
 
-`UIRuntime` connects the neutral UI contract to one selected backend and an asset artifact lookup. `UIRuntimeFactory` creates a new instance for each runtime session. Product composition supplies the actual backend and its prerequisites.
+The standard UI binding creates a `UIRuntime` for each session with the selected backend and asset lookup. Its input dependency determines when it can consume the frame's ordered input.
 
 ## Session and font ownership
 

@@ -15,6 +15,6 @@ description: Check target-specific validation of macOS Arm64 support packs.
 
 Check target-specific validation of macOS Arm64 support packs.
 
-- [Project definition for `Inno.Build.MacOSArm64.Tests`](https://github.com/Wolfiora/InnoEngine/blob/1fade7f94a78a9cafe21dab53e82a45418753238/tests/platforms/MacOSArm64/Inno.Build.MacOSArm64.Tests/Inno.Build.MacOSArm64.Tests.csproj)
-- [`SupportPackValidationTests` source](https://github.com/Wolfiora/InnoEngine/blob/1fade7f94a78a9cafe21dab53e82a45418753238/tests/platforms/MacOSArm64/Inno.Build.MacOSArm64.Tests/SupportPackValidationTests.cs)
+- [Project definition for `Inno.Build.MacOSArm64.Tests`](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/platforms/MacOSArm64/build/Inno.Build.MacOSArm64.Tests/Inno.Build.MacOSArm64.Tests.csproj)
+- [`SupportPackValidationTests` source](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/platforms/MacOSArm64/build/Inno.Build.MacOSArm64.Tests/SupportPackValidationTests.cs)
 - [Select checks for your engine change](../../validate-change.md)

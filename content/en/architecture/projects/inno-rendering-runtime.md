@@ -66,6 +66,8 @@ static RenderRuntime CreateRuntime(
 }
 ```
 
+A capture can leave a readback pending after a frame completes. During shutdown, `DrainPendingReadbacksForShutdown` drains pending readbacks before the runtime releases the rendering resources that back them.
+
 ## Source boundary
 
 [The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/services/rendering/Inno.Rendering.Runtime/Inno.Rendering.Runtime.csproj) defines the host declarations. Source API extraction does not establish script visibility, native behavior or completed generation retirement.

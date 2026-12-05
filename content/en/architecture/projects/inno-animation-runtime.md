@@ -43,6 +43,8 @@ Markers crossed by forward playback are enqueued on the session event dispatcher
 
 Disposal unregisters the binding registry, attempts to dispose its providers and clears its owned diagnostic set without owning the reporter. Current provider disposal is synchronous: the binding snapshot aggregates failures and clears its provider map. It is not an asynchronous retirement scheduler; providers must not assume that throwing a pending signal establishes deferred ownership here.
 
+Session composition constructs the animation runtime with the owning event dispatcher and the selected binding sink. Bind the concrete subsystem through `RuntimeSubsystemBinding.For` when building the session's subsystem list.
+
 ## API reference
 
 [Add an animation binding](../../extending/animation-bindings.md) describes the supported extension shape. Concrete Transform, Sprite, skeleton and gameplay bindings remain explicit extensions rather than central runtime switches.

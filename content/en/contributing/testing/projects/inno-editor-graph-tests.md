@@ -25,7 +25,7 @@ This domain owner excludes native preparation from its transitive build dependen
 
 The project declares the `domain` layer. The managed domain suite does not prepare native products. Keep actual module, serialization and transaction dependencies; do not replace them with test-only production paths.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/editor/Inno.Editor.Graph.Tests/Inno.Editor.Graph.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/framework/Inno.Editor.Graph.Tests/Inno.Editor.Graph.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
@@ -33,7 +33,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Graph Document Controller
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/editor/Inno.Editor.Graph.Tests/GraphDocumentControllerTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/framework/Inno.Editor.Graph.Tests/GraphDocumentControllerTests.cs). Representative entry points:
 
 - `AssemblyPublicationPreservesNeutralGraphAndRollsBackLaterParticipantFailure`
 - `MissingGraphHistoryRecoversWithoutLosingDirtyStateOrReusingStaleController`

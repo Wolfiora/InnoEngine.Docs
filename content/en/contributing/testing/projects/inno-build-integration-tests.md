@@ -15,6 +15,6 @@ description: Follow these cases when changing compiler tool scope, binding tasks
 
 Follow these cases when changing compiler tool scope, binding tasks or development app hosts.
 
-- [Project definition for `Inno.Build.Integration.Tests`](https://github.com/Wolfiora/InnoEngine/blob/1fade7f94a78a9cafe21dab53e82a45418753238/tests/build/Inno.Build.Integration.Tests/Inno.Build.Integration.Tests.csproj)
-- [`CompilerToolBuildScopeTests` source](https://github.com/Wolfiora/InnoEngine/blob/1fade7f94a78a9cafe21dab53e82a45418753238/tests/build/Inno.Build.Integration.Tests/CompilerToolBuildScopeTests.cs)
+- [Project definition for `Inno.Build.Integration.Tests`](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/build/pipeline/Inno.Build.Integration.Tests/Inno.Build.Integration.Tests.csproj)
+- [`CompilerToolBuildScopeTests` source](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/build/pipeline/Inno.Build.Integration.Tests/CompilerToolBuildScopeTests.cs)
 - [Select checks for your engine change](../../validate-change.md)

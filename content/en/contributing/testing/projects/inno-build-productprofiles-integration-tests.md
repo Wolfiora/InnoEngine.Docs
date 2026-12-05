@@ -15,6 +15,6 @@ description: Follow these cases when changing product profile properties, shader
 
 Follow these cases when changing product profile properties, shader profile selection, binding selection or product restore.
 
-- [Project definition for `Inno.Build.ProductProfiles.Integration.Tests`](https://github.com/Wolfiora/InnoEngine/blob/ccf7d03f2d9788418c9fa69a8c63d37993b71c19/tests/build/Inno.Build.ProductProfiles.Integration.Tests/Inno.Build.ProductProfiles.Integration.Tests.csproj)
-- [`EditorShaderProfileTests` source](https://github.com/Wolfiora/InnoEngine/blob/ccf7d03f2d9788418c9fa69a8c63d37993b71c19/tests/build/Inno.Build.ProductProfiles.Integration.Tests/EditorShaderProfileTests.cs)
+- [Project definition for `Inno.Build.ProductProfiles.Integration.Tests`](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/build/pipeline/Inno.Build.ProductProfiles.Integration.Tests/Inno.Build.ProductProfiles.Integration.Tests.csproj)
+- [`EditorShaderProfileTests` source](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/build/pipeline/Inno.Build.ProductProfiles.Integration.Tests/EditorShaderProfileTests.cs)
 - [Select checks for your engine change](../../validate-change.md)

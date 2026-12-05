@@ -56,6 +56,8 @@ Host source uses `Inno.Editor.Interactions`. Selected Editor scripts use `InnoEd
 
 `IEditorSelectionCoordinator` is a host integration boundary for atomic instance replacement. Ordinary panels select through `EditorInteraction.Select`. `BeginHistoryIsolation` is also host-only: a temporary session borrows an isolated empty branch, then restores the complete previous Undo/Redo/fault state when its scope ends. Isolated entries remain subject to the same memory and disk budgets.
 
+Resolve availability for the calling action client before execution. A running result carries an operation ID; a client can query its status and distinguish a completed action from a cancellation request.
+
 ## API reference
 
 Exact overloads, immutable models, protected action/drop hooks and failure contracts are derived from the selected source surface. A declaration's presence does not certify its script projection or a product journey.

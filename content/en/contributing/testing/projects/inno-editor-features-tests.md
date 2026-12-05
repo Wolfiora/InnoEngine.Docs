@@ -28,9 +28,9 @@ Asset history covers file/directory undo and redo, identity metadata, FileBrowse
 
 ## Environment and execution
 
-The project declares the `contract` layer. Use the actual project references and selected environment. A managed host fixture is not evidence of native device output; preserve the service and session ownership assertions.
+The project declares the `domain` layer. Use the actual project references and selected environment. A managed host fixture is not evidence of native device output; preserve the service and session ownership assertions.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.Features.Tests/Inno.Editor.Features.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/features/Inno.Editor.Features.Tests/Inno.Editor.Features.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
@@ -38,14 +38,14 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Editor Audio Host
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.Features.Tests/EditorAudioHostTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/features/Inno.Editor.Features.Tests/EditorAudioHostTests.cs). Representative entry points:
 
 - `EditAndPlaySessionsOwnIndependentExecutionScopesAndLifetimes`
 - `PreviewUsesTheRealAudioServiceAndRejectsPlaySessionPreview`
 
 ### Asset History
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.Features.Tests/AssetHistoryTests.cs).
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/features/Inno.Editor.Features.Tests/AssetHistoryTests.cs).
 
 ## Extend safely
 

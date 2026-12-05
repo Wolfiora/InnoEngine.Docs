@@ -25,7 +25,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [ImGui](imgui/index.md) | Scoped Editor UI primitives, shared semantic metrics, pointer-free drawing and interaction rendering bridges. |
 | [Inspection](inspection/index.md) | Browse Inspection contracts from Inno.Editor.Inspection, Inno.Editor.Inspection.ImGui. |
 | [Interactions](interactions/index.md) | Presentation-independent actions, menus, selection, drag and drop, history and extension activation. |
-| [Interactive](interactive/index.md) | Browse Interactive contracts from Inno.Editor.Interactive. |
+| [Interactive](interactive/index.md) | Explicit Editor product composition, preflight, default layout and complete host retirement. |
 | [Panel](panel/index.md) | Browse Panel contracts from Inno.Editor.Panel.Hierarchy, Inno.Editor.Panel.Inspector. |
 | [PlayMode](playmode/index.md) | Atomic Edit/Play transitions with fresh script tickets, isolated scene/history/audio and verified retirement. |
 | [Project](project/index.md) | Browse Project contracts from Inno.Editor.Project. |

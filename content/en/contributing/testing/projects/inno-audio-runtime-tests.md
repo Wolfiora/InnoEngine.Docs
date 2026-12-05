@@ -31,4 +31,4 @@ dotnet test tests/services/audio/Inno.Audio.Runtime.Tests/Inno.Audio.Runtime.Tes
 
 Fixtures own their runtime, backend and content sources. Preserve explicit failure/cleanup checks rather than using private access or production test entry points. Public test methods are discovery infrastructure.
 
-[Browse all runtime scenarios and fixtures](https://github.com/Wolfiora/InnoEngine/tree/80fbbb550f0de634b04605b31abc4d96b3d526f6/tests/audio/Inno.Audio.Runtime.Tests).
+[Browse all runtime scenarios and fixtures](https://github.com/Wolfiora/InnoEngine/tree/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/services/audio/Inno.Audio.Runtime.Tests).

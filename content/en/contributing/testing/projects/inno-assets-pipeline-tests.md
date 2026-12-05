@@ -21,7 +21,7 @@ The pipeline tests cover owner-polled filesystem changes, rename paths, path bou
 
 ## Environment and execution
 
-The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/assets/Inno.Assets.Pipeline.Tests/Inno.Assets.Pipeline.Tests.csproj) for package and project references.
+The project declares the `domain` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/assets/Inno.Assets.Pipeline.Tests/Inno.Assets.Pipeline.Tests.csproj) for package and project references.
 
 A focused diagnostic from the engine root is:
 
@@ -37,7 +37,7 @@ These representative methods are preserved from the original reference and check
 
 ### Asset File System Change
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/assets/Inno.Assets.Pipeline.Tests/AssetFileSystemChangeTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/assets/Inno.Assets.Pipeline.Tests/AssetFileSystemChangeTests.cs). Representative entry points:
 
 - `WatcherCoalescesCreateChangeAndDeleteThroughPublicCoordinator`
 - `WatcherRenamePreservesOldAndNewRelativePaths`
@@ -45,7 +45,7 @@ These representative methods are preserved from the original reference and check
 
 ### Asset File System
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/assets/Inno.Assets.Pipeline.Tests/AssetFileSystemTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/assets/Inno.Assets.Pipeline.Tests/AssetFileSystemTests.cs). Representative entry points:
 
 - `QueriesRejectRootedAndTraversalPaths`
 - `RefreshIndexesDirectoriesAndFiles`
@@ -54,16 +54,22 @@ These representative methods are preserved from the original reference and check
 
 ### Asset Loader
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/assets/Inno.Assets.Pipeline.Tests/AssetLoaderTests.cs). Representative entry points:
+[AssetImportTests.cs](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/assets/Inno.Assets.Pipeline.Tests/AssetImportTests.cs)
 
 - `ReadOnlyImportFailureDoesNotRewriteMetadataOrThrowAgainWhileRecordingFailure`
+
+[AssetRuntimeLoadingTests.cs](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/assets/Inno.Assets.Pipeline.Tests/AssetRuntimeLoadingTests.cs)
+
 - `FailedRuntimeDependencyRecoversAfterPublicationOrLoaderRestart`
+
+[AssetImporterDiscoveryTests.cs](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/assets/Inno.Assets.Pipeline.Tests/AssetImporterDiscoveryTests.cs)
+
 - `ExtensionDiscoveryDefersOnlyMissingExtensionsAndRetriesOnceWhenCompleted`
 - `ReadOnlyExtensionWaitPreservesSidecarAndBecomesStrictAfterDiscovery`
 
 ### Importer Integration
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/assets/Inno.Assets.Pipeline.Tests/ImporterIntegrationTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/assets/Inno.Assets.Pipeline.Tests/ImporterIntegrationTests.cs). Representative entry points:
 
 - `TextExtensionsAreAutomaticallyDiscovered`
 - `BinaryImporterCreatesRuntimeDescriptor`
@@ -71,7 +77,7 @@ These representative methods are preserved from the original reference and check
 
 ### Import Settings
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/assets/Inno.Assets.Pipeline.Tests/ImportSettingsTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/assets/Inno.Assets.Pipeline.Tests/ImportSettingsTests.cs). Representative entry points:
 
 - `SettingsRoundTripReimportAndResetWithoutChangingSourceOrIdentity`
 - `SettingsSurviveColdLoaderAndLibraryRecreation`
@@ -80,7 +86,7 @@ These representative methods are preserved from the original reference and check
 
 ### Settings Reference
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/assets/Inno.Assets.Pipeline.Tests/SettingsReferenceTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/assets/Inno.Assets.Pipeline.Tests/SettingsReferenceTests.cs). Representative entry points:
 
 - `SettingsResolveTheCurrentAssetGenerationAndPreserveMissingIntent`
 - `RuntimeSettingsLoadTheirColdReferencesThroughTheSessionAssetOwner`

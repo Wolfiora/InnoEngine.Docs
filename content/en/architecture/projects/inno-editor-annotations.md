@@ -75,6 +75,8 @@ Derive from `InspectorPresentationAttribute` to introduce metadata and provide t
 
 Drawers rebuild with the TypeCache generation. Static retention of collectible types would prevent retirement. The source reference describes the CLR contracts; correct authoring erasure and script export remain separate validation obligations.
 
+Inspector attributes supply presentation metadata. Keep the serialized value on its declaring type and submit changes to the editing service that owns the object.
+
 ## API reference
 
 Exact constructors, condition enums and inherited contracts come from the bound source facts. Presentation metadata has no initialization or disposal sequence of its own.

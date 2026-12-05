@@ -24,34 +24,25 @@ outdated: false
 
 Play entry waits for compilation and can be canceled before scripts are ready. Failure returns to Edit without replacing scenes; pending stop retains history and blocks a new generation until work drains. Exit restores editing history.
 
-Input tests preserve pointer bounds even after consumption, keep captured input isolated by window, disarm on window exit and route game input only after Editor consumption.
+For viewport input routing, pointer bounds and release on window exit, use the [Editor Application tests](inno-editor-application-tests.md).
 
 Clear-on-Play and manual history clear preserve current diagnostics until their causes resolve. Completed sessions retain every runtime severity; failed entry keeps preparation diagnostics because simulation never started.
 
-Daily native behavior and lifecycle contracts belong here. The suite uses the shared Inno.Testing.Editor.Native fixture rather than a copied lifecycle implementation.
+Play mode lifecycle tests use the shared `Inno.Testing.Editor.Native` fixture.
 
 ## Environment and execution
 
-The project declares the `contract` layer. Prepare the selected Editor native product and deployment through the plan. This owner declares successful results non-reusable across runs. Disable automatic imgui.ini output; persistence scenarios own temporary state rather than writing into compilation output.
+The project declares the `native` layer. Prepare the selected Editor native product and deployment through the plan. This owner declares successful results non-reusable across runs. Disable automatic imgui.ini output; persistence scenarios own temporary state rather than writing into compilation output.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.PlayMode.Native.Tests/Inno.Editor.PlayMode.Native.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/features/Inno.Editor.PlayMode.Native.Tests/Inno.Editor.PlayMode.Native.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
 Representative entry points are checked against the pinned source. The linked files retain all assertions and parameterized cases.
 
-### Editor Game Input Capture
-
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.PlayMode.Native.Tests/EditorGameInputCaptureTests.cs). Representative entry points:
-
-- `ConsumedMouseMovementStillUpdatesPointerBounds`
-- `ConsumedMouseMovementDoesNotReleaseCapturedInputOrChangeOtherWindows`
-- `WindowExitDisarmsCaptureBeforeItsFirstDeliveredInput`
-- `DispatcherRoutesInputOnlyAfterEditorConsumption`
-
 ### Editor Play Mode
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.PlayMode.Native.Tests/EditorPlayModeTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/features/Inno.Editor.PlayMode.Native.Tests/EditorPlayModeTests.cs). Representative entry points:
 
 - `EntryWaitsForCompilationAndExitRestoresEditingHistory`
 - `PendingStopRetainsHistoryAndBlocksNewGenerationUntilWorkDrains`
@@ -60,7 +51,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Play Mode Log Retention
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/features/Inno.Editor.PlayMode.Native.Tests/PlayModeLogRetentionTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/features/Inno.Editor.PlayMode.Native.Tests/PlayModeLogRetentionTests.cs). Representative entry points:
 
 - `ClearOnPlayRemovesOldLogsButRetainsCurrentDiagnostics`
 - `ManualClearRemovesHistoryButKeepsCurrentIssuesUntilResolved`

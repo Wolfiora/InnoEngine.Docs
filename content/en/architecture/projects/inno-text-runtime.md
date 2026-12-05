@@ -30,6 +30,6 @@ Stop attempts each face release and its artifact disposal, clears the cache, the
 
 ## Composition and ordering
 
-`TextRuntimeFactory` registers `inno.runtime.text` at order `-800`, before scene simulation. It calls the supplied factory for each session and rejects a null result. UI's session subsystem depends on Text; the factory itself does not choose a native library or discover backend implementations.
+`TextRuntime` declares `inno.runtime.text` at order −800. The standard session composition supplies its text backend. UI declares Input as its frame dependency; native text rendering does not create a dependency on this subsystem.
 
 Use [the text task](../../manual/text/shape-text.md) for normal runtime calls and [backend selection](inno-adapter-text.md) for composition. [Exact runtime members](../../api/engine/text/runtime/index.md) include the lifecycle overrides and public host entry points.

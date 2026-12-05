@@ -80,6 +80,8 @@ static bool AdvanceSampleImport(
 
 The function advances one already owned import; its false result means the operation needs another owner-frame opportunity, not that the transaction failed. Handle exceptions and dispose the transaction through its actual owner. See [sample import](../../manual/assets/import-samples.md) for source activation and rollback boundaries.
 
+Pass `ScriptRuntimeDeploymentInputs` to the runtime deployment compilation. The selected Player supplies separate reference and generator directories, independent of the Editor's authoring compilation.
+
 ## API reference
 
 [Browse exact types and members](../../api/engine/scripting/compiler/index.md).

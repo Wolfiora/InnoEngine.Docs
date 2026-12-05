@@ -55,6 +55,8 @@ Providers belong exclusively to the existing type-catalog generation. Candidate 
 
 The detailed [ownership, retirement and recovery contract](../audio-lifetime.md) covers pending resources, preload rollback, event backpressure, mixer replacement and suspended applications. It is required reading for standalone hosts and backend implementers.
 
+The runtime acquires its session resources in `OnActivate`. For an offline device, render interleaved samples into the caller's buffer through `RenderOffline`.
+
 ## API reference
 
 Use [Play and control audio](../../manual/audio/play-audio.md) for the projected gameplay surface. The reference below describes the host runtime, configuration, factories and muted device.

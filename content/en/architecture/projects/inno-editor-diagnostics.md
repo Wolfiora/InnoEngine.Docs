@@ -40,6 +40,8 @@ The host creates and starts the Console with its logging router, diagnostic hub 
 
 Ordinary log capacity is bounded and clamps to at least 16 entries. The default Clear-on-Play policy is enabled. Its user-facing persisted value lives at `Editor/Diagnostics/Console/Clear on Play`; the panel does not maintain another toolbar or layout preference for it. Apply, Undo and Redo update the backend through the Settings owner.
 
+The Console clear action is `console/clear`. The diagnostics feature owns it, so a menu, shortcut or attached client clears the same log history. Active producer diagnostics keep their own lifetime.
+
 ## API reference
 
 Reference types cover the service, read-only interface, snapshot, group, occurrence and Log/Diagnostic kind. Internal queues, grouping helpers and buffers remain implementation details. Source declarations and XML do not make every public CLR type a script export.

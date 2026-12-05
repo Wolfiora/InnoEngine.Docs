@@ -26,11 +26,11 @@ Provide the live services or authored source context required by each declaratio
 using InnoEngine.Core;
 using InnoEditor.Interactions;
 
-[EditorAction("project.items.select", "project/items")]
-[EditorMenu("project/items", "Selection/Select Item")]
-public sealed class SelectItemAction : EditorAction<IdentityObject>
+[EditorAction("project.items.identify", "project/items")]
+[EditorMenu("project.items.identify", "project/items", "Item/Identify")]
+public sealed class IdentifyItemAction : EditorAction<IdentityObject>
 {
-    protected override void Execute(EditorActionContext<IdentityObject> context)
-        => context.interactions.For(context.area, context.target).Select();
+    protected override EditorActionResult Execute(EditorActionContext<IdentityObject> context)
+        => EditorActionResult.Success(EditorObjectReference.Capture(context.target));
 }
 ```
