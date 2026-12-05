@@ -6,8 +6,9 @@ title: Inno.Editor.Core.Tests
 kind: project
 owners:
 - Inno.Editor.Core.Tests
-sourceFingerprint: dc78ad9095005cad83e643b5962dcc9b6348ba8c2c85601c34956f98af2720a4
+sourceFingerprint: 0d734129aecf80ee47921c672d74841bd03baffa5c3af9e4596b36758dd0d12f
 contracts: []
+outdatedFor: 2f3ce88c34be98a607de25fe1ee8347ca1d8b8d0e67a576149fcda1727b0035d
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

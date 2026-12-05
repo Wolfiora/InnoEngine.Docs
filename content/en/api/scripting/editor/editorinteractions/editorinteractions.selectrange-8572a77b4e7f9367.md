@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 1eb503c2d6f7410d8f9835f08c992ecd853557dc013ec7f75ed17aa0bd52b393
+sourceFingerprint: bef8e0c5ba09c5a7749629d39ae53e679ace44e962cfa6aefd82b8aa6fdd1780
 apiScope: Editor
 contracts: []
 
@@ -24,6 +24,10 @@ outdated: false
 **Parameter `target`:** The clicked range endpoint, which becomes primary.
 
 **Parameter `additive`:** Whether to preserve existing members outside the selected range.
+
+## Returns
+
+The shared action result after pending presentation edits finish and the explicit range is captured.
 
 ## Exceptions
 

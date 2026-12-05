@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 7eb80919a8ea5cb3a330babba7b1f8eff010c119ee98554ab78a6413ab3ad9aa
+sourceFingerprint: 722ef10cd205510763d656dd30d1f8c20fccf11f54b930ca887771ee5caa8086
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Type parameters
 
-**Type parameter `TModule`:** The feature module contract to resolve.
+**Type parameter `TModule`:** The feature module type or an interface implemented by a started module; host services are not searched.
 
 ## Parameters
 

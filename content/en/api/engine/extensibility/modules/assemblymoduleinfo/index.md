@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Extensibility.Modules
 apiSurface: source-clr
-sourceFingerprint: 989f38f5f57c1a1e30c0430cf9712baf8d1657a173c47949218c4651018cb78e
+sourceFingerprint: bb88539b2ae6aa59f811350df71029a7f197053f17e98dc30eb278e12b66344c
 contracts:
 - project.inno-extensibility-modules#source-and-publication-contract
 

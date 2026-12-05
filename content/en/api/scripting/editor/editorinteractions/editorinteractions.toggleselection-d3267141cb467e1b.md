@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: cf456a6bfe0a96b161d631db077179d8bac9999367cb3e552a622f8c10d897ef
+sourceFingerprint: f75e2ca4e852351b4d9d9a9d799f1d98de39bc080560ccda55e83a54bf9e807d
 apiScope: Editor
 contracts: []
 
@@ -20,6 +20,10 @@ outdated: false
 ## Parameters
 
 **Parameter `target`:** A currently registered selection target.
+
+## Returns
+
+The shared action result; rejected execution preserves the selection.
 
 ## Exceptions
 

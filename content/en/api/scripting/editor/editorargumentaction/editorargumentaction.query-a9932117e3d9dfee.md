@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 523d1c9bd7f89df94b2d019788459779dc44eb5ef3a4357a8916dc03ed29064a
+sourceFingerprint: c4cb9174ff18d46a845fd594671b464364d5451fdc9ffbe8b4324c76540bbdd8
 apiScope: Editor
 contracts: []
 
@@ -23,4 +23,4 @@ outdated: false
 
 ## Returns
 
-The validated editor action state that represents the completed operation.
+The typed availability, or an InvalidArguments refusal when the argument does not match.

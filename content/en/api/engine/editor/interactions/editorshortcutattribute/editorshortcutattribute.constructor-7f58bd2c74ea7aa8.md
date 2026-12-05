@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 75ac18e858b496902be185260d09a171f7cbe1b5369d767b49814aeb0ecde6ea
+sourceFingerprint: 0700c3096c437b63ba0475e2623ae833834b0399d24b5f3c028a3a717a13e0a7
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Parameters
 
-**Parameter `area`:** The exact focused area that accepts the shortcut, or an empty string for any area.
+**Parameter `action`:** Stable action ID to invoke; the annotated presentation type does not implement the action.
 
 **Parameter `key`:** The non-modifier key that triggers the action.
 

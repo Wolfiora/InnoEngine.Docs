@@ -6,9 +6,9 @@ title: Inno.Editor.Shaders
 kind: project
 owners:
 - Inno.Editor.Shaders
-sourceFingerprint: 1afbf23c5135d4f2ff90e67a6ac2e09fad20443ce33fbba6bc4af7106b5178f0
+sourceFingerprint: 0e8f11548b8cea94d84f7c10bbcb31471d51ff3d27f7961e12d209c1e9d9b824
 contracts: []
-outdatedFor: 0cc99bd98967b8d4ab3f2a5539ef16d08022669ff3ec87afa23077c64443d398
+outdatedFor: d95dbd2d3803c6c1eb1871168389d9948c48aa42a8d08d99549457dfc9531580
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

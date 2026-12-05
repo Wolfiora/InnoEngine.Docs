@@ -6,7 +6,7 @@ title: Inno.Editor.Hosting
 kind: project
 owners:
 - Inno.Editor.Hosting
-sourceFingerprint: 7105ee23f9aa1f353c7158267ce9c3fcd8afe94079f7b32d6bdbbc53e1f813cb
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts: []
 outdatedFor: 175453981304e690be6a4508f3430199506e8e256a0c5361437b366150470a77
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Audio.Runtime
 apiSurface: source-clr
-sourceFingerprint: 33b273fe5e4bf3f2850002c7563c12e16af70c4e466b4afeeeefd46615197847
+sourceFingerprint: cc397e73ace49f01d5e8e3c1c16a9758434ff172642f2ca0ddf06ad37251d63c
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,4 +22,4 @@ outdated: false
 
 ## Returns
 
-`true` when output is already ready or a ready candidate was installed; otherwise `false` and the current muted or lost generation remains active.
+`true` when output is ready, the active generation is offline, or a usable candidate was installed; otherwise `false` and the current muted or lost generation remains active.

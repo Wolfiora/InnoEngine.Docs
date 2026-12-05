@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 6c12b5849081b1dbd49f8246f089de7a77f892031045a7592a5e4d7906ed0a3b
+sourceFingerprint: 187d5c4a018b3b5880723064a5643ccdbdead9c109cb4d2e76aa2c9c3344e340
 apiScope: Editor
 contracts: []
 
@@ -17,6 +17,6 @@ description: null
 outdated: false
 ---
 
-## Exceptions
+## Remarks
 
-**Exception `T:System.InvalidOperationException`:** Rollback is blocked or a nested transaction remains active.
+A retirement barrier retains the client for retry. Repeated successful disposal is harmless.

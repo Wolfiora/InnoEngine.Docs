@@ -34,7 +34,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [RenderMaterialPass](../../../rendermaterialpass/index.md) | Represents one frame-resolved material pass and its material-owned bindings. |
 | [RenderModelExtensionAttribute](../../../rendermodelextensionattribute/index.md) | Marks a reloadable rendering model with a stable identity. |
 | [RenderModelOutput](../../../rendermodeloutput/index.md) | Gets one model&#39;s prepared pipeline data for a host-owned target. |
-| [RenderOutputInput](../../../renderoutputinput/index.md) | Frame-local input located in the output viewport&#39;s physical pixels. |
+| [RenderOutputInput](../../../renderoutputinput/index.md) | Couples an immutable session input frame with output-local pointer coordinates and focus admission. Ordered pointer changes retain the source snapshot&#39;s coordinates; pointerPosition is already mapped to output pixels. |
 | [RenderOutputLayer](../../../renderoutputlayer/index.md) | Assigns exactly one rendering model and its world-content sources to an output layer. |
 | [RenderOutputRoute](../../../renderoutputroute/index.md) | States the exact model order and exclusive world-content assignment for one output. |
 | [RenderOutputSession](../../../renderoutputsession/index.md) | Declares a host output without naming a camera or scene model. |

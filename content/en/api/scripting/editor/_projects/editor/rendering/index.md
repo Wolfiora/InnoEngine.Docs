@@ -39,5 +39,6 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorViewportProjection](../../../editorviewportprojection/index.md) | Identifies the projection family represented by neutral Editor viewport navigation state. |
 | [IEditorGizmoSink](../../../ieditorgizmosink/index.md) | Receives transient world-space gizmo geometry from independent Editor extensions. |
 | [IEditorPreviewService](../../../ieditorpreviewservice/index.md) | Provides one shared preview texture bridge for browsers, inspectors, and document canvases. |
+| [PipelineActionIDs](../../../pipelineactionids/index.md) | Identifies the rendering Pipeline feature&#39;s presentation-independent editing actions. |
 | [PipelineDocuments](../../../pipelinedocuments/index.md) | Edits Pipeline sources and typed extension settings without changing canonical rendering assets before Save. |
 

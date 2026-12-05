@@ -6,8 +6,9 @@ title: Inno.Editor.Inspection
 kind: project
 owners:
 - Inno.Editor.Inspection
-sourceFingerprint: 93a3163d68b9a03552276d37c47bb8d69ab76fcc34d474066a920b46978e96c8
+sourceFingerprint: e0b912a67e8ad262493dad48428da839e2710b6915c4df5b429f54bc509acf17
 contracts: []
+outdatedFor: c9cb25e15bb08f4004b34abe8b815a5c7b6066bb15c595b23a16915b47434de5
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 046a81648b3618930110ff3e07336e92c88deb547ba28c012c9b45844dd41734
+sourceFingerprint: 6805f197b43734e8a9c3b4c15da9dc6f4bb7f0c23f89c21696d109b5ae3ebeee
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -23,6 +23,10 @@ outdated: false
 **Parameter `target`:** The clicked range endpoint, which becomes primary.
 
 **Parameter `additive`:** Whether to preserve existing members outside the selected range.
+
+## Returns
+
+The shared action result after pending presentation edits finish and the explicit range is captured.
 
 ## Exceptions
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: editor-script
-sourceFingerprint: 14e219f574520989465481b54498e29ef18580fe6841504c58494e6859bd9ec2
+sourceFingerprint: 4025550c2e9fbc5e2d8f8dfe7b600361bf9f83487f9edf131dbd34cc49da53f9
 apiScope: Runtime
 contracts: []
 

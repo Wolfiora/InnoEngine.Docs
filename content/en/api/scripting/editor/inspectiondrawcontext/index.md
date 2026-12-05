@@ -1,21 +1,18 @@
 ---
 # Generated metadata. Maintained by API synchronization tooling.
-uid: api.inno.editor.inspection.editor-script.5ba42a3ec145607e
-symbol: scripting:Inno.Editor.Inspection:T:InnoEditor.Inspection.InspectionDrawContext
+uid: api.c340435c6f9c32ce9a93ce04a8fcdb2b9ccf53c58ebaca4e64cdc4156cd42137
+symbol: scripting:Inno.Editor.Inspection.ImGui:T:InnoEditor.Inspection.ImGui.InspectionDrawContext
 title: InspectionDrawContext
 kind: api
 owners:
-- Inno.Editor.Inspection
+- Inno.Editor.Inspection.ImGui
 apiSurface: editor-script
-sourceFingerprint: 3c05179c7559ab4320fa98d45c47a3ef2a2a3ed0a6c49043cf8e40effd15574f
+sourceFingerprint: 6f51903d6270223ca7f71fae4092842f6777c797b66c19065697b118a5b39c5d
 apiScope: Editor
-contracts:
-- manual.scripting.use-script-api
-- project.inno-editor-inspection
+contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: xml
 description: null
 outdated: false
-aliases: []
 ---

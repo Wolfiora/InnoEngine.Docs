@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Input.Runtime
 apiSurface: source-clr
-sourceFingerprint: 09344f8f77c8390600270fbeff923cc65a86e027f9e43145bb65953144be37de
+sourceFingerprint: dda203ec9712c6583b47c3c38a64d66ee00d9b747df93e64402699ab18a6c8b4
 contracts:
 - project.inno-input-runtime#frame-and-lifetime-contract
 

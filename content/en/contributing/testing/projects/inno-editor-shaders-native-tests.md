@@ -6,7 +6,7 @@ title: Inno.Editor.Shaders.Native.Tests
 kind: project
 owners:
 - Inno.Editor.Shaders.Native.Tests
-sourceFingerprint: cebd73a79bdd1e5e1d538b329e0adc1d13b6218aeb21ce3c9859c7539b705281
+sourceFingerprint: 1db9af4c0873e3a95d2595d4a27e6d6ed39289cb404783916439dc1c8e8e0470
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

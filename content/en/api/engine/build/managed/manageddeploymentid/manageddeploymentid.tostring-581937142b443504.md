@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.Managed
 apiSurface: source-clr
-sourceFingerprint: 87a010adef98be6b6877bb6062703b1ce9eb13696fefed33a4f5769f95f5bd07
+sourceFingerprint: 24f2b6e075c7c7ee9eaa5e9ccad8550af2303b2b50f49fc67c16a6c2f882c0a6
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Returns
 
-The fully qualified type name.
+The identifier, or an empty string for a default instance.

@@ -6,7 +6,7 @@ title: Inno.Input
 kind: project
 owners:
 - Inno.Input
-sourceFingerprint: bccc923303b0e02a0a6453b7d0a48d8d0e4c574653f03354d09ab696193e2173
+sourceFingerprint: 8eadcef292648bdc1ca4570208fc748f55aa171a4a985c9b580e3e0c55ae9527
 contracts: []
 outdatedFor: 01e89bfb1b9aa79d4937c86aa96cd9eef942ae1e6b31f5c93edec902cef539a1
 

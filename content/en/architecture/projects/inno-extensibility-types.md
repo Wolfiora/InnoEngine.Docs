@@ -6,7 +6,7 @@ title: Inno.Extensibility.Types
 kind: project
 owners:
 - Inno.Extensibility.Types
-sourceFingerprint: 4b0ef563d1b9a23031247108353920daff350ed3f202845e646357fe2d3cfe43
+sourceFingerprint: fb373fead4359ec19f443cc8093d9bf7749785a9a688b8a7043773cae59ce63d
 contracts: []
 outdatedFor: 382245084edf9eedd711380e4a8ab0f6a22da3e5ecd71644f950c8b1f2d267e2
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 11a0d83bb839c58f51b288298809ef7713fac4c8d73ecd5ad4d6667126d9f0c5
+sourceFingerprint: 712af0adf6fb386d78ee77727aa0c1173539cff32e36784427c1e85e9c3b5bf8
 apiScope: Editor
 contracts: []
 
@@ -25,7 +25,7 @@ outdated: false
 
 ## Returns
 
-`true` when a visible and enabled action executed; otherwise, `false`.
+The typed outcome, independent of the action's visual presentation.
 
 ## Exceptions
 
