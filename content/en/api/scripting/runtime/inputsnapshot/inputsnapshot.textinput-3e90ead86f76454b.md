@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Input
 apiSurface: editor-script
-sourceFingerprint: e0a3da4bcd5c6b1248aeb6e151f06247114c2fdd87c6a03b1c55434e330d1f24
+sourceFingerprint: 05bb547b45537e85261491225f1498f6907ed36699ac5991cd0bf4534db57e97
 apiScope: Runtime
 contracts: []
 

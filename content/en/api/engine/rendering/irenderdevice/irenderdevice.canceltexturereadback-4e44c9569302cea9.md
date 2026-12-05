@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering
 apiSurface: source-clr
-sourceFingerprint: e898a536d63696e726043773c88484f822f398205f106278d14ed17d0880264f
+sourceFingerprint: 477008380cf7526ed7af7335403aa94ed4f94c2829ea9f86967c396293a6c4ec
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,8 @@ outdated: false
 
 ## Parameters
 
-**Parameter `readback`:** Pending readback handle.
+**Parameter `readback`:** Readback handle returned by `M:Inno.Rendering.IRenderDevice.BeginTextureReadback(Inno.Rendering.PersistentTextureHandle,System.Int32)`.
+
+## Returns
+
+True when the device has retired the native operation; false when cancellation was accepted but retirement is pending.

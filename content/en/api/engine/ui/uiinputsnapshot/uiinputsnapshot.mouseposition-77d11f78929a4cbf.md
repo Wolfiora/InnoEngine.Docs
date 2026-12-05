@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.UI
 apiSurface: source-clr
-sourceFingerprint: 39bac819976d5b9f84b2468a493b3e2ffa70d819df83cdb8e2d2b014ebf64031
+sourceFingerprint: 91293482b22d454ae17bcf4ff9c1f7ff7bfbafaf6e05c605d0be69931200c906
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

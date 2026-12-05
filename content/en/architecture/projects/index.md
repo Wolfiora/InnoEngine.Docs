@@ -87,18 +87,21 @@ Understand engine, Editor, Build and tooling responsibilities. Start with a Manu
 ## Editor
 
 - [Inno.Editor.Annotations](inno-editor-annotations.md)
+- [Inno.Editor.Application](inno-editor-application.md)
 - [Inno.Editor.Assets.ImGui](inno-editor-assets-imgui.md)
 - [Inno.Editor.Assets](inno-editor-assets.md)
 - [Inno.Editor.Audio](inno-editor-audio.md)
+- [Inno.Editor.Automation](inno-editor-automation.md)
 - [Inno.Editor.Core](inno-editor-core.md)
 - [Inno.Editor.Diagnostics](inno-editor-diagnostics.md)
 - [Inno.Editor.Exporting](inno-editor-exporting.md)
 - [Inno.Editor.Graph.ImGui](inno-editor-graph-imgui.md)
 - [Inno.Editor.Graph](inno-editor-graph.md)
-- [Inno.Editor.Hosting](inno-editor-hosting.md)
 - [Inno.Editor.ImGui](inno-editor-imgui.md)
+- [Inno.Editor.Inspection.ImGui](inno-editor-inspection-imgui.md)
 - [Inno.Editor.Inspection](inno-editor-inspection.md)
 - [Inno.Editor.Interactions](inno-editor-interactions.md)
+- [Inno.Editor.Interactive](inno-editor-interactive.md)
 
 - [Inno.Editor.Panel.FileBrowser](inno-editor-panel-filebrowser.md)
 - [Inno.Editor.Panel.GameView](inno-editor-panel-gameview.md)
@@ -110,6 +113,8 @@ Understand engine, Editor, Build and tooling responsibilities. Start with a Manu
 - [Inno.Editor.Panel.ShaderEditor](inno-editor-panel-shadereditor.md)
 - [Inno.Editor.Panel.Stats](inno-editor-panel-stats.md)
 - [Inno.Editor.PlayMode](inno-editor-playmode.md)
+- [Inno.Editor.Project](inno-editor-project.md)
+- [Inno.Editor.ProjectTests](inno-editor-projecttests.md)
 - [Inno.Editor.Rendering](inno-editor-rendering.md)
 - [Inno.Editor.Scene](inno-editor-scene.md)
 - [Inno.Editor.Scripting](inno-editor-scripting.md)
@@ -195,6 +200,7 @@ Understand engine, Editor, Build and tooling responsibilities. Start with a Manu
 ## Tooling
 
 - [Inno.Tooling.Architecture](inno-tooling-architecture.md)
+- [Inno.Tooling.Cli](inno-tooling-cli.md)
 - [Inno.Tooling.Documentation](inno-tooling-documentation.md)
 - [Inno.Tooling.Validation](inno-tooling-validation.md)
 

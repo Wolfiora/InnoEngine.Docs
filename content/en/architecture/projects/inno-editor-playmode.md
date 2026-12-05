@@ -6,8 +6,9 @@ title: Inno.Editor.PlayMode
 kind: project
 owners:
 - Inno.Editor.PlayMode
-sourceFingerprint: 5b06984f0184f80c4b549e94005bb42e112fdc708616b651d4014bb18f5c85c2
+sourceFingerprint: 37376705583619aa292922d2e5a166ff6113b1ece41bb9bf88ce49071a3a3eb7
 contracts: []
+outdatedFor: f2fdd2de61900dcca9f5db7bfb02901be1ca8e1ba4329816389bc8020aa9e8bd
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -56,7 +57,7 @@ public static class Example0
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/features/Inno.Editor.PlayMode/Inno.Editor.PlayMode.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/features/Inno.Editor.PlayMode/Inno.Editor.PlayMode.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
 
 ## API reference
 

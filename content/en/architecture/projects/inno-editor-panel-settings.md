@@ -6,8 +6,9 @@ title: Inno.Editor.Panel.Settings
 kind: project
 owners:
 - Inno.Editor.Panel.Settings
-sourceFingerprint: da97fbd2ee085800ea30b225a32ac57e0b56da5f6cacdeb84930d45f15a04684
+sourceFingerprint: ff0dee6a3f8a2c6a1e1959969bfa0d704bc85f2a47bbb6fc02487e2529089d05
 contracts: []
+outdatedFor: a189530237669495434289783c3841664652311fb778fb6b0d3601b2ea777a38
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -105,4 +106,4 @@ public sealed class GameplaySettingsEditor : ProjectSettingEditor<GameplaySettin
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/panels/Inno.Editor.Panel.Settings/Inno.Editor.Panel.Settings.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/panels/Inno.Editor.Panel.Settings/Inno.Editor.Panel.Settings.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.

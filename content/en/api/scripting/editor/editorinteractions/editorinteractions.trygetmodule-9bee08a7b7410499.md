@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: aa901915588b74d2f376534e595ad514e340ac0fc924aca308d0c489ca62a50d
+sourceFingerprint: c769f4656a7c7c09e681a895376677a3ef5dc607b2d8659b2a85deba9e636b41
 apiScope: Editor
 contracts: []
 
@@ -19,7 +19,7 @@ outdated: false
 
 ## Type parameters
 
-**Type parameter `TModule`:** The feature module contract to resolve.
+**Type parameter `TModule`:** The feature module type or an interface implemented by a started module; host services are not searched.
 
 ## Parameters
 

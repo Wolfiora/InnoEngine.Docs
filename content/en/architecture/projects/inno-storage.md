@@ -6,8 +6,9 @@ title: Inno.Storage
 kind: project
 owners:
 - Inno.Storage
-sourceFingerprint: a2afc78c1084a21d1610d5420cf492710543233adda83ce43bcb61b92dc8dcdb
+sourceFingerprint: 408dab2a9105abcb0a92240b1d313ffe04f0048236195f9515479f22bb7b4286
 contracts: []
+outdatedFor: a61bc85e938c1ee4e92d1b83a0909c1f41f1db5d4a5dcfa48c702b2acdecf50e
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -38,6 +39,8 @@ All five operations accept cancellation. `ExistsAsync` reports presence; `ReadAs
 Atomic replacement applies to one operation. A write followed by a read, or a sequence of writes to different keys, is not a multi-operation transaction. The application owns its serialized format and coordination between writers.
 
 `StorageExecutionContext` borrows a service through the shared strict last-in-first-out execution scope. The static `Storage` facade has no independent state and fails explicitly outside an active scope. Session integration owns the service and accepted asynchronous work; facade callers do not dispose it themselves. Await operations and pass the appropriate cancellation token. Completion does not promise a return to the UI owner thread.
+
+Store the encoded candidate as a complete value. On load, let the session decode and validate the candidate before replacing live game state; storage owns persistence and the codec owns decoding.
 
 ## API reference
 

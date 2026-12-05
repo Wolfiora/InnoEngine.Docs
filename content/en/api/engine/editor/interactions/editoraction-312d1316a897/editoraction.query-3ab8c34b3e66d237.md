@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 156c446f9ffc124ae4b8bc1c2969788760d3f088f492a6afed360d05e767043f
+sourceFingerprint: 40e127b4e454cc5981b47f02ae8668de65a4ab50cb5f6953cca73f40439c95b9
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,4 +22,4 @@ outdated: false
 
 ## Returns
 
-The validated editor action state that represents the completed operation.
+The typed availability, or an InvalidArguments refusal when the context does not match the declared types.

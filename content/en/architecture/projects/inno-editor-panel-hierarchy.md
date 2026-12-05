@@ -6,8 +6,9 @@ title: Inno.Editor.Panel.Hierarchy
 kind: project
 owners:
 - Inno.Editor.Panel.Hierarchy
-sourceFingerprint: 70f43e5f89e0ef97267c158d9512be5f61d9361de65bdc63c74ad11134225859
+sourceFingerprint: 3b01b938ebab2e78ac653a6c56afc50026802238dbf81057211d28a4b41c3847
 contracts: []
+outdatedFor: 5b6479362d2d32d8cc98689af41dfad3f79229f6857c7570403371d8eb799a08
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -42,7 +43,7 @@ using Inno.Editor.Scene;
 using Inno.Scene;
 
 [EditorAction("sample/scene/activate", "panel/scene.hierarchy")]
-[EditorMenu("panel/scene.hierarchy", "Set Active Scene", order: 500)]
+[EditorMenu("sample/scene/activate", "panel/scene.hierarchy", "Set Active Scene", order: 500)]
 public sealed class ActivateSceneAction : EditorAction<GameScene>
 {
     private readonly IEditorSceneWorkspace m_workspace;
@@ -50,14 +51,17 @@ public sealed class ActivateSceneAction : EditorAction<GameScene>
     public ActivateSceneAction(IEditorSceneWorkspace workspace)
         => m_workspace = workspace;
 
-    protected override void Execute(EditorActionContext<GameScene> context)
-        => m_workspace.SetActiveScene(context.target);
+    protected override EditorActionResult Execute(EditorActionContext<GameScene> context)
+    {
+        m_workspace.SetActiveScene(context.target);
+        return EditorActionResult.Success();
+    }
 }
 ```
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/panels/Inno.Editor.Panel.Hierarchy/Inno.Editor.Panel.Hierarchy.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/panels/Inno.Editor.Panel.Hierarchy/Inno.Editor.Panel.Hierarchy.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
 
 ## API reference
 

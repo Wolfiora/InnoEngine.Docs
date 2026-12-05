@@ -22,4 +22,5 @@ Find types in this project category. Each type links to its exact declarations a
 | [PresentationBackendProvider](presentationbackendprovider/index.md) | Describes an explicitly composed host presentation implementation and its creation boundary. |
 | [PresentationFeatures](presentationfeatures/index.md) | Describes optional capabilities requested from a host presentation backend. |
 | [PresentationTextureHandle](presentationtexturehandle/index.md) | Identifies a renderer-owned texture through an opaque host-presentation token. |
+| [PresentationViewportInput](presentationviewportinput/index.md) | Copies one interactive image&#39;s final presentation state without retaining backend controls. |
 

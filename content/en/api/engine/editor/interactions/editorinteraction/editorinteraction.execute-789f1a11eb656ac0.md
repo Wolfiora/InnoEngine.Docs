@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 2788d389e4f029b254bf8f4cc169f8419de33a61cee04171a6965635a6fab172
+sourceFingerprint: 3cdacdc6c31b953260ac36103eb03eb6400c94181b4c3b9d0eb235b7e5703715
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -24,7 +24,7 @@ outdated: false
 
 ## Returns
 
-`true` when a visible and enabled action executed; otherwise, `false`.
+The typed outcome, independent of the action's visual presentation.
 
 ## Exceptions
 

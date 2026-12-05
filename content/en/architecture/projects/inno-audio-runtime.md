@@ -6,10 +6,11 @@ title: Inno.Audio.Runtime
 kind: project
 owners:
 - Inno.Audio.Runtime
-sourceFingerprint: a32f623a2d30a5b75141ce6a7beb4cfbf6c5d0d51194460f7226cf59aeb4a120
+sourceFingerprint: f5506890bfc5c7584f774a911db2c8458442281cec6b8797a23cca81afc49d4f
 contracts:
 - architecture.audio-lifetime#ownership-and-generation-contract
 - architecture.audio-lifetime#retirement-and-failure-contract
+outdatedFor: 7e58b449276e3a7060de5e22840550f0d611659c8c9e2872384eda320393b7b7
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -53,6 +54,8 @@ Providers belong exclusively to the existing type-catalog generation. Candidate 
 `contentStatistics` exposes host-side snapshot capacity, accepted contributions and rejected providers without retaining plugin objects. It is distinct from `Audio.statistics` and the device ABI, and resets on device replacement.
 
 The detailed [ownership, retirement and recovery contract](../audio-lifetime.md) covers pending resources, preload rollback, event backpressure, mixer replacement and suspended applications. It is required reading for standalone hosts and backend implementers.
+
+The runtime acquires its session resources in `OnActivate`. For an offline device, render interleaved samples into the caller's buffer through `RenderOffline`.
 
 ## API reference
 

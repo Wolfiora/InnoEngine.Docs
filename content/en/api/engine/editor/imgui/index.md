@@ -18,7 +18,6 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorDragDropRenderer](editordragdroprenderer/index.md) | Bridges managed editor drag sessions to the native ImGui payload API. |
 | [EditorDrawList](editordrawlist/index.md) | A pointer-free drawing borrow valid only in its original window, UI session and frame. |
 | [EditorDropWidgetResult](editordropwidgetresult/index.md) | Reports the preview and delivery state of an ImGui editor drop target. |
-| [EditorGameInputCapture](editorgameinputcapture/index.md) | Routes platform input to the Play session only while the visible Game View owns focus. |
 | [EditorIconCatalog](editoriconcatalog/index.md) | Describes the host&#39;s complete standard glyph vocabulary as immutable presentation values. |
 | [EditorMenuRenderer](editormenurenderer/index.md) | Renders immutable editor menu models through ImGui. |
 | [EditorPalette](editorpalette/index.md) | Defines the complete editor color palette in one theme surface. |

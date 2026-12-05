@@ -19,6 +19,6 @@ outdated: false
 aliases: []
 ---
 
-Domain identifiers are runtime-only values. They must never be serialized or used as persistent object identity.
+Use the domain together with the runtime ID when addressing an object within a running session. Store the object's persistent GUID when saving a reference.
 
 [Register and release an identity object](../../../../../manual/register-identity.md) shows the owner and lifetime sequence. Read the [shared lifecycle and failure contracts](../../../../../architecture/projects/inno-core-identity.md#lifecycle-and-failure-contracts) before using these members.

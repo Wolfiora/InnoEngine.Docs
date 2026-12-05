@@ -6,8 +6,9 @@ title: Inno.Editor.Graph.ImGui.Tests
 kind: project
 owners:
 - Inno.Editor.Graph.ImGui.Tests
-sourceFingerprint: 8b3318803b38254f8ea8cbeb01df075d10ea999a8deb14bef8d0111ad95ac754
+sourceFingerprint: d609df243c0ebf28afb1352978f7d6c166ee9b13997aa6612d1358f777b31785
 contracts: []
+outdatedFor: 170de747fff646f79dbab59ea14309d0e1cd1218d58a98b56837da88a6c11f1d
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -23,8 +24,10 @@ outdated: false
 
 Graph canvas fixtures cover projection, hit testing, marquee selection, navigation and port geometry.
 
+[ShiftBoxSelectionKeepsTheExistingSelectionAndAddsIntersectingNodes](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/presentation/Inno.Editor.Graph.ImGui.Tests/GraphCanvasPointerTests.cs) is a source entry point for this suite.
+
 ## Environment and execution
 
 Inspect [the actual plan](../../validate-change.md) rather than interpreting a layer label as proof of native independence. Test filtering cannot remove a build dependency.
 
-[Browse the pinned graph canvas owner](https://github.com/Wolfiora/InnoEngine/tree/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/presentation/Inno.Editor.Graph.ImGui.Tests).
+[Browse the pinned graph canvas owner](https://github.com/Wolfiora/InnoEngine/tree/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/editor/presentation/Inno.Editor.Graph.ImGui.Tests).

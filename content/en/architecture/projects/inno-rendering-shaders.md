@@ -88,7 +88,7 @@ public static class ShaderIrExample
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/services/rendering/Inno.Rendering.Shaders/Inno.Rendering.Shaders.csproj) defines the host declarations. Source API extraction does not establish script visibility, native behavior or completed generation retirement.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/services/rendering/Inno.Rendering.Shaders/Inno.Rendering.Shaders.csproj) defines the host declarations. Source API extraction does not establish script visibility, native behavior or completed generation retirement.
 
 ## API reference
 

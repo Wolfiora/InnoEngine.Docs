@@ -6,8 +6,9 @@ title: Inno.Core.Events
 kind: project
 owners:
 - Inno.Core.Events
-sourceFingerprint: b03a1e3a63539709d72e8bc71782297dda98058edf7bfa144d88b68d365de3c8
+sourceFingerprint: 3e24ccc34e99b9c6815decb6034d3e97add1dab03025d5685d5eb7b662f07660
 contracts: []
+outdatedFor: 706c2d18cc8eb0c338fc63f4fbd01f73cd5c5549c66e577c1aa67893f65030ca
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -49,6 +50,8 @@ The task guide explains explicit rejection, the valid use of `DiscardPending`, a
 ## Reference
 
 [Browse exact event, dispatcher and hub declarations](../../api/engine/core/events/index.md).
+
+Text composition and committed text are distinct events. A gamepad connection or disconnection also has its own event, allowing the session to release held controls when a device goes away.
 
 ## Logical script references
 

@@ -6,9 +6,9 @@ title: Inno.UI
 kind: project
 owners:
 - Inno.UI
-sourceFingerprint: 062cad95f4b68b812ca0951c54a274510ce95b99f766af6136da0ef381d581f3
+sourceFingerprint: 730efecf943ea938d3b3979698215a155e388fd70b0800c686a413e72f35d030
 contracts: []
-outdatedFor: e43346515dcbcfa8c5bd745e5bf8ee562f1f21a57476db238169938252a3b54b
+outdatedFor: d1e1a5a2bcb140dc6eec185c4b872e3a728801cf3a2b398d352370ac0bdf78d0
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -45,6 +45,8 @@ Read [UI lifetimes](../ui-lifetime.md) and [render-frame consumption](../../exte
 ## Reference
 
 [Browse types and exact member contracts](../../api/engine/ui/index.md).
+
+A `UIInputSnapshot` retains the ordered input snapshot. Use `MapPointer` for an embedded surface so individual pointer transitions and the final mouse position use the same coordinate transform.
 
 ## Logical script references
 

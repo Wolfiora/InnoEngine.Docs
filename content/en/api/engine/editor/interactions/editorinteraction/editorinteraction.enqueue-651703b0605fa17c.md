@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: d10b1915305c522f26e8994d699b2cb594a04d1594cf3eea97f4aebb3568af9a
+sourceFingerprint: f6c99e08338ffae8286feebc7c8a7f318cd8a3a4d6d9289c68135fae140a1068
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -20,7 +20,7 @@ outdated: false
 
 **Parameter `action`:** The stable action name.
 
-**Parameter `argument`:** An optional action argument.
+**Parameter `argument`:** An optional borrowed argument copied during this call; the queue does not retain its instance.
 
 ## Exceptions
 

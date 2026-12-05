@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Engine.Default
 apiSurface: source-clr
-sourceFingerprint: bacd1c9e6b752e9a60ada43fea1e858182c9734042d00e5843fdd6ab6eb0d0f9
+sourceFingerprint: c0304c2dcac60275a03f1afcf8fa4b133afddafa093e46d0a071412562edb454
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,4 +22,4 @@ outdated: false
 
 ## Returns
 
-A frozen host-lifetime factory list that is never inserted into a session pipeline.
+The bindings owned by the host pipeline.

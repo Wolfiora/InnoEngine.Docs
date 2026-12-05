@@ -6,8 +6,9 @@ title: Inno.Editor.Audio
 kind: project
 owners:
 - Inno.Editor.Audio
-sourceFingerprint: 73572fc85253480b61ee486fb336acd89e0cba06b00695dc5c9cfb6f7304fdc6
+sourceFingerprint: 94a50262ebec991b288ef46bdccd6b5d68f2877950697994e8003a9745bc8cd3
 contracts: []
+outdatedFor: b415d60ab5067b0c74c4eacb95fe29e0c39cbc7ab1b5a1a243bdd443eb26ef56
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -54,7 +55,7 @@ static AudioVoiceHandle Preview(
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/features/Inno.Editor.Audio/Inno.Editor.Audio.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/features/Inno.Editor.Audio/Inno.Editor.Audio.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
 
 ## API reference
 

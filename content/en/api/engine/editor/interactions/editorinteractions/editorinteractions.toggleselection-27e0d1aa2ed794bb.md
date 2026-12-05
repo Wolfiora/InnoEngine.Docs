@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 1f26f2d77eaf1f7672f47924c4deeea79c6c744d687aae9133b86da36a170d19
+sourceFingerprint: 6de0d956be36382cd7fc9a1476a5acdeb085b6392a7261c631c71e2045dd31eb
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -19,6 +19,10 @@ outdated: false
 ## Parameters
 
 **Parameter `target`:** A currently registered selection target.
+
+## Returns
+
+The shared action result; rejected execution preserves the selection.
 
 ## Exceptions
 

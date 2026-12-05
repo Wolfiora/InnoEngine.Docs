@@ -6,7 +6,7 @@ title: Inno.Scripting.Reload
 kind: project
 owners:
 - Inno.Scripting.Reload
-sourceFingerprint: 71f21f93cf66cca97d6a9d9e0a8585c63fa0796af5361b4994e388d61fae3de6
+sourceFingerprint: 8c7ed1cbc395acdff4f8b2ad45d5e7df4fcb765e31243e18e3d24d1231d0bcaf
 contracts: []
 outdatedFor: c472055415350e843ee98be95e883272d0b4304dc9210cc469a42f394ab161d0
 
@@ -43,6 +43,8 @@ The caller disposes the reload host to remove observations, cancel and drain com
 `CancelCompilation(operationID)` checks that identity under the owner lock and publishes cancellation state before signaling cancellation. `canCancel` reflects the actual compilation stage and resource ownership; do not infer it from a displayed percentage. Cancellation still requires owned work to drain.
 
 Progress contains no plugin instance, `Type` or delegate. Observing it does not weaken candidate publication, Missing recovery, GC/finalizer/weak-reference verification or the Faulted gate.
+
+The host supplies the diagnostic hub to `ScriptReloadHost`. The reload host owns its activation reporter and retires it with the generation's diagnostic routing.
 
 ## API reference
 

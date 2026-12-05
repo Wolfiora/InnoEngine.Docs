@@ -25,7 +25,7 @@ export function editorialCheck(report, { sha, runUrl, annotationLimit = 100 }) {
   const warnings = report.warnings.map(warning => warning.code === 'ReviewRequired' ? { ...warning, code: 'Outdated' } : warning);
   for (const warning of warnings) {
     const validScope = (apiCodes.has(warning.code) && /^content\/en\/api\/(engine|scripting)\/.+\.md$/.test(warning.path))
-      || (projectCodes.has(warning.code) && /^content\/en\/architecture\/projects\/.+\.md$/.test(warning.path));
+      || (projectCodes.has(warning.code) && /^content\/en\/(architecture|contributing\/testing)\/projects\/.+\.md$/.test(warning.path));
     requireValue(validScope && typeof warning.symbol === 'string' && warning.symbol.length > 0
       && typeof warning.message === 'string' && warning.message.length > 0 && warning.message.length <= 4000
       && !warning.path.includes('\\') && !warning.path.includes(':')

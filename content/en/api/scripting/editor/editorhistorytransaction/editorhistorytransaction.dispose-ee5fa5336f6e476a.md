@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 2e98741baa18f112a2ff1492742dec6d6b9c8960cb4c51079af5488281b721c6
+sourceFingerprint: 0521701c32058e17019596ce34171fccaaa260639b209638ec1bea8f01c3c8b1
 apiScope: Editor
 contracts: []
 
@@ -16,3 +16,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** Rollback failed. A state-preserving failure retains this transaction for an explicit retry; a compensation failure faults History. Neither failure implicitly commits edits.

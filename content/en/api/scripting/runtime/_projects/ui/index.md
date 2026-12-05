@@ -28,7 +28,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [UIEvent](../../uievent/index.md) | Describes one queued document event after a context update. |
 | [UIEventType](../../uieventtype/index.md) | Identifies one document event made visible to game code. |
 | [UIExecutionContext](../../uiexecutioncontext/index.md) | Binds one UI service to the current asynchronous execution context. |
-| [UIInputSnapshot](../../uiinputsnapshot/index.md) | Carries one immutable input snapshot across the UI backend boundary. |
+| [UIInputSnapshot](../../uiinputsnapshot/index.md) | Carries an immutable session frame and an explicit pointer mapping into a UI surface. The backend consumes snapshot.changes in delivery order; composition and devices remain readable without retaining platform buffers or plugin instances. |
 | [UIMeshHandle](../../uimeshhandle/index.md) | Identifies one backend-owned immutable mesh generation. |
 | [UIMeshUpdate](../../uimeshupdate/index.md) | Publishes one immutable mesh generation to a rendering plugin. |
 | [UIRenderFrame](../../uirenderframe/index.md) | Contains incremental resource changes and ordered draw commands for one UI context. |

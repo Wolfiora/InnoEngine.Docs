@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Storage
 apiSurface: source-clr
-sourceFingerprint: 3c8fc5240a8cf0eb221e9c6ef17e93f437705f131fe8dd59a5060c018580148b
+sourceFingerprint: 24f18d46e6271166861153c6031724b59a613ae7deb4118a2c5eda582f7d892a
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,4 @@ outdated: false
 
 ## Returns
 
-A task that completes after the value is durably replaced.
+A task that completes after atomic replacement under the selected sandbox's retention policy.

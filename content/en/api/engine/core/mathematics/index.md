@@ -17,6 +17,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [MathHelper](mathhelper/index.md) | Contains commonly used precalculated values and mathematical operations. |
 | [Matrix](matrix/index.md) | Represents a mutable four-by-four transformation matrix using column-vector multiplication. |
 | [Quaternion](quaternion/index.md) | Represents a rotation as a normalized four-component quaternion. |
+| [RandomStream](randomstream/index.md) | Produces a deterministic pseudorandom sequence from an explicit seed. |
 | [Rect](rect/index.md) | Represents an axis-aligned rectangle with float coordinates. Coordinates assume Y-axis points upwards (top smaller than bottom). |
 | [RectInt](rectint/index.md) | Represents an axis-aligned rectangle with integer coordinates. Coordinates assume Y-axis points upwards (top smaller than bottom). |
 | [Vector2](vector2/index.md) | Represents a mutable vector2 value with component-wise arithmetic semantics. |

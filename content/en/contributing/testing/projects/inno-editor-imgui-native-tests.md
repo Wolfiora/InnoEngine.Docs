@@ -6,8 +6,9 @@ title: Inno.Editor.ImGui.Native.Tests
 kind: project
 owners:
 - Inno.Editor.ImGui.Native.Tests
-sourceFingerprint: 7c2a9e8429b5c4ecefe455e9c716e8365332343fc8801c801bcdb19c4b867794
+sourceFingerprint: 2ab582cf829665d5a20d85be87dfaed9694eb617d072b8481124a52b593140e4
 contracts: []
+outdatedFor: c5684b0adf161be8859a40462f53f7f7ab7f1f0e5ba3fdd9345f7be117ac23f3
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -33,7 +34,7 @@ Font retirement compares live memory from one full GC snapshot (heap size minus 
 
 The project declares the `native` layer. This native suite requires the selected Editor deployment. Win32/Cocoa surface kinds come from the real host and agree with its SDL main window. macOS window cases execute from the test assembly's main-thread process entry; an ordinary xUnit worker cannot assume Cocoa ownership. Required cases remain isolated. Disable automatic imgui.ini persistence; explicit file scenarios own their own temporary roots. These tests do not certify subjective focus, dragging or visual quality.
 
-Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/presentation/Inno.Editor.ImGui.Native.Tests/Inno.Editor.ImGui.Native.Tests.csproj) contains the actual references and metadata.
+Generate and inspect [one validation plan](../../validate-change.md), then execute that plan with its evaluated target, product and output properties. A focused test filter helps diagnosis; it does not replace required owner evidence. [The pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/presentation/Inno.Editor.ImGui.Native.Tests/Inno.Editor.ImGui.Native.Tests.csproj) contains the actual references and metadata.
 
 ## Scenario reference
 
@@ -41,14 +42,14 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Im Gui Interaction Options
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/presentation/Inno.Editor.ImGui.Native.Tests/ImGuiInteractionOptionsTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/presentation/Inno.Editor.ImGui.Native.Tests/ImGuiInteractionOptionsTests.cs). Representative entry points:
 
 - `ProductInteractionConventionsAreExplicitAndImmutable`
 - `WheelDirectionCannotSilentlyDisableOrAmplifyInput`
 
 ### Viewport Metrics
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/presentation/Inno.Editor.ImGui.Native.Tests/ViewportMetricsTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/presentation/Inno.Editor.ImGui.Native.Tests/ViewportMetricsTests.cs). Representative entry points:
 
 - `FrameRefreshesDrawableMetricsWithoutAPlatformScaleCallback`
 - `MetricRefreshPreservesRequestedViewportGeometry`
@@ -57,7 +58,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Viewport Retirement
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/presentation/Inno.Editor.ImGui.Native.Tests/ViewportRetirementTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/presentation/Inno.Editor.ImGui.Native.Tests/ViewportRetirementTests.cs). Representative entry points:
 
 - `FaultedRetirementRetainsWindowRendererAndApplicationOwners`
 - `DetachedWindowRemainsAliveUntilRenderingAcknowledgesRetirement`
@@ -66,7 +67,7 @@ Representative entry points are checked against the pinned source. The linked fi
 
 ### Widget Layout
 
-[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/baed28a5cf8aa268df22d254c314f3ec86a8eb2f/tests/composition/editor/presentation/Inno.Editor.ImGui.Native.Tests/WidgetLayoutTests.cs). Representative entry points:
+[Read the complete assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/presentation/Inno.Editor.ImGui.Native.Tests/WidgetLayoutTests.cs). Representative entry points:
 
 - `PropertyRowsWrapWithinTwoToThreeColumnsWithoutScrollbars`
 - `BoundedSelectorsOpenDownwardAndScrollOnlyWhenRequired`

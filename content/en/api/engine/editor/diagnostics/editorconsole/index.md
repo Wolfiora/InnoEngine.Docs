@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Diagnostics
 apiSurface: source-clr
-sourceFingerprint: 3361215b498220c494a0883e88402e9570c439fb833aa4204e4cc2b5c883955a
+sourceFingerprint: 044bf6f735af3fd40e8b5a200e3d0766b81d16954b9586fa1ca6bbea3a2af398
 contracts:
 - api.projects.inno-editor-diagnostics#lifetime-and-policy
 

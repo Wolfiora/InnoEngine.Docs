@@ -6,8 +6,9 @@ title: Inno.Scripting.Compiler
 kind: project
 owners:
 - Inno.Scripting.Compiler
-sourceFingerprint: a7d221fb32b969fd1bf00f435742b13f5f6aeedc74e8b176aba9eaef53be7655
+sourceFingerprint: b1ad3ba4edefc54215c675ffdf7074f8eee6e11eaa7e62b6d153b4cc3829f04c
 contracts: []
+outdatedFor: 494893a011daafc051287e992cba4419286619ce3dd5f8ae2e6df1913c5a4628
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -78,6 +79,8 @@ static bool AdvanceSampleImport(
 ```
 
 The function advances one already owned import; its false result means the operation needs another owner-frame opportunity, not that the transaction failed. Handle exceptions and dispose the transaction through its actual owner. See [sample import](../../manual/assets/import-samples.md) for source activation and rollback boundaries.
+
+Pass `ScriptRuntimeDeploymentInputs` to the runtime deployment compilation. The selected Player supplies separate reference and generator directories, independent of the Editor's authoring compilation.
 
 ## API reference
 

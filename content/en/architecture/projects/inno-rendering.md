@@ -6,8 +6,9 @@ title: Inno.Rendering
 kind: project
 owners:
 - Inno.Rendering
-sourceFingerprint: 984c545574d3684e008fa7a94ba310536c9f533825f909937ab88bed934db3c0
+sourceFingerprint: 27d25a3d8d9649913f9fd2d949ae6bfb06a64c7f9abfea4397fba47cf08d2057
 contracts: []
+outdatedFor: a3ab26776c2ec51ebff02fbde405b821bf17da124e2b243df36afca3821076ee
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -62,6 +63,8 @@ static RenderGraphValidationResult ValidateGraph(RenderGraphBuilder graph)
     return graph.Validate();
 }
 ```
+
+Keep a pending readback with its device until it completes or retires. The caller that requested the readback must observe its result before releasing the dependent resources.
 
 ## Source boundary
 

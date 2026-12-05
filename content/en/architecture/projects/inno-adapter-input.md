@@ -6,8 +6,9 @@ title: Inno.Adapter.Input
 kind: project
 owners:
 - Inno.Adapter.Input
-sourceFingerprint: de6bde8a77b59580ed3681d109c626978f5230c0f1e66869853257cd3b31fdc4
+sourceFingerprint: 43a1bac872a8482cca694da5e466d6d7d1afeb4fe2f469c8df48be52d616e6c3
 contracts: []
+outdatedFor: 3004f9830fe463c5a8615180fbfc20aae2990a21e1ec37454a52a0e95e544a83
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -46,6 +47,8 @@ The backend synchronizes event accumulation and capture. The source's compositio
 A new provider implements the neutral creation boundary and registers a stable ID in the actual composition. Do not add a second event bus or have every session consume a global destructive queue. Input runtime, Shell lifecycle and Editor GameView capture tests cover different parts of consumption, focus, window and session isolation.
 
 See [frame snapshots](inno-input.md) and [runtime ownership](inno-input-runtime.md) before implementing a provider. Native translation needs the relevant platform integration evidence in addition to neutral tests.
+
+When an input backend attaches, the event source supplies the connected gamepads. Subsequent connections, disconnections and text-input requests follow the existing session and window owners.
 
 ## API reference
 

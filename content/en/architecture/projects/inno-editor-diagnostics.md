@@ -6,11 +6,11 @@ title: Inno.Editor.Diagnostics
 kind: project
 owners:
 - Inno.Editor.Diagnostics
-sourceFingerprint: b734f8ff9646d070850b4987c4f00bd37b70cad4d3c31cdc576b0f4ad105c93e
+sourceFingerprint: 314b5d0107291c72a75f129c1d8868e3c187c41d03dadbb54c87a5fbd27abcdc
 contracts:
 - manual.editor.console
 - architecture.ownership
-outdatedFor: dec14e329341ced68f2785d420d585b8e97fcf143baeccc1be14fb3ae8439e31
+outdatedFor: 0896dd03680fd1183a58675234773b05d8346c124cbbc0399289c884a824d57e
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -39,6 +39,8 @@ Grouping includes entry kind, severity, source, code, message, location, stack i
 The host creates and starts the Console with its logging router, diagnostic hub and Play Mode source. Start registers sinks and a state-change subscription; failed startup compensates those registrations. Dispose ends those subscriptions and ownership. Snapshot models do not transfer ownership of the producing services to a panel.
 
 Ordinary log capacity is bounded and clamps to at least 16 entries. The default Clear-on-Play policy is enabled. Its user-facing persisted value lives at `Editor/Diagnostics/Console/Clear on Play`; the panel does not maintain another toolbar or layout preference for it. Apply, Undo and Redo update the backend through the Settings owner.
+
+The Console clear action is `console/clear`. The diagnostics feature owns it, so a menu, shortcut or attached client clears the same log history. Active producer diagnostics keep their own lifetime.
 
 ## API reference
 

@@ -6,8 +6,9 @@ title: Inno.Core.Mathematics
 kind: project
 owners:
 - Inno.Core.Mathematics
-sourceFingerprint: 0347b7d400e5b89f85a5adc2cf989f603b8976b9d9c807e564fe730b5ab9f232
+sourceFingerprint: 7ebfdff797fc0d5ea77958d251e9f0c9eb7dff53ddedc30f05af2c83eff277b6
 contracts: []
+outdatedFor: 4e22e9a22323ee4d7935e3a4f6a8068b59305bea6559b58e173edaaeb7a3565e
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -34,6 +35,8 @@ Small-scale decomposition returns false, and near-singular inversion returns ide
 Color construction clamps channels, but byte conversion assumes already normalized finite fields. `ToUInt32ARGB` currently produces numeric `0xAABBGGRR`; it does not perform color-space or alpha-convention conversion. SIMD acceleration is an implementation choice, not a new ownership or precision contract.
 
 The Runtime script export declarations select the main math types under `InnoEngine.Mathematics`; the lower-level `SimdMath` helper is an internal implementation detail, not a public API. This CLR inventory is not a script compilation or platform execution certificate.
+
+Construct a `RandomStream` with an explicit seed when a preview or test must reproduce a sequence. Keep the stream with its owner so another session cannot advance it.
 
 ## API reference
 

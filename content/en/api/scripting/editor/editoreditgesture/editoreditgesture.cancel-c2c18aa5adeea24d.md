@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: c0e2065a8fc50a1e45f0255b6645e7b680ee31cd37986c9db01fcab36cfc004c
+sourceFingerprint: 89da095eeddf7879a6ff2219647a84c39db06efb1f116a89bc4d0d68c45e2542
 apiScope: Editor
 contracts: []
 
@@ -19,8 +19,4 @@ outdated: false
 
 ## Returns
 
-The rollback outcome; a state-preserving failure keeps this gesture active for retry.
-
-## Exceptions
-
-**Exception `T:System.InvalidOperationException`:** The gesture is finished or a nested transaction remains active.
+The rollback outcome, including an explicit unavailable result for an already retired operation.

@@ -6,9 +6,10 @@ title: Inno.Editor.Annotations
 kind: project
 owners:
 - Inno.Editor.Annotations
-sourceFingerprint: 58bc4cff404225de5a720dc232ea6ef8aa0ab0557580a9cae5d54c4a673044af
+sourceFingerprint: 17a28c83dae79431d098c57ff7da4cfdbc2e69180cfb616a38f73ca2ce884056
 contracts:
 - architecture.ownership
+outdatedFor: 1a6c57d1440022f7249f48a216ec3222211c3f76f05d49147e8dc8fa304fca48
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -73,6 +74,8 @@ Host Editor code uses `Inno.Editor.Annotations`; authoring scripts use `InnoEdit
 Derive from `InspectorPresentationAttribute` to introduce metadata and provide the corresponding `InspectorAttributeDrawer` through the Inspection extension system. Store only scalar values, strings and enums. An attribute has no protected lifecycle hook and must not own services or live resources.
 
 Drawers rebuild with the TypeCache generation. Static retention of collectible types would prevent retirement. The source reference describes the CLR contracts; correct authoring erasure and script export remain separate validation obligations.
+
+Inspector attributes supply presentation metadata. Keep the serialized value on its declaring type and submit changes to the editing service that owns the object.
 
 ## API reference
 

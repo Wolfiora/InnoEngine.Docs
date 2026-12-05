@@ -6,8 +6,9 @@ title: Inno.Editor.Panel.FileBrowser
 kind: project
 owners:
 - Inno.Editor.Panel.FileBrowser
-sourceFingerprint: 18e8c87ee0221bddaa07d634021a765f89e4c3c22f408ca839854fce2251e55a
+sourceFingerprint: 682feccc176b22d4f53782fe41f2029ce01a48aea9b1c7ba31018aa84c0b6fb3
 contracts: []
+outdatedFor: 4d00f679f28f00091f29147ebfc7fdb31995c0df5fc4ce35e2e2bb19d4c497e4
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -61,12 +62,14 @@ using Inno.Editor.Assets;
 using Inno.Editor.Interactions;
 
 [EditorAction("example.source.reimport", "panel/asset.file-browser")]
-[EditorMenu("panel/asset.file-browser", "Source/Reimport", order: 400)]
+[EditorMenu("example.source.reimport", "panel/asset.file-browser", "Source/Reimport", order: 400)]
 public sealed class ReimportSourceAction(AssetPipeline assets) : EditorAction<AssetFileEntry>
 {
-    protected override void Execute(EditorActionContext<AssetFileEntry> context)
+    protected override EditorActionResult Execute(EditorActionContext<AssetFileEntry> context)
     {
-        assets.Import(context.target.assetPath);
+        return assets.Import(context.target.assetPath)
+            ? EditorActionResult.Success()
+            : EditorActionResult.Failure(EditorActionStatus.Failed, "The asset could not be imported.");
     }
 }
 ```
@@ -85,4 +88,4 @@ internal static class TextAssetIcons
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/panels/Inno.Editor.Panel.FileBrowser/Inno.Editor.Panel.FileBrowser.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/panels/Inno.Editor.Panel.FileBrowser/Inno.Editor.Panel.FileBrowser.csproj). Declarations, script selection and runtime behavior require separate matching evidence.

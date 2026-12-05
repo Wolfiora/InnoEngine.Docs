@@ -6,7 +6,7 @@ title: Inno.Rendering.Runtime
 kind: project
 owners:
 - Inno.Rendering.Runtime
-sourceFingerprint: 753934e3d90913e41a8066f580e3ff61dac2854b62ba35aec1553157191dc540
+sourceFingerprint: 775150aad42eff97cc8d36dc52b1c13d4a90f2c9fb5867dec5a37ac2c0284a4a
 contracts: []
 outdatedFor: cfa4b9e8d8b41c56ad185089e79ccc3616fc3126e42fcd62619908e5f6be40fa
 
@@ -65,6 +65,8 @@ static RenderRuntime CreateRuntime(
     return new RenderRuntime(types, device, diagnostics);
 }
 ```
+
+A capture can leave a readback pending after a frame completes. During shutdown, `DrainPendingReadbacksForShutdown` drains pending readbacks before the runtime releases the rendering resources that back them.
 
 ## Source boundary
 

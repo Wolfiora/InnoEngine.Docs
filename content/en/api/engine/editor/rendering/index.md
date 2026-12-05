@@ -42,13 +42,15 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorViewportNavigationProfile](editorviewportnavigationprofile/index.md) | Describes how the host may navigate one provider-owned viewport without exposing the provider&#39;s camera model. |
 | [EditorViewportNavigationProfileID](editorviewportnavigationprofileid/index.md) | Identifies a provider-defined navigation profile across reload generations. |
 | [EditorViewportNavigationState](editorviewportnavigationstate/index.md) | Stores rendering-model-neutral navigation state for one Editor viewport across provider reloads. |
-| [EditorViewportOutput](editorviewportoutput/index.md) | Identifies a renderer-owned editor viewport image through an opaque presentation token. |
+| [EditorViewportOutput](editorviewportoutput/index.md) | Identifies a renderer-owned editor viewport image without requiring a presentation surface. |
 | [EditorViewportPointerContext](editorviewportpointercontext/index.md) | Supplies normalized pointer interaction over one rendered viewport. |
 | [EditorViewportPresentation](editorviewportpresentation/index.md) | Describes host-selected presentation preferences without prescribing rendering behavior. |
 | [EditorViewportProjection](editorviewportprojection/index.md) | Identifies the projection family represented by neutral Editor viewport navigation state. |
+| [EditorViewportReadback](editorviewportreadback/index.md) | Identifies the rendered viewport frame copied to CPU memory. |
 | [IEditorGizmoSink](ieditorgizmosink/index.md) | Receives transient world-space gizmo geometry from independent Editor extensions. |
 | [IEditorPreviewService](ieditorpreviewservice/index.md) | Provides one shared preview texture bridge for browsers, inspectors, and document canvases. |
 | [IEditorRenderingHost](ieditorrenderinghost/index.md) | Bridges editor extensions to a host-owned render request sink and opaque texture presenter. |
 | [IEditorShaderArtifactValidator](ieditorshaderartifactvalidator/index.md) | Queues immutable shader candidates for validation at the active device&#39;s next frame safety point. |
+| [PipelineActionIDs](pipelineactionids/index.md) | Identifies the rendering Pipeline feature&#39;s presentation-independent editing actions. |
 | [PipelineDocuments](pipelinedocuments/index.md) | Edits Pipeline sources and typed extension settings without changing canonical rendering assets before Save. |
 

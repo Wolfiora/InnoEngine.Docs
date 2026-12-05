@@ -20,7 +20,7 @@ Material authoring separates a draft from the Assets owner's canonical material 
 
 ## Read and replace a detached value
 
-Open the source path, then read the document by persistent asset ID. `Read` returns a detached material. Change that candidate and call `Replace` to record the edit immediately. `ReplaceMany` prevalidates and records a multi-document sample atomically.
+Open the source by asset path and read a detached material by its persistent ID. Capture its draft revision before editing. Submit the candidate through `material/edit-draft`; a stale revision rejects the batch. A successful multi-document edit records one history change.
 
 Continuous input uses a shared `EditorEditGesture`. Its merge key identifies one interaction; it does not save the source. Save, Revert and Close go through the common documents service so dirty state, recovery and neutral History agree.
 

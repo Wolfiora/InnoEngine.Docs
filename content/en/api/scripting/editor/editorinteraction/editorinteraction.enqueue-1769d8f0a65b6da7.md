@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: cf76b37141fd701e03c38838bcca3f833c1b4ac1279d153095ec80137b019d8a
+sourceFingerprint: f91850e74daa0bb5d782e44046a6847eb899de39da60d3d3b5ba109acc67d5f1
 apiScope: Editor
 contracts: []
 
@@ -21,7 +21,7 @@ outdated: false
 
 **Parameter `action`:** The stable action name.
 
-**Parameter `argument`:** An optional action argument.
+**Parameter `argument`:** An optional borrowed argument copied during this call; the queue does not retain its instance.
 
 ## Exceptions
 

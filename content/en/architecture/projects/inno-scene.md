@@ -6,8 +6,9 @@ title: Inno.Scene
 kind: project
 owners:
 - Inno.Scene
-sourceFingerprint: 39bada953e8cccfc058917fed547c69c90f613b9153d714a8781ea77c5c2bd3c
+sourceFingerprint: 6cfadfa48a6e7a858b03de4d161c36f89533b2dbd77a7916560b62466dab9885
 contracts: []
+outdatedFor: ac57544fc0a77578bb3c54c004cf532489565f87fc086edb7e773d8f458ca78c
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -42,6 +43,8 @@ Reload preparation, provisional replacement, publication and retirement belong t
 ## API surfaces
 
 The reference below describes the actual CLR surface, including host state-transfer and serialization APIs. Runtime scripts use the explicitly exported scene types under `InnoEngine.Scene`; namespace projection does not export the entire assembly. `SceneWorld`, host serialization helpers and Missing placeholder constructors are not general game-script entry points. Scene asset importers belong to [Inno.Scene.Assets](inno-scene-assets.md).
+
+Use the scene owner's restore and duplicate operations when preserving object identity or making an independent copy. Choose the operation according to whether references must resolve to the original identities.
 
 ## API reference
 

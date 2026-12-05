@@ -6,8 +6,9 @@ title: Inno.Editor.Graph
 kind: project
 owners:
 - Inno.Editor.Graph
-sourceFingerprint: 38cbb14e717b757ba12a950851680516366ec9885afeed50c0442889108e722e
+sourceFingerprint: c9ec998eeda97a2b5130fc3b3d9977ee79461ba207bde0ad557b20e4b036a602
 contracts: []
+outdatedFor: 3afd32f015179205b95fc942ab3b2be81d4ef290c940dbb0f73472d6ad3cc15b
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -35,7 +36,7 @@ Reload uses the common reference-recovery transaction and validates complete gra
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/framework/Inno.Editor.Graph/Inno.Editor.Graph.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/framework/Inno.Editor.Graph/Inno.Editor.Graph.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
 
 ## API reference
 

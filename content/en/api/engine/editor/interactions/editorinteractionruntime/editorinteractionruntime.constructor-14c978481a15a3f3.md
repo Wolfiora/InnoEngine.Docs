@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: ebbc1f4d27918a3216779f448563f6cfb7c07b4ce0cd388a6471143b31cae0a7
+sourceFingerprint: 63a090d41ad7494e9b58b962309d9e49148db2987aedf478b5d6243a34d4d834
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -24,7 +24,7 @@ outdated: false
 
 **Parameter `logs`:** The host-owned logging router used by editor infrastructure.
 
-**Parameter `hostServices`:** Stable host-owned services that editor extension constructors may request by assignable contract.
+**Parameter `hostServices`:** Stable host-owned services that editor extension constructors may request by assignable contract. Services implementing `T:Inno.Editor.Interactions.IEditorShutdownParticipant` advance their own retirement after a client barrier.
 
 ## Exceptions
 

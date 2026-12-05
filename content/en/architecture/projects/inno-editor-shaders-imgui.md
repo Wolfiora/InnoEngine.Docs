@@ -6,8 +6,9 @@ title: Inno.Editor.Shaders.ImGui
 kind: project
 owners:
 - Inno.Editor.Shaders.ImGui
-sourceFingerprint: 74288e07c34cb2bbe073265b42632841e76d24530e641c8212da8328eceaeb0d
+sourceFingerprint: faaa0549d384184aa7453a918bc6c161f6bc4a6ae88ccbfb5f472c31f9ebb1a5
 contracts: []
+outdatedFor: 711e055a98c058c06612ff9274400abc5865b1e9810086614d00c7ce67acaa71
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -31,7 +32,7 @@ Product composition explicitly deploys the assembly; registries follow the curre
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/presentation/Inno.Editor.Shaders.ImGui/Inno.Editor.Shaders.ImGui.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/presentation/Inno.Editor.Shaders.ImGui/Inno.Editor.Shaders.ImGui.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
 
 ## API reference
 

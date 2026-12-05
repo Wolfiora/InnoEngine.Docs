@@ -6,9 +6,9 @@ title: Inno.Build.Managed
 kind: project
 owners:
 - Inno.Build.Managed
-sourceFingerprint: 9c21f5ea736ba30d48c68dbec8c6e82349717074d224976fdf5aaf18dcb6797b
+sourceFingerprint: dca482c4f35425b037c56a472bdc30df03cc7b0e13154e26ebf7fd95e6eb8e1f
 contracts: []
-outdatedFor: 18765dd67d7d9429e8e770677ea24737d9533d609e3ffa1e6a2affed8f08fa31
+outdatedFor: 8591c2bdbc2e39209c8c04104748e2613de73c01b7262c70ffd57619d2c904f0
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -57,6 +57,8 @@ static ValueTask<ManagedDeploymentResult> CompileAsync(
     return compiler.CompileAsync(request, cancellationToken);
 }
 ```
+
+A `ManagedDeploymentID` identifies a deployment provider across build steps. Its string representation is the portable provider ID; the default value formats as an empty string.
 
 ## Source boundary
 

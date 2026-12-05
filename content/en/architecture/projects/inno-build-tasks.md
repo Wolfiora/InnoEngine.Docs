@@ -44,7 +44,7 @@ Tasks map exceptions to structured MSBuild errors and false, and Cancel coordina
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/022c4917f784020905c41e09c524420e0c22d3d9/build/tasks/Inno.Build.Tasks/Inno.Build.Tasks.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/build/tasks/Inno.Build.Tasks/Inno.Build.Tasks.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
 
 ## API reference
 

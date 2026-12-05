@@ -46,6 +46,8 @@ Named outputs can be `Runtime` or `AuthoringOnly`; reserved `runtime` and `asset
 
 Background export retains the captured immutable serialization generation and its strict read lease until the worker has completed, failed or canceled. Callers cannot release the generation after merely scheduling the task.
 
+An exporter receives the selected inputs through `AssetExportContext`. Inspect its contract when integrating an exporter that reads an already selected artifact generation.
+
 ## API reference
 
 [Authoring types and member contracts](../../api/engine/assets/pipeline/index.md) cover pipeline/loader access, imports, settings, source candidates, sample transactions and export. Use [importer extension guidance](../../extending/asset-importers.md) before supplying custom processors.

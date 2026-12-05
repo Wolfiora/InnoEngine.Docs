@@ -6,7 +6,7 @@ title: Inno.Shell
 kind: project
 owners:
 - Inno.Shell
-sourceFingerprint: e99866c9e624432583af1d21fdf01f902c2da4228faaa6628e888b0c49071af6
+sourceFingerprint: 6a3dcce000ee554f182eaa19fb106a9d0b6b177e71cbd3679de5bbf08bff22da
 contracts: []
 outdatedFor: 182f6b0f494a44b25d6c382f1e5e4931782b3e9e8d98b899989623389d995868
 
@@ -91,6 +91,8 @@ static Task RunPreparedShell(
     return shell.RunAsync(new PollingShellFrameDriver(), smokeFrameLimit: 60, cancellationToken);
 }
 ```
+
+Use the Shell's text-input request for the window that owns the active text session. The focused surface supplies the caret rectangle; ending that session releases its ownership.
 
 ## Source boundary
 

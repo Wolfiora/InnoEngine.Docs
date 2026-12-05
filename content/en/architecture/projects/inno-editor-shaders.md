@@ -6,9 +6,9 @@ title: Inno.Editor.Shaders
 kind: project
 owners:
 - Inno.Editor.Shaders
-sourceFingerprint: 1afbf23c5135d4f2ff90e67a6ac2e09fad20443ce33fbba6bc4af7106b5178f0
+sourceFingerprint: 0e8f11548b8cea94d84f7c10bbcb31471d51ff3d27f7961e12d209c1e9d9b824
 contracts: []
-outdatedFor: 0cc99bd98967b8d4ab3f2a5539ef16d08022669ff3ec87afa23077c64443d398
+outdatedFor: d95dbd2d3803c6c1eb1871168389d9948c48aa42a8d08d99549457dfc9531580
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -27,7 +27,7 @@ Read the linked task or ownership explanation before using the exact API below.
 
 ## Edit without publishing prematurely
 
-[Material draft editing](../../manual/editor/material-drafts.md) explains detached reads, immediate History samples, atomic ReplaceMany, gesture identity and explicit Save/Revert/Close. AssetDraftDocuments supplies codecs, dirty/recovery state and neutral History. The module registry supplies dependencies; the service does not draw ImGui or own a panel.
+[Material draft editing](../../manual/editor/material-drafts.md) explains detached reads, immediate History samples, atomic batches of versioned assignments, gesture identity and explicit Save/Revert/Close. AssetDraftDocuments supplies codecs, dirty/recovery state and neutral History. The module registry supplies dependencies; the service does not draw ImGui or own a panel.
 
 ShaderParameterPresentation records grouping, descriptions, visibility and finite ranges with native Serialization, stable binding IDs and the owner reference context. It does not mutate runtime shader interfaces or existing parameter values.
 
@@ -55,7 +55,7 @@ static void ReadCurrentDraft(
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/features/Inno.Editor.Shaders/Inno.Editor.Shaders.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/features/Inno.Editor.Shaders/Inno.Editor.Shaders.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
 
 ## API reference
 

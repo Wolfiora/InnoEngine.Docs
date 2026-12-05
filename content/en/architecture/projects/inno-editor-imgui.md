@@ -6,9 +6,9 @@ title: Inno.Editor.ImGui
 kind: project
 owners:
 - Inno.Editor.ImGui
-sourceFingerprint: f6381d3b127163cef33b687b20f0fd0fd128c9e77041233a6af8beb10eeee5c0
+sourceFingerprint: bb879cdb1a1ca07bd5f9b1e854a47b792efefdec2b4e297d9dca05eeb2ede865
 contracts: []
-outdatedFor: 1e19bace0d17659407ef47ef9ec999a18df81ea01b7bdcad9c8e8726ea3c9f30
+outdatedFor: 8bb9378f404c4454c054720c98800dcb75468b3e6c03013c9f6728672efec75b
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -110,7 +110,7 @@ public static class Example2
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/presentation/Inno.Editor.ImGui/Inno.Editor.ImGui.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/presentation/Inno.Editor.ImGui/Inno.Editor.ImGui.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
 
 ## API reference
 

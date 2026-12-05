@@ -6,8 +6,9 @@ title: Inno.Editor.Panel.SceneView
 kind: project
 owners:
 - Inno.Editor.Panel.SceneView
-sourceFingerprint: 1952b7bcc9c46c6fda0e96eaa025ea99edea478e47b037beee86c7303171ae6a
+sourceFingerprint: 24b4bdf84bf02637d458717f7f2682347dfdc033d89bbe255b3c2a8c5875a1e5
 contracts: []
+outdatedFor: a0fc2809be3383237db60cb02b1fb5de5e473ab085195a6dffa8748ee533e58a
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -39,4 +40,4 @@ This captured assembly has no public CLR types. Extend through Editor Rendering'
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/panels/Inno.Editor.Panel.SceneView/Inno.Editor.Panel.SceneView.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/panels/Inno.Editor.Panel.SceneView/Inno.Editor.Panel.SceneView.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.

@@ -6,10 +6,11 @@ title: Inno.Editor.Interactions
 kind: project
 owners:
 - Inno.Editor.Interactions
-sourceFingerprint: 1a5b5f9e5da3d48a2a7f682ef0494a1098d039309b2b3175377692f05e17719a
+sourceFingerprint: 32f4b87a7d81e52dcbb813f53eea885afde3b45210b8e6757f5721e7027f6a31
 contracts:
 - architecture.editor-generations
 - manual.identity-and-missing
+outdatedFor: 67dbb9f16bf9b7abc8bbb66ddc6306b795169397f9e6b96b499870e2b0fc7f3a
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -54,6 +55,8 @@ Both persistent asset ID and normalized source path must remain unique. A clean 
 Host source uses `Inno.Editor.Interactions`. Selected Editor scripts use `InnoEditor.Interactions`, with only explicitly exported contracts. Router internals, catalog snapshots, host selection coordination and temporary History isolation are not inferred script capabilities.
 
 `IEditorSelectionCoordinator` is a host integration boundary for atomic instance replacement. Ordinary panels select through `EditorInteraction.Select`. `BeginHistoryIsolation` is also host-only: a temporary session borrows an isolated empty branch, then restores the complete previous Undo/Redo/fault state when its scope ends. Isolated entries remain subject to the same memory and disk budgets.
+
+Resolve availability for the calling action client before execution. A running result carries an operation ID; a client can query its status and distinguish a completed action from a cancellation request.
 
 ## API reference
 

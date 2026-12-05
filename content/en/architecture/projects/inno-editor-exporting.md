@@ -6,9 +6,9 @@ title: Inno.Editor.Exporting
 kind: project
 owners:
 - Inno.Editor.Exporting
-sourceFingerprint: 96026e995e57d4c5d5bd8269c69e8e68796557d967e1de64dcfbfcbf9c8a0726
+sourceFingerprint: 9b39fdf9745e8a6537612c5b0c69a32ff3f66f5e4d0942cb1410e80f8c0a63b5
 contracts: []
-outdatedFor: 26a215bd4bbf1601574f005333755504d00c78035cba691ef5c3c2f6fc73ab93
+outdatedFor: 7602f5b0a3c4f89d4e22c25bf96e927336cf861a341cbb29bad0292c82f5efb9
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -36,7 +36,7 @@ Shutdown cancels preparation/build and waits for their cleanup before disposing 
 
 ## Source boundary
 
-[The source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/features/Inno.Editor.Exporting/Inno.Editor.Exporting.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
+[The source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/features/Inno.Editor.Exporting/Inno.Editor.Exporting.csproj) defines the selected host declarations. Script projection and platform execution require their separate evidence.
 
 ## API reference
 

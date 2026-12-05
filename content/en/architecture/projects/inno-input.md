@@ -6,7 +6,7 @@ title: Inno.Input
 kind: project
 owners:
 - Inno.Input
-sourceFingerprint: bccc923303b0e02a0a6453b7d0a48d8d0e4c574653f03354d09ab696193e2173
+sourceFingerprint: 8eadcef292648bdc1ca4570208fc748f55aa171a4a985c9b580e3e0c55ae9527
 contracts: []
 outdatedFor: 01e89bfb1b9aa79d4937c86aa96cd9eef942ae1e6b31f5c93edec902cef539a1
 
@@ -37,6 +37,8 @@ Snapshots copy their supplied collections. Query order does not consume a key pr
 `current` and the facade fail explicitly when no input scope is active. `TryGet` can inspect availability without pretending that an unavailable service is an empty frame. Retaining a snapshot preserves its captured values but does not keep it current. An asynchronous context binding is not permission to use platform objects from arbitrary threads.
 
 The current contract includes keyboard, pointer buttons/motion/wheel and committed text. IME pre-edit/candidate UI, gamepad and touch are not part of this stable contract. Do not infer an Input Action system from the physical-key facade.
+
+Use the ordered changes in an input snapshot when composition, confirmation and button transitions occur in the same frame. A gamepad connection has its own identity; clear held state when that device disconnects.
 
 ## API reference
 

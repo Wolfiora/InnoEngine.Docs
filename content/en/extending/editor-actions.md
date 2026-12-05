@@ -23,7 +23,7 @@ An action owns an operation; a menu or shortcut presents it. Use the same regist
 
 ## Prerequisites
 
-Your extension must participate in the Editor's discovered generation. This host example references Core Identity and Editor Interactions. It changes selection only; project-content mutations should use their domain facade and [record History](editor-history.md).
+Your extension must participate in the Editor's discovered generation. This host example references Core Identity and Editor Interactions. It returns the target identity to the caller. Project-content mutations should use their domain facade and [record History](editor-history.md).
 
 ## Define a typed operation
 
@@ -31,16 +31,16 @@ Your extension must participate in the Editor's discovered generation. This host
 using Inno.Core.Identity;
 using Inno.Editor.Interactions;
 
-[EditorAction("sample/items/select", "sample/items")]
-[EditorMenu("sample/items", "Selection/Select Item", order: 200)]
-public sealed class SelectItemAction : EditorAction<IdentityObject>
+[EditorAction("sample/items/identify", "sample/items")]
+[EditorMenu("sample/items/identify", "sample/items", "Item/Identify", order: 200)]
+public sealed class IdentifyItemAction : EditorAction<IdentityObject>
 {
-    protected override void Execute(EditorActionContext<IdentityObject> context)
-        => context.interactions.For(context.area, context.target).Select();
+    protected override EditorActionResult Execute(EditorActionContext<IdentityObject> context)
+        => EditorActionResult.Success(EditorObjectReference.Capture(context.target));
 }
 ```
 
-Keep stable IDs with the owning feature. Area and action ID are independent; the target's actual type participates in dispatch. Resolution prefers the exact area, then target specificity and priority. Missing or disabled execution returns false. Argument actions validate the actual argument type before dispatch and expose a typed context rather than a raw argument bag.
+Keep stable IDs with the owning feature. Area and action ID are independent; the target's actual type participates in dispatch. Resolution prefers the exact area, then target specificity and priority. A missing or unavailable action returns an unsuccessful result with its status and message. Argument actions validate the actual argument type before dispatch and expose a typed context rather than a raw argument bag.
 
 ## Build the menu at the interaction target
 
@@ -69,8 +69,6 @@ Toolbar models are immutable and contain semantic icons, order, tooltip and acti
 
 ## Handle operations spanning frames
 
-Use `EditorPresentationAction<TTarget, TPresentation>` for confirmation, rename or preview. `Execute` activates it; the view calls `Present` with typed presentation data. The action completes or cancels the operation. It remains an ordinary action, not a global rename service.
-
-When selection changes, the old target's active presentation loses its view. The default `OnPresentationLost` cancels. An override can validate and complete a temporary value; returning while still active causes cancellation so invisible input does not remain active indefinitely. Execution/presentation failures attempt cancellation, and cancellation failures are reported independently.
+Dispatch the registered action with its typed arguments. When execution returns a running result, retain its operation ID and query the operation until it completes or fails. Route cancellation through the operation's owner. A view closing or losing focus must release any input or presentation resources it owns.
 
 Asset opening follows this same path: File Browser identifies a source entry and delegates a stable semantic action such as `editor/open` to its asset owner. Double-click and the menu therefore share execution. Add an asset-specific contribution rather than another renderer type switch.

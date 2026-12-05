@@ -6,8 +6,9 @@ title: Inno.Editor.Graph.ImGui
 kind: project
 owners:
 - Inno.Editor.Graph.ImGui
-sourceFingerprint: 3a15f09b74d7a7dfb9a242b0ec30813e6dbffe214a4285526c7b2722c22e546f
+sourceFingerprint: c3bd198f54785cc9c0c9f8804243dd52a7661eb75de565f7746d603ea8aa9aff
 contracts: []
+outdatedFor: c77655d704b9724844e61d59a280855e88e819a2b2f111290eb6cafc3eabb60e
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -29,7 +30,7 @@ No long-lived state may retain domain instances, plugin types or callbacks. Draw
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/presentation/Inno.Editor.Graph.ImGui/Inno.Editor.Graph.ImGui.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/presentation/Inno.Editor.Graph.ImGui/Inno.Editor.Graph.ImGui.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
 
 ## API reference
 

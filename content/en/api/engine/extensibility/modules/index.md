@@ -17,7 +17,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssemblyDomain](assemblydomain/index.md) | Identifies the ownership and reload boundary of a managed assembly. |
 | [AssemblyExtensions](assemblyextensions/index.md) | Provides ownership and scope metadata helpers for assemblies participating in the Inno runtime. |
 | [AssemblyModuleHandle](assemblymodulehandle/index.md) | Identifies a logical assembly module without retaining its runtime assemblies. |
-| [AssemblyModuleInfo](assemblymoduleinfo/index.md) | Provides non-owning diagnostic information about an active assembly module. |
+| [AssemblyModuleInfo](assemblymoduleinfo/index.md) | Provides neutral diagnostic information about a module in an active or candidate catalog. |
 | [AssemblyModuleStatus](assemblymodulestatus/index.md) | Describes the catalog state of a published assembly module generation. |
 | [AssemblyReloadContext](assemblyreloadcontext/index.md) | Provides assembly catalogs and participant-specific state during a reload transaction. |
 | [AssemblyReloadSession](assemblyreloadsession/index.md) | Controls activation, completion, and rollback of one prepared module generation. |

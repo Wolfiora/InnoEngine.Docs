@@ -21,7 +21,7 @@ Plugin source tests reject corrupt materialized caches and rebuild them without 
 
 ## Environment and execution
 
-The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/plugins/Inno.Plugins.Tests/Inno.Plugins.Tests.csproj) for package and project references.
+The project declares the `domain` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/plugins/Inno.Plugins.Tests/Inno.Plugins.Tests.csproj) for package and project references.
 
 A focused diagnostic from the engine root is:
 
@@ -37,7 +37,7 @@ These representative methods are preserved from the original reference and check
 
 ### Plugin Source Service
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/plugins/Inno.Plugins.Tests/PluginSourceServiceTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/runtime/plugins/Inno.Plugins.Tests/PluginSourceServiceTests.cs). Representative entry points:
 
 - `CorruptedMaterializedCacheIsRejectedAndCanBeRebuiltWithoutChangingPackageIdentity`
 - `ConcurrentScansPublishOneCompleteImmutableSnapshot`

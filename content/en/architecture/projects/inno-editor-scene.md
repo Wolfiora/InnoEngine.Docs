@@ -6,8 +6,9 @@ title: Inno.Editor.Scene
 kind: project
 owners:
 - Inno.Editor.Scene
-sourceFingerprint: dfe43459a8f474d354ab33e138e5b4c3df089d1b838820170e879f9a122355d3
+sourceFingerprint: b81a754f0721e5b11c5140d757dc4f892b89e5ca7c694068889eed6840112d28
 contracts: []
+outdatedFor: a35b95b1e634a2c0253db79aa958d2936e55634ff3721ed67998fa806d066625
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -46,17 +47,20 @@ using Inno.Scene.Components;
 
 public sealed class MarkerBehavior : GameBehavior { }
 
-[EditorAction("example.add-marker", "scene/hierarchy")]
+[EditorAction("example.add-marker", "panel/scene.hierarchy")]
 public sealed class AddMarkerAction(SceneEdits edits) : EditorAction<GameObject>
 {
-    protected override void Execute(EditorActionContext<GameObject> context)
-        => edits.AddComponent(context.target, typeof(MarkerBehavior), "Add Marker");
+    protected override EditorActionResult Execute(EditorActionContext<GameObject> context)
+    {
+        var marker = edits.AddComponent(context.target, typeof(MarkerBehavior), "Add Marker");
+        return EditorActionResult.Success(EditorObjectReference.Capture(marker));
+    }
 }
 ```
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/features/Inno.Editor.Scene/Inno.Editor.Scene.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/features/Inno.Editor.Scene/Inno.Editor.Scene.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
 
 ## API reference
 

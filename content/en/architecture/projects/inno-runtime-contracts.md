@@ -6,7 +6,7 @@ title: Inno.Runtime.Contracts
 kind: project
 owners:
 - Inno.Runtime.Contracts
-sourceFingerprint: d4b5593af6efdd734384cc7b17713fb01536bfc85d6283ade440cc2243d8a350
+sourceFingerprint: 4019754541cf779a74a32e0387ac5866f737b7f12c266296ee20d9bbe06bd9c9
 contracts: []
 outdatedFor: c7dc812db4c57af5d01dfd74f2c0b297f7a0ef100818e569ae2fa11c2199fd5f
 
@@ -31,7 +31,7 @@ This assembly defines subsystem lifecycle using Foundation Events, Diagnostics, 
 
 ## Extension points
 
-`RuntimeSubsystem` exposes `OnStart`/`OnStop` for domain resources and finite frame hooks: BeginFrame, FixedUpdate, Update, LateUpdate, PrepareOutput, ProduceOutput, CompleteOutput and EndFrame. `OwnFrameScope` records facade bindings that must leave their scope. The subsystem's `lifetime` tracks its own resources, cancellation and work.
+`RuntimeSubsystem` exposes `OnActivate` and `OnStop` for domain resources and finite frame hooks: BeginFrame, FixedUpdate, Update, LateUpdate, PrepareOutput, ProduceOutput, CompleteOutput and EndFrame. `OwnFrameScope` records facade bindings that must leave their scope. The subsystem's `lifetime` tracks its own resources, cancellation and work.
 
 Repeated attachment, a wrong thread or a phase without BeginFrame fails. If frame entry fails, close the scopes already entered. AudioRuntime composes an audio device; inheriting a device just to reuse handle encoding would confuse ownership. Core Layer/LayerStack continues to own local application/UI ordering independently of subsystem scheduling.
 
@@ -47,9 +47,9 @@ Dispose first cancels tracked work. If it has not quiesced, report `RetirementPe
 
 OnStop can itself report Pending and be retried. Once OnStop completes, a later lifetime Pending does not cause that completed stop callback to run again. Actual terminal cleanup errors are aggregated. This contract cannot forcibly kill arbitrary plugin threads or authorize releasing owner-thread resources on a worker.
 
-## Capabilities and optional systems
+## Dependencies and optional systems
 
-Composition supplies capabilities already checked against the device/services; runtime code does not guess the OS or backend. Missing capabilities or dependencies prevent factory invocation. An unavailable optional dependency makes optional consumers unavailable; required consumers reject the owner.
+The product chooses bindings for its available devices and services. A descriptor supplies dependency IDs, ordering, lifetime and requirement. The pipeline checks dependencies before activation. An unavailable optional dependency makes optional consumers unavailable; required consumers reject the owner.
 
 Duplicate IDs, cycles and lifetime mismatches are always configuration errors, even for optional systems. Frame and retirement exceptions are not optional degradation: they propagate, with no automatic restart or silent skipped frame.
 
@@ -76,8 +76,7 @@ using Inno.Runtime.Contracts;
 var descriptor = new RuntimeSubsystemDescriptor(
     new RuntimeSubsystemID("sample.capture"),
     lifetime: RuntimeSubsystemLifetime.Host,
-    requirement: RuntimeSubsystemRequirement.Optional,
-    requiredCapabilities: [new RuntimeCapabilityID("sample.frame-capture")]);
+    requirement: RuntimeSubsystemRequirement.Optional);
 ```
 
 ## Source boundary

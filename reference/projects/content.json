@@ -247,6 +247,11 @@
       "project": "Inno.Editor.Annotations"
     },
     {
+      "path": "content/en/architecture/projects/inno-editor-application.md",
+      "uid": "project.inno-editor-application",
+      "project": "Inno.Editor.Application"
+    },
+    {
       "path": "content/en/architecture/projects/inno-editor-assets-imgui.md",
       "uid": "project.inno-editor-assets-imgui",
       "project": "Inno.Editor.Assets.ImGui"
@@ -260,6 +265,11 @@
       "path": "content/en/architecture/projects/inno-editor-audio.md",
       "uid": "project.inno-editor-audio",
       "project": "Inno.Editor.Audio"
+    },
+    {
+      "path": "content/en/architecture/projects/inno-editor-automation.md",
+      "uid": "project.inno-editor-automation",
+      "project": "Inno.Editor.Automation"
     },
     {
       "path": "content/en/architecture/projects/inno-editor-core.md",
@@ -287,14 +297,14 @@
       "project": "Inno.Editor.Graph"
     },
     {
-      "path": "content/en/architecture/projects/inno-editor-hosting.md",
-      "uid": "project.inno-editor-hosting",
-      "project": "Inno.Editor.Hosting"
-    },
-    {
       "path": "content/en/architecture/projects/inno-editor-imgui.md",
       "uid": "project.inno-editor-imgui",
       "project": "Inno.Editor.ImGui"
+    },
+    {
+      "path": "content/en/architecture/projects/inno-editor-inspection-imgui.md",
+      "uid": "project.inno-editor-inspection-imgui",
+      "project": "Inno.Editor.Inspection.ImGui"
     },
     {
       "path": "content/en/architecture/projects/inno-editor-inspection.md",
@@ -305,6 +315,11 @@
       "path": "content/en/architecture/projects/inno-editor-interactions.md",
       "uid": "api.projects.inno-editor-interactions",
       "project": "Inno.Editor.Interactions"
+    },
+    {
+      "path": "content/en/architecture/projects/inno-editor-interactive.md",
+      "uid": "project.inno-editor-interactive",
+      "project": "Inno.Editor.Interactive"
     },
     {
       "path": "content/en/architecture/projects/inno-editor-panel-filebrowser.md",
@@ -355,6 +370,16 @@
       "path": "content/en/architecture/projects/inno-editor-playmode.md",
       "uid": "project.inno-editor-playmode",
       "project": "Inno.Editor.PlayMode"
+    },
+    {
+      "path": "content/en/architecture/projects/inno-editor-project.md",
+      "uid": "project.inno-editor-project",
+      "project": "Inno.Editor.Project"
+    },
+    {
+      "path": "content/en/architecture/projects/inno-editor-projecttests.md",
+      "uid": "project.inno-editor-projecttests",
+      "project": "Inno.Editor.ProjectTests"
     },
     {
       "path": "content/en/architecture/projects/inno-editor-rendering.md",
@@ -642,6 +667,21 @@
       "project": "Inno.Build.Toolchains.Integration.Tests"
     },
     {
+      "path": "content/en/contributing/testing/projects/inno-editor-application-tests.md",
+      "uid": "project.inno-editor-application-tests",
+      "project": "Inno.Editor.Application.Tests"
+    },
+    {
+      "path": "content/en/contributing/testing/projects/inno-editor-automation-integration-tests.md",
+      "uid": "project.inno-editor-automation-integration-tests",
+      "project": "Inno.Editor.Automation.Integration.Tests"
+    },
+    {
+      "path": "content/en/contributing/testing/projects/inno-editor-automation-tests.md",
+      "uid": "project.inno-editor-automation-tests",
+      "project": "Inno.Editor.Automation.Tests"
+    },
+    {
       "path": "content/en/contributing/testing/projects/inno-editor-core-tests.md",
       "uid": "project.inno-editor-core-tests",
       "project": "Inno.Editor.Core.Tests"
@@ -662,9 +702,19 @@
       "project": "Inno.Editor.ImGui.Native.Tests"
     },
     {
-      "path": "content/en/contributing/testing/projects/inno-editor-inspection-native-tests.md",
-      "uid": "project.inno-editor-inspection-native-tests",
-      "project": "Inno.Editor.Inspection.Native.Tests"
+      "path": "content/en/contributing/testing/projects/inno-editor-inspection-imgui-native-tests.md",
+      "uid": "project.inno-editor-inspection-imgui-native-tests",
+      "project": "Inno.Editor.Inspection.ImGui.Native.Tests"
+    },
+    {
+      "path": "content/en/contributing/testing/projects/inno-editor-inspection-tests.md",
+      "uid": "project.inno-editor-inspection-tests",
+      "project": "Inno.Editor.Inspection.Tests"
+    },
+    {
+      "path": "content/en/contributing/testing/projects/inno-editor-interactive-tests.md",
+      "uid": "project.inno-editor-interactive-tests",
+      "project": "Inno.Editor.Interactive.Tests"
     },
     {
       "path": "content/en/contributing/testing/projects/inno-editor-panels-native-tests.md",

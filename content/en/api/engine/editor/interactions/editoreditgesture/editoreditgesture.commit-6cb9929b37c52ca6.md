@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: ddf9e268c2416afc14d3ed102cc30513cea058fc83996683f1fce8127795f48e
+sourceFingerprint: 86689805ee17a7a57cfaac9683aad2cdd5602cf7469eeb921372fbc3de1a1bc4
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Exceptions
 
-**Exception `T:System.InvalidOperationException`:** The gesture is finished or a nested transaction remains active.
+**Exception `T:System.InvalidOperationException`:** The gesture has ended, retired, or cannot currently commit; a blocked operation retains ownership.

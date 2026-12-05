@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Storage
 apiSurface: editor-script
-sourceFingerprint: 17054e76a98440cb44250eb7c06d5da597d8208c3e2f3dbb0512f9d5d0b36369
+sourceFingerprint: 482b5c47c7b6b19674d0dbcfbb15609c045c086461493c332cc40081ce59842d
 apiScope: Runtime
 contracts: []
 
@@ -27,4 +27,4 @@ outdated: false
 
 ## Returns
 
-A task that completes after the value is durably replaced.
+A task that completes after atomic replacement under the selected sandbox's retention policy.

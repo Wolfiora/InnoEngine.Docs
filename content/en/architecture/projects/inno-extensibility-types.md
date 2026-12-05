@@ -6,7 +6,7 @@ title: Inno.Extensibility.Types
 kind: project
 owners:
 - Inno.Extensibility.Types
-sourceFingerprint: 4b0ef563d1b9a23031247108353920daff350ed3f202845e646357fe2d3cfe43
+sourceFingerprint: fb373fead4359ec19f443cc8093d9bf7749785a9a688b8a7043773cae59ce63d
 contracts: []
 outdatedFor: 382245084edf9eedd711380e4a8ab0f6a22da3e5ecd71644f950c8b1f2d267e2
 
@@ -41,6 +41,8 @@ Activation is reversible until global completion. Completion performs cleanup on
 Reverse-order retirement preserves dependencies. Ordinary errors aggregate; pending work retains its resource/batch/snapshot and faults at the terminal boundary if it cannot drain. Diagnostic hooks do not suppress failure. Repeated Clear/Dispose/Refresh cannot bypass retained ownership, and a resource timeout is not a compiler timeout.
 
 Clear is reusable only after successful retirement; Dispose ends registration. Catalog and registry owners must retire before their module host. Long-lived state stores stable references and neutral data, not old Type, delegate or instance caches.
+
+When activation fails, `TypeCacheSnapshot.CaptureActivationFailure` records the affected types in a `TypeActivationFailure`. Retain that diagnostic data when reporting a generation failure.
 
 ## API reference
 

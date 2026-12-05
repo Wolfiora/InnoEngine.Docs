@@ -6,9 +6,9 @@ title: Inno.Engine.Default
 kind: project
 owners:
 - Inno.Engine.Default
-sourceFingerprint: eeb87ae206de0d3b9407bece95e6f75c6139d65bd3747e7b46d0990fd29c95f9
+sourceFingerprint: a0ed386b4fc44603646e7d469ba43dfa8a93b3a24466dd15321be4d1ec0d9fd9
 contracts: []
-outdatedFor: bc520ab8393f113450de9eeb8cd70d95ae4f51037f60900a3b7ca42a0e7bc5b7
+outdatedFor: 0269b0e4e7363ed371d64d9bfda2ea2a4fd70640caa0ede63c1fcae30d838f17
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -41,6 +41,8 @@ A newer reporter for the same source still revokes the older generation; stale p
 The incremental generator is an Analyzer with `ReferenceOutputAssembly=false`, not a Player runtime dependency. Add the domain runtime reference and its declaration to the distribution; do not copy a full subsystem list into a new host. An Editor can override the Session audio factory to retain preview/Play management.
 
 Duplicate IDs, invalid owner lifetimes, missing required dependencies and cycles reject startup. This policy does not install or activate arbitrary gameplay plugins, expose concrete adapters through host APIs or create a global service locator.
+
+The standard distribution builds a separate subsystem binding list for each session. Input receives the session's identity allocator and event dispatcher; UI uses the selected input and presentation services.
 
 ## Source boundary
 

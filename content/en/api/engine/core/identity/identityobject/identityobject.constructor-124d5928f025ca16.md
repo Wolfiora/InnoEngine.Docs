@@ -17,4 +17,4 @@ description: null
 outdated: false
 ---
 
-Compiler-supplied declaration. Construction follows the containing type's initialization and shared lifecycle contracts.
+A newly constructed object already has a persistent GUID. Register it with the session allocator before sending its runtime address to another owner.

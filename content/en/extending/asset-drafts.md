@@ -38,7 +38,7 @@ Construct `AssetDraftDocuments<TAsset>` with assets, serialization, interactions
 
 Open identifies a source even when import fails. Read returns a detached value; referenced canonical assets stay read-only. Draft state exposes identity, document ID, path, read-only/error/dirty state and neutral bytes, not retained assets, CLR types or delegates.
 
-Replace and ReplaceMany record neutral changes immediately. Continuous input uses one `EditorEditGesture`; its merge key is not a save command. Cancel rolls back through the same History transaction. Commit ends a gesture without saving. Multi-document replacement is one undo transaction, not a promise of crash-atomic cross-file saving. TouchInspection/Update finish abandoned gestures and process source changes through the existing lifecycle.
+Capture the document's revision before editing a detached value. Use `CaptureAssignment` to encode the candidate, then dispatch the feature's registered edit action. Its handler validates the revisions and applies the batch through `ApplyEdit`. Continuous input uses one `EditorEditGesture`; its merge key is not a save command. Cancel rolls back through the same History transaction. Commit ends a gesture without saving. Multi-document replacement is one undo transaction, not a promise of crash-atomic cross-file saving. TouchInspection/Update finish abandoned gestures and process source changes through the existing lifecycle.
 
 ## Save, revert and recover deliberately
 

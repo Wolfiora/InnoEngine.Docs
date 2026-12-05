@@ -6,8 +6,9 @@ title: Inno.Core.Input
 kind: project
 owners:
 - Inno.Core.Input
-sourceFingerprint: 9d4c57503ae07f8a9d50b858cda41b10a5612a802d477e6a80f0c7cfa6a10205
+sourceFingerprint: 010fe14a3343a5ef53fa5d9e69968e5912aab22ab64e2ab7a946df0cb1d81b78
 contracts: []
+outdatedFor: f44f3ddee81b9a63de39ddd550a02454cb18d7f4b8262693af7e814ef9bb3371
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -28,6 +29,8 @@ This project defines input values shared by runtime services and host event boun
 `MouseButton` names left, right, middle and two extra buttons. `MouseCursor` selects a host cursor shape, including arrow, text, move/resize, hand and unavailable-operation shapes. None does not itself hide a cursor or invoke a window API; the consuming host defines that behavior.
 
 KeyCode, KeyModifier and MouseButton are explicitly exported to Runtime scripts under `InnoEngine.Input`. MouseCursor remains outside that export list. This CLR reference does not imply script visibility for every public type. Text entry uses committed Unicode text from the input service, not conversion of a KeyCode into a character.
+
+Use `TextComposition` for preedit state and `TextInputRequest` for a text-entry request. The caret area and the selected gamepad control are neutral values at this boundary.
 
 ## API reference
 

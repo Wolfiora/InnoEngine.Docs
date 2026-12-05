@@ -6,8 +6,9 @@ title: Inno.Runtime.Generators
 kind: project
 owners:
 - Inno.Runtime.Generators
-sourceFingerprint: d69d444beb292fa39ca7432048d3d7000ae3c2058a6fde8fa863b9104d71c411
+sourceFingerprint: c029b4def354f6cf0f26cd840a373cb27da705dfec99efdf1494d8afecfb2e76
 contracts: []
+outdatedFor: ef02194ef17d33b00807573837342cad428a49d0ca70884fe5669a6d0c42cc81
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -21,13 +22,9 @@ Compile-time subsystem, module and factory catalogs with explicit metadata acces
 
 Start with [composing a runtime host](../../extending/runtime-host.md) and [runtime lifetime](../runtime-lifetime.md).
 
-## Generated subsystem composition
+## Compile-time registration
 
-This Roslyn incremental-generator assembly runs as an Analyzer or authoring compiler library, not as Player runtime code. Its public Initialize methods are compiler integration entry points, not game APIs.
-
-`RuntimeSubsystemRegistration` marks a static factory with a stable ID, explicit composition-parameter type and `IRuntimeSubsystemFactory` result. `RuntimeSubsystemCatalog` marks the static partial catalog method returning an `IReadOnlyList<IRuntimeSubsystemFactory>`. Generation matches the composition type, sorts declarations by ID and emits direct calls with a frozen list. Returned descriptor IDs are checked again.
-
-`INNORUN001` rejects empty catalogs, duplicate IDs, invalid factory result boundaries and unsupported method shapes. There is no runtime reflection scan or central plugin-type list. Add a domain contract/runtime, its distribution reference and one domain declaration without editing the shared host loops.
+The generator runs during compilation. Runtime subsystem bindings are supplied by session composition through `RuntimeSessionOptions.createSubsystems`. The generated module catalog described below provides the owning assembly's type and factory metadata.
 
 ## Assembly-local catalogs
 

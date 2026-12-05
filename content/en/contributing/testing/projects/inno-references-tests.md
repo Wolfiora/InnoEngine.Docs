@@ -21,7 +21,7 @@ Read scopes resolve only their captured generation, freeze identities and revoke
 
 ## Environment and execution
 
-The project declares the `contract` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/references/Inno.References.Tests/Inno.References.Tests.csproj) for package and project references.
+The project declares the `domain` validation layer. Use [the shared validation workflow](../../validate-change.md) to select its actual dependencies and environment. Inspect the [pinned project file](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/references/Inno.References.Tests/Inno.References.Tests.csproj) for package and project references.
 
 A focused diagnostic from the engine root is:
 
@@ -37,7 +37,7 @@ These representative methods are preserved from the original reference and check
 
 ### Content Read Scope
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/references/Inno.References.Tests/ContentReadScopeTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/references/Inno.References.Tests/ContentReadScopeTests.cs). Representative entry points:
 
 - `ScopeResolvesOnlyCapturedGenerationAndRevokesOnDispose`
 - `ScopeDoesNotOwnRootOrAllocatorAndFreezesIdentities`
@@ -45,7 +45,7 @@ These representative methods are preserved from the original reference and check
 
 ### Reference Catalog
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/references/Inno.References.Tests/ReferenceCatalogTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/references/Inno.References.Tests/ReferenceCatalogTests.cs). Representative entry points:
 
 - `ResolvePreservesUnassignedAndMissingIntent`
 - `CreateRejectsDuplicateReferenceKinds`
@@ -54,7 +54,7 @@ These representative methods are preserved from the original reference and check
 
 ### Reference Recovery
 
-[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/ec506471b863c3b6e131d13ba78ff3ce9d31e15e/tests/references/Inno.References.Tests/ReferenceRecoveryTests.cs). Representative entry points:
+[Read the assertions](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/content/references/Inno.References.Tests/ReferenceRecoveryTests.cs). Representative entry points:
 
 - `CandidateFailureCompensatesAttemptedOwnersAroundPublication`
 - `PendingRetirementKeepsOwnersAndFaultsTheSharedGate`

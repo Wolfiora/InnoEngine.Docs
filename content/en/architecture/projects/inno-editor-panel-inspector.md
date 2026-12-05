@@ -6,8 +6,9 @@ title: Inno.Editor.Panel.Inspector
 kind: project
 owners:
 - Inno.Editor.Panel.Inspector
-sourceFingerprint: d1902c779a5b2931e489eba78251d81850ca85f26c7cb71e7ad2f4557130a384
+sourceFingerprint: 7f3e93dbdce0c29aa5c9f1cb836b6a52292b64e77ed22ddfe94d8fd03735e097
 contracts: []
+outdatedFor: 3cc9fa78d0cff4c6d8015ea97f75f098a8e02d991335fa490c801f035d0b9248
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -24,7 +25,7 @@ Target inspection, generation-safe locking, scene element operations and typed r
 
 ## Inspect through shared feature contracts
 
-[Inspector tasks](../../manual/editor/inspector.md) explain target locking, Transform spaces, component/system cards, tags/layers and reference assignment. [Drawer extensions](../../extending/inspectors.md) belong to the reusable Inspection project; this panel contributes its window, header, scene actions and drop targets.
+[Inspector tasks](../../manual/editor/inspector.md) explain target locking, Transform spaces, component/system cards, tags/layers and reference assignment. [Drawer extensions](../../extending/inspectors.md) use the reusable Inspection contracts and their ImGui presentation; this panel contributes its window, header, scene actions and drop targets.
 
 ## Retain identity rather than an old instance
 
@@ -41,7 +42,7 @@ These use the actual host contracts and borrowed live dependencies. They do not 
 ```csharp
 using System;
 using Inno.Assets;
-using Inno.Editor.Inspection;
+using Inno.Editor.Inspection.ImGui;
 
 [InspectionDrawer(typeof(TextAsset), priority: 100)]
 public sealed class TextAssetDrawer : InspectionDrawer<TextAsset>
@@ -64,7 +65,7 @@ public sealed class TextAssetDrawer : InspectionDrawer<TextAsset>
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/panels/Inno.Editor.Panel.Inspector/Inno.Editor.Panel.Inspector.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/panels/Inno.Editor.Panel.Inspector/Inno.Editor.Panel.Inspector.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
 
 ## API reference
 

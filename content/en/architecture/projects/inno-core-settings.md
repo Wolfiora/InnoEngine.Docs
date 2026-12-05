@@ -6,8 +6,9 @@ title: Inno.Core.Settings
 kind: project
 owners:
 - Inno.Core.Settings
-sourceFingerprint: be12a1fc026dbbecfc616379f58546ef778546fa075d7a53c98dbf3e5375afa0
+sourceFingerprint: b7baafa3a554f11a9ae989da819ce172775d808bf17f9bef7c799c9cf22a8ad4
 contracts: []
+outdatedFor: 178b6fd540c4a8bcdb9cb2d93e619f18ef94930854f1bcdd43f353ddc625234d
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -50,6 +51,8 @@ The project depends on Core Serialization and IO for data, Extensibility Types/C
 ## Reference
 
 [Browse setting identities, document stores, lookup and composer declarations](../../api/engine/core/settings/index.md).
+
+Capture a setting's value before applying a reversible edit. The owner can restore that captured value through the settings contract during rollback.
 
 ## Logical script references
 

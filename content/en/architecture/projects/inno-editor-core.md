@@ -6,7 +6,7 @@ title: Inno.Editor.Core
 kind: project
 owners:
 - Inno.Editor.Core
-sourceFingerprint: ed3db6dc0e382ec640020b879643a52853c5a910f9142d826eb9538e1aaacea6
+sourceFingerprint: 31c0f3800013724914ce54704e710eb63ba46c2836a498d92464868e34d93291
 contracts:
 - architecture.editor-generations
 - architecture.ownership
@@ -72,6 +72,8 @@ Modules release owned resources in `OnDispose`. Their `IDisposable.Dispose` impl
 Host extensions use `Inno.Editor.Core`; Editor scripts use the selected `InnoEditor.Core` facade. Exported context, frame, statistics, extension and state contracts do not imply access to the reload coordinator or raw layout storage. Scripts implement protected lifecycle hooks; the host drives `Start`, `Update`, `Stop`, `Attach`, `Detach`, `Prepare` and `Draw`.
 
 The reference below describes evaluated CLR source declarations. Script projection is separately validated and must not be inferred by renaming a namespace.
+
+Use `EditorPanel.SetOpen` to transition the panel. The panel's open and close hooks delimit resources tied to an open panel, including a preview or a subscription.
 
 ## API reference
 

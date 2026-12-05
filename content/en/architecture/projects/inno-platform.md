@@ -6,8 +6,9 @@ title: Inno.Platform
 kind: project
 owners:
 - Inno.Platform
-sourceFingerprint: 7e8f72ede93320c60d9f16c22d2ff39ea80094b0b7f71cea16c5f6c968a43289
+sourceFingerprint: 82e208d6c092cc5500c162f4cb3e393b6aafbe955935841aaa74c2b7b9202b54
 contracts: []
+outdatedFor: 2b7cd544d161543e6bd24c5a52454bcff42e827da1aae3738961388d90afce65
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -65,6 +66,8 @@ static void PumpOnce(IPlatformApplication application)
     }
 }
 ```
+
+Send the active window's `PlatformTextInputRequest` through `SetTextInput`. Its platform adapter owns native text entry and caret placement for that window.
 
 ## Source boundary
 

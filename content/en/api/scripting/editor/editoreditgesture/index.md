@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: cf9a2beffd0df026fae16c9c80925d73734a4ce0ed2a57bacb4ab6c2cee5c139
+sourceFingerprint: 27f7dc9feada4bb204ed351d6ad4271ab4a48156ce7d6d6c200c663a8783076c
 apiScope: Editor
 contracts:
 - api.projects.inno-editor-interactions#generation-and-lifetime-contracts
@@ -19,3 +19,7 @@ description: null
 outdated: false
 aliases: []
 ---
+
+## Remarks
+
+Use on the workspace owner thread. Every update is an ordinary action in one reversible edit. Retired generations invalidate the operation; disposal releases the client after pending rollback succeeds.

@@ -6,7 +6,7 @@ title: Inno.Core.IO
 kind: project
 owners:
 - Inno.Core.IO
-sourceFingerprint: a1ecd194d77974bb9bea49519cea5c84d36c1c21eb3da4d66bd7f97151cb629f
+sourceFingerprint: be803ea47bd3d60864a6c3666636dda4292ada933ba83a70c47fb2b3d0ce0960
 contracts: []
 outdatedFor: 732a05e1d66964e5806b767cdcaf271b71cdbaad5d287ce0bd053da195aa1756
 
@@ -51,3 +51,5 @@ The owning project's tests cover publication, lease coordination, path spelling,
 ## Reference
 
 [Browse atomic publishers, leases, documents, streams and process claims](../../api/engine/core/io/index.md).
+
+Use `AtomicFile.StageBytes` to write a candidate before making a commit decision. The returned `AtomicFilePublication` owns the staged file. Call `TryCommit` once and dispose the publication when abandoning it.

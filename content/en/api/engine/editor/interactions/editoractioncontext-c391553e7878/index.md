@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 3722f227d4237f8521fa3ecaf462ef659f7166c406c520546b593f08f23acb03
+sourceFingerprint: 1dbf44fbe4f854ddf794a31aca184adfa24190654ff9ccac62a2949824011f53
 contracts:
 - api.projects.inno-editor-interactions#generation-and-lifetime-contracts
 
@@ -20,4 +20,4 @@ aliases: []
 
 ## Remarks
 
-The typed action contexts derive from this class to add a strongly typed target or argument. It has no overridable members.
+The typed action contexts derive from this class to add a strongly typed target or argument. It has no overridable members. Targets and history are borrowed for the owner-thread callback. Declare domain services as constructor dependencies; this context does not expose the Editor host, presentation state or a service locator.

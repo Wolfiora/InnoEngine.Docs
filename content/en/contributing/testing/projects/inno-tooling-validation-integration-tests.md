@@ -15,6 +15,6 @@ description: Check validation completion, consumer inputs, documentation compila
 
 Check validation completion, consumer inputs, documentation compilation and failure reporting.
 
-- [Project definition for `Inno.Tooling.Validation.Integration.Tests`](https://github.com/Wolfiora/InnoEngine/blob/1fade7f94a78a9cafe21dab53e82a45418753238/tests/tooling/Inno.Tooling.Validation.Integration.Tests/Inno.Tooling.Validation.Integration.Tests.csproj)
-- [`ValidationCompletionTests` source](https://github.com/Wolfiora/InnoEngine/blob/1fade7f94a78a9cafe21dab53e82a45418753238/tests/tooling/Inno.Tooling.Validation.Integration.Tests/ValidationCompletionTests.cs)
+- [Project definition for `Inno.Tooling.Validation.Integration.Tests`](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/tools/Inno.Tooling.Validation.Integration.Tests/Inno.Tooling.Validation.Integration.Tests.csproj)
+- [`ValidationCompletionTests` source](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/tools/Inno.Tooling.Validation.Integration.Tests/ValidationCompletionTests.cs)
 - [Select checks for your engine change](../../validate-change.md)

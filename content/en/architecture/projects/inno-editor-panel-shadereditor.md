@@ -6,8 +6,9 @@ title: Inno.Editor.Panel.ShaderEditor
 kind: project
 owners:
 - Inno.Editor.Panel.ShaderEditor
-sourceFingerprint: bafa3c7732b1de745d6ec1ca5a4668c6f8105e906398387012478433e3262f96
+sourceFingerprint: 58e026dbb7edc88ec81cccf20287d4d0d3707bc22640fc7e7c6e7a41af7b553a
 contracts: []
+outdatedFor: 47d6e63e443e76282e2b9fa7ff8027d2a13a59d7cee3429fc0e092f49d969ded
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -37,4 +38,4 @@ Input, port identity, required/optional semantics and stage constraints follow t
 
 ## Source boundary
 
-[Source project](https://github.com/Wolfiora/InnoEngine/blob/f1cb3f265d4ef4954ea73b8c2c87c7213cc4b0c5/src/composition/editor/panels/Inno.Editor.Panel.ShaderEditor/Inno.Editor.Panel.ShaderEditor.csproj). Declarations, script selection and runtime behavior require separate matching evidence.
+[Source project](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/src/editor/panels/Inno.Editor.Panel.ShaderEditor/Inno.Editor.Panel.ShaderEditor.csproj). Declarations, script selection and runtime behavior require separate matching evidence.

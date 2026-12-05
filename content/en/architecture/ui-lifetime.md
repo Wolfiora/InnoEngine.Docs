@@ -36,7 +36,7 @@ The neutral contract does not depend on the Editor, scene implementation or GPU 
 
 ## Scope services to the runtime
 
-`UIRuntimeFactory` creates a runtime per isolated session. Its declared frame dependency is Input; its current ordering value is -700. The UI runtime captures the current input snapshot and owns a UI binding scope for that frame. It does not declare a separate Text runtime dependency merely because native RmlUi renders text.
+`UIRuntime` declares a dependency on `inno.runtime.input` and an order of −700. The session's UI binding uses that session's input snapshot for the frame. The native renderer's text support introduces no dependency on the Text runtime.
 
 The execution slot selects a service; it does not make that service thread-safe. Calls still obey the backend's owner-thread rules. An asynchronous continuation is not permission to use a native owner on another thread.
 

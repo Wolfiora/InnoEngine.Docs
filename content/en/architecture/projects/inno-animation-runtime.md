@@ -6,9 +6,10 @@ title: Inno.Animation.Runtime
 kind: project
 owners:
 - Inno.Animation.Runtime
-sourceFingerprint: fcb61c43396d7d5fe111a22a48798130d6f211d1f5a27c00cd4bfcb6ad112248
+sourceFingerprint: 64ec275b7492a093733531df0a42d0f257d95dd998f69675de6afee90cd88bf9
 contracts:
 - manual.animation.play-clips#target-and-playback-lifetime
+outdatedFor: 26829468e51522b7c4268e9ddc86c9b57fd694e81fa6b94eaa9bab643ec1a1bc
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
@@ -41,6 +42,8 @@ Markers crossed by forward playback are enqueued on the session event dispatcher
 `AnimationBindingRuntime.Apply` runs on its creating thread. Missing providers, missing/incompatible destinations and provider exceptions produce scoped `animation.binding.unavailable` diagnostics. Each batch replaces the current diagnostic set, so a later successful batch clears resolved issues. Sampling-only targets intentionally skip object application.
 
 Disposal unregisters the binding registry, attempts to dispose its providers and clears its owned diagnostic set without owning the reporter. Current provider disposal is synchronous: the binding snapshot aggregates failures and clears its provider map. It is not an asynchronous retirement scheduler; providers must not assume that throwing a pending signal establishes deferred ownership here.
+
+Session composition constructs the animation runtime with the owning event dispatcher and the selected binding sink. Bind the concrete subsystem through `RuntimeSubsystemBinding.For` when building the session's subsystem list.
 
 ## API reference
 

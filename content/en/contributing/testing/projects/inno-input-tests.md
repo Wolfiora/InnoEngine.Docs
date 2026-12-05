@@ -33,4 +33,4 @@ dotnet test tests/services/input/Inno.Input.Tests/Inno.Input.Tests.csproj --conf
 
 A method filter diagnoses one scenario; it does not certify the rest of the plan. Tests own their created sessions and resources. Their public methods are xUnit discovery entries, not a product or script API.
 
-[Browse the assertions and project references](https://github.com/Wolfiora/InnoEngine/tree/80fbbb550f0de634b04605b31abc4d96b3d526f6/tests/input/Inno.Input.Tests).
+[Browse the assertions and project references](https://github.com/Wolfiora/InnoEngine/tree/04bce4783d15b698e81136b2e6ba48edb239e0fc/tests/services/input/Inno.Input.Tests).
