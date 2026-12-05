@@ -43,7 +43,7 @@ using Inno.Editor.Scene;
 using Inno.Scene;
 
 [EditorAction("sample/scene/activate", "panel/scene.hierarchy")]
-[EditorMenu("panel/scene.hierarchy", "Set Active Scene", order: 500)]
+[EditorMenu("sample/scene/activate", "panel/scene.hierarchy", "Set Active Scene", order: 500)]
 public sealed class ActivateSceneAction : EditorAction<GameScene>
 {
     private readonly IEditorSceneWorkspace m_workspace;
@@ -51,8 +51,11 @@ public sealed class ActivateSceneAction : EditorAction<GameScene>
     public ActivateSceneAction(IEditorSceneWorkspace workspace)
         => m_workspace = workspace;
 
-    protected override void Execute(EditorActionContext<GameScene> context)
-        => m_workspace.SetActiveScene(context.target);
+    protected override EditorActionResult Execute(EditorActionContext<GameScene> context)
+    {
+        m_workspace.SetActiveScene(context.target);
+        return EditorActionResult.Success();
+    }
 }
 ```
 

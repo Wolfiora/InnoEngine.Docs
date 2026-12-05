@@ -25,7 +25,7 @@ Target inspection, generation-safe locking, scene element operations and typed r
 
 ## Inspect through shared feature contracts
 
-[Inspector tasks](../../manual/editor/inspector.md) explain target locking, Transform spaces, component/system cards, tags/layers and reference assignment. [Drawer extensions](../../extending/inspectors.md) belong to the reusable Inspection project; this panel contributes its window, header, scene actions and drop targets.
+[Inspector tasks](../../manual/editor/inspector.md) explain target locking, Transform spaces, component/system cards, tags/layers and reference assignment. [Drawer extensions](../../extending/inspectors.md) use the reusable Inspection contracts and their ImGui presentation; this panel contributes its window, header, scene actions and drop targets.
 
 ## Retain identity rather than an old instance
 
@@ -42,7 +42,7 @@ These use the actual host contracts and borrowed live dependencies. They do not 
 ```csharp
 using System;
 using Inno.Assets;
-using Inno.Editor.Inspection;
+using Inno.Editor.Inspection.ImGui;
 
 [InspectionDrawer(typeof(TextAsset), priority: 100)]
 public sealed class TextAssetDrawer : InspectionDrawer<TextAsset>

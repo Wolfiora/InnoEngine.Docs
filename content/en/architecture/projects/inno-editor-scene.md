@@ -47,11 +47,14 @@ using Inno.Scene.Components;
 
 public sealed class MarkerBehavior : GameBehavior { }
 
-[EditorAction("example.add-marker", "scene/hierarchy")]
+[EditorAction("example.add-marker", "panel/scene.hierarchy")]
 public sealed class AddMarkerAction(SceneEdits edits) : EditorAction<GameObject>
 {
-    protected override void Execute(EditorActionContext<GameObject> context)
-        => edits.AddComponent(context.target, typeof(MarkerBehavior), "Add Marker");
+    protected override EditorActionResult Execute(EditorActionContext<GameObject> context)
+    {
+        var marker = edits.AddComponent(context.target, typeof(MarkerBehavior), "Add Marker");
+        return EditorActionResult.Success(EditorObjectReference.Capture(marker));
+    }
 }
 ```
 

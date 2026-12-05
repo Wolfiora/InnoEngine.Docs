@@ -62,12 +62,14 @@ using Inno.Editor.Assets;
 using Inno.Editor.Interactions;
 
 [EditorAction("example.source.reimport", "panel/asset.file-browser")]
-[EditorMenu("panel/asset.file-browser", "Source/Reimport", order: 400)]
+[EditorMenu("example.source.reimport", "panel/asset.file-browser", "Source/Reimport", order: 400)]
 public sealed class ReimportSourceAction(AssetPipeline assets) : EditorAction<AssetFileEntry>
 {
-    protected override void Execute(EditorActionContext<AssetFileEntry> context)
+    protected override EditorActionResult Execute(EditorActionContext<AssetFileEntry> context)
     {
-        assets.Import(context.target.assetPath);
+        return assets.Import(context.target.assetPath)
+            ? EditorActionResult.Success()
+            : EditorActionResult.Failure(EditorActionStatus.Failed, "The asset could not be imported.");
     }
 }
 ```

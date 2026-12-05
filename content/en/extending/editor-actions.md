@@ -23,7 +23,7 @@ An action owns an operation; a menu or shortcut presents it. Use the same regist
 
 ## Prerequisites
 
-Your extension must participate in the Editor's discovered generation. This host example references Core Identity and Editor Interactions. It changes selection only; project-content mutations should use their domain facade and [record History](editor-history.md).
+Your extension must participate in the Editor's discovered generation. This host example references Core Identity and Editor Interactions. It returns the target identity to the caller. Project-content mutations should use their domain facade and [record History](editor-history.md).
 
 ## Define a typed operation
 
@@ -31,16 +31,16 @@ Your extension must participate in the Editor's discovered generation. This host
 using Inno.Core.Identity;
 using Inno.Editor.Interactions;
 
-[EditorAction("sample/items/select", "sample/items")]
-[EditorMenu("sample/items", "Selection/Select Item", order: 200)]
-public sealed class SelectItemAction : EditorAction<IdentityObject>
+[EditorAction("sample/items/identify", "sample/items")]
+[EditorMenu("sample/items/identify", "sample/items", "Item/Identify", order: 200)]
+public sealed class IdentifyItemAction : EditorAction<IdentityObject>
 {
-    protected override void Execute(EditorActionContext<IdentityObject> context)
-        => context.interactions.For(context.area, context.target).Select();
+    protected override EditorActionResult Execute(EditorActionContext<IdentityObject> context)
+        => EditorActionResult.Success(EditorObjectReference.Capture(context.target));
 }
 ```
 
-Keep stable IDs with the owning feature. Area and action ID are independent; the target's actual type participates in dispatch. Resolution prefers the exact area, then target specificity and priority. Missing or disabled execution returns false. Argument actions validate the actual argument type before dispatch and expose a typed context rather than a raw argument bag.
+Keep stable IDs with the owning feature. Area and action ID are independent; the target's actual type participates in dispatch. Resolution prefers the exact area, then target specificity and priority. A missing or unavailable action returns an unsuccessful result with its status and message. Argument actions validate the actual argument type before dispatch and expose a typed context rather than a raw argument bag.
 
 ## Build the menu at the interaction target
 
