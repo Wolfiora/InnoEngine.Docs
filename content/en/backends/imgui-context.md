@@ -16,7 +16,7 @@ description: Bind a context to its SDL application, borrow frames and retire
 ---
 # Own an ImGui presentation context
 
-The SDL/ImGui managed adapter binds a UI context, application windows, renderer and callback lifetime. Engine extensions normally use the [Editor widget facade](../extending/editor-widgets.md), while product composition creates the underlying context explicitly.
+The SDL/ImGui managed adapter binds a UI context, application windows, renderer and callback lifetime. Windows and macOS products construct the shared `ImGuiPresentationProvider` with input conventions, `BgfxImGuiRenderer.Create` and `Sdl3PlatformApplicationImGuiExtensions.CreatePresentationContext`. The provider creates the renderer first. If the SDL integration rejects the window or fails to initialize, the provider releases the renderer. Engine extensions normally use the [Editor widget facade](../extending/editor-widgets.md), while product composition creates the underlying context explicitly.
 
 ## Create with explicit interaction policy
 
@@ -32,7 +32,7 @@ Preparation failure creates no native frame. Draw failure ends only the adapter'
 
 ## Configure fonts before drawing
 
-The bundled English interface uses four JetBrains Mono styles merged with Font Awesome and the separately licensed Inno icon font. Assets have one source/deployment owner; there is no source-tree or system-font search to fill missing glyphs. The merged Inno glyph at U+E000 uses the current text color, and the authored Shader mark remains available through the engine's icon use contract.
+The bundled English interface uses four JetBrains Mono styles merged with Font Awesome and the separately licensed Inno icon font. The shared `Inno.Adapter.Presentation.ImGui` assembly declares the font and license files that ship under `BuiltIn/Fonts` and `BuiltIn/Icons`; there is no source-tree or system-font search to fill missing glyphs. The merged Inno glyph at U+E000 uses the current text color, and the authored Shader mark remains available through the engine's icon use contract.
 
 RegisterFontStyle accepts an explicitly deployed TrueType/OpenType file on the context owner thread before the first RenderFrame. The file must contain the required language glyphs and carry appropriate licensing. Registration merges built-in icons, not an automatic language fallback. Missing files/load failures are errors. The native atlas owns loaded data until the context retires.
 
@@ -45,7 +45,3 @@ Viewport close removes routes/registration and requests renderer retirement, ret
 Position/size callbacks use the engine's scalar ABI bridge; aggregate ABI rules remain with the C++ compiler. Registration belongs to the context and owner thread. Check callback quiescence and unregister only after viewport/renderer retirement. Failure cannot authorize destroying their dependencies early.
 
 Dispose and DestroyImGuiContext share the same completion path. Remove the exact application's registration only after every dependency retires; Pending/failure retains registration for a legitimate retry. Application exit freezes its context set and rejects new creation while retiring it. See [BGFX presentation retirement](imgui-rendering.md).
-
-## Documentation scope
-
-The managed context, interaction, frame, font and renderer contracts are documented in the reference below. The upstream-generated glyph constant catalog is not mirrored as thousands of engine API entries. Full extraction facts and its exact capture/source/declaration exclusion identities remain in the bound provenance; engine-specific icon usage and branding attribution stay documented. This exclusion does not waive native callback, deployment or lifetime tests.
