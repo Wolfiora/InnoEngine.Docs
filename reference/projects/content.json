@@ -617,6 +617,11 @@
       "project": "InnoEngine.Editor"
     },
     {
+      "path": "content/en/backends/projects/inno-adapter-presentation-imgui.md",
+      "uid": "project.inno-adapter-presentation-imgui",
+      "project": "Inno.Adapter.Presentation.ImGui"
+    },
+    {
       "path": "content/en/contributing/testing/projects/inno-adapter-audio-miniaudio-native-tests.md",
       "uid": "project.inno-adapter-audio-miniaudio-native-tests",
       "project": "Inno.Adapter.Audio.MiniAudio.Native.Tests"
