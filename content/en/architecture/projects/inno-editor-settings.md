@@ -6,11 +6,11 @@ title: Inno.Editor.Settings
 kind: project
 owners:
 - Inno.Editor.Settings
-sourceFingerprint: 9d1a4f57194d5a104bf3a226649b3958d1f1cc9742278118278304663f71a4bc
+sourceFingerprint: 1d331aad6b38c4d45a121a5aec0cccd742a51c07e4796972ba1867031c245046
 contracts:
 - architecture.editor-generations
 - architecture.ownership
-outdatedFor: 8f7c0c6bb8fce628d6f45b8b1d9dfc527763ec78f89ff7cdf0621c8b2c84d7a0
+outdatedFor: 359b59d7468d5d9290fa5d29df13310fb3cf87ec51d71fed33e6641a3e1f8903
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

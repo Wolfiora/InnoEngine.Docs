@@ -6,7 +6,7 @@ title: Inno.Editor.ProjectTests
 kind: project
 owners:
 - Inno.Editor.ProjectTests
-sourceFingerprint: 4a3aafcd35cdd6fc70d8b51e0aa0d49cf1685a0e770f6a4638baf863ffa25c18
+sourceFingerprint: 9e4182e50524fa4c839b8793bb494d6653d034a82de3cf706f5c403ade88a33c
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

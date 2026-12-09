@@ -9,12 +9,6 @@ owners: []
 
 Find types in this project category. Each type links to its exact declarations and member contracts.
 
-## Categories
-
-| Category | Purpose |
-| --- | --- |
-| [ImGui](imgui/index.md) | Reusable shader-node, material and parameter inspection presentation over shared authoring services. |
-
 ## Types
 
 | Type | Purpose |

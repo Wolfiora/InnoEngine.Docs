@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.ProjectTests
 apiSurface: source-clr
-sourceFingerprint: e9f9096da084d0726882a9966933f6460c3252ec8bca2d06413848be0cd0c3e4
+sourceFingerprint: 0d81dcc9ec31ef42528c140d12c44bbe99e3d255feb7eeccbdff8eb00a3b1458
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Parameters
 
-**Parameter `frames`:** The number of frames, from one through `F:Inno.Editor.PlayMode.EditorFrameStep.C_MAX_FRAMES`.
+**Parameter `frames`:** The number of frames, from one through `F:Inno.Editor.PlayMode.EditorFrameStep.MAX_FRAMES`.

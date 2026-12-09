@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Shaders
 apiSurface: source-clr
-sourceFingerprint: 75d85508cfdbd64a72946754b0ef78aa1aa08d09bba2b8957713ffef0b14e091
+sourceFingerprint: b4942b0b88aaff7dede06f008fe2f3eeacbd5fb67d26d714b27631e6fa0df8bd
 contracts:
 - project.inno-editor-shaders
 

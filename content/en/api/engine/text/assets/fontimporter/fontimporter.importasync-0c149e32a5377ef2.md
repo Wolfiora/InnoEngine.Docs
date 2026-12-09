@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Text.Assets
 apiSurface: source-clr
-sourceFingerprint: 70bf110ab1d3389ff362866c9e94edaaf2a63138349bfd69c8fcaed864b3e52b
+sourceFingerprint: 1e6fd24e9eaff42371cc4dccd35e0ff2b056941e732f79bea6589463758d91dd
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,4 @@ outdated: false
 
 ## Returns
 
-An operation that completes after both artifacts are staged.
+An operation that completes after the font artifacts are staged.

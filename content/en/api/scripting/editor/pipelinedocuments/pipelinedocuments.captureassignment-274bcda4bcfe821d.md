@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Rendering
 apiSurface: editor-script
-sourceFingerprint: e6ad88efba07993e58b8a203d19a5e688b2c93f6ef2e44e0eeed2cf263af0a77
+sourceFingerprint: 1b0fd3c66dc5bb701da1066f3f377ba6b87ac94155e143d75621e55fe7da257d
 apiScope: Editor
 contracts: []
 
@@ -27,4 +27,4 @@ outdated: false
 
 ## Returns
 
-Independently owned data for `F:InnoEditor.Rendering.PipelineActionIDs.C_EDIT_DRAFT`. Capture does not publish or save.
+Independently owned data for `F:InnoEditor.Rendering.PipelineActionIDs.EDIT_DRAFT`. Capture does not publish or save.

@@ -14,4 +14,5 @@ Find types in this project category. Each type links to its exact declarations a
 | Type | Purpose |
 | --- | --- |
 | [FontImporter](fontimporter/index.md) | Imports OpenType fonts into compact metadata and immutable encoded font artifacts. |
+| [FontImportSettings](fontimportsettings/index.md) | Reads font import settings persisted by projects using named glyphs. |
 

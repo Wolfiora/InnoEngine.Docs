@@ -6,11 +6,11 @@ title: Inno.Editor.Panel.Stats
 kind: project
 owners:
 - Inno.Editor.Panel.Stats
-sourceFingerprint: 001c9fb97305c132fafbb779fa3e13d48b4460e1bcc626d92c50a9902fc18ac8
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts:
 - manual.editor-statistics
 - architecture.editor-generations
-outdatedFor: 340a10a5386b5686eb4e6b1f577586b340ad2005200e6ff459e3342fbb4bf1e4
+outdatedFor: 2cff0c305e97068de95bc110cc96e92127e51f8c9c287cd46bfa6ad57c3bce47
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

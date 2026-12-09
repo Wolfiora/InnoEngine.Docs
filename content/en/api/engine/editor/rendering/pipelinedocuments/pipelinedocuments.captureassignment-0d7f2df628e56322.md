@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Rendering
 apiSurface: source-clr
-sourceFingerprint: 263a3f67a45c13ceb50406326fe76676bb6c0f72b9e34983d74646ddd4cd0ec1
+sourceFingerprint: 9e9c0e885c4ceb1113eea26d0c86bf4c88a82e3bb75905ef9c9d47fee5d1fe43
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,4 @@ outdated: false
 
 ## Returns
 
-Independently owned data for `F:Inno.Editor.Rendering.PipelineActionIDs.C_EDIT_DRAFT`. Capture does not publish or save.
+Independently owned data for `F:Inno.Editor.Rendering.PipelineActionIDs.EDIT_DRAFT`. Capture does not publish or save.

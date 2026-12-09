@@ -6,9 +6,9 @@ title: Inno.Adapter.Presentation
 kind: project
 owners:
 - Inno.Adapter.Presentation
-sourceFingerprint: fb04a3364d10b3bdef075b8ffff2f2b716e094404d4798e9b92c8b8ccc469e1b
+sourceFingerprint: 9ba24469d9621f71be1fba50d5e2479c786f6163d660fdbd56889b9da4074af4
 contracts: []
-outdatedFor: 3fb06e7b55ad8390ef568c360427ca390da1c1737367c23c7d3ff3c9d5b10e56
+outdatedFor: 650a1735778adf3e76e6398bc82450120a4ff3667e404841998acd54479d541c
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

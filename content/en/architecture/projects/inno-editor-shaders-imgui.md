@@ -6,9 +6,9 @@ title: Inno.Editor.Shaders.ImGui
 kind: project
 owners:
 - Inno.Editor.Shaders.ImGui
-sourceFingerprint: faaa0549d384184aa7453a918bc6c161f6bc4a6ae88ccbfb5f472c31f9ebb1a5
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts: []
-outdatedFor: 711e055a98c058c06612ff9274400abc5865b1e9810086614d00c7ce67acaa71
+outdatedFor: 47a9f8dd081a585f05e519791a0bad2f737e9a1fc1426e82387f7c788026ee3e
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

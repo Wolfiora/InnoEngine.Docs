@@ -6,9 +6,9 @@ title: Inno.Scripting.Compiler
 kind: project
 owners:
 - Inno.Scripting.Compiler
-sourceFingerprint: b1ad3ba4edefc54215c675ffdf7074f8eee6e11eaa7e62b6d153b4cc3829f04c
+sourceFingerprint: 0821440a76eecd11627bf6e6540137064d6a9b80a8a3b327ad5045b9d4769623
 contracts: []
-outdatedFor: 494893a011daafc051287e992cba4419286619ce3dd5f8ae2e6df1913c5a4628
+outdatedFor: 0b3cb6d350503709d2492b1eda5068809b0412028208a65f00fda26fc7fb5538
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

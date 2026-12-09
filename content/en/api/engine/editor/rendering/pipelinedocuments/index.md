@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Rendering
 apiSurface: source-clr
-sourceFingerprint: 09b81d48df078cbe7f818ffc60d910e3a8d75c4f633b89ea36694801765d2712
+sourceFingerprint: 5c6aeeb2208f76be10508e19917f02d8b88dc3510fa84b0192dc280ab1b7b6c2
 contracts:
 - project.inno-editor-rendering
 

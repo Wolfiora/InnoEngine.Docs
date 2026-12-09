@@ -6,9 +6,9 @@ title: Inno.Assets.Pipeline
 kind: project
 owners:
 - Inno.Assets.Pipeline
-sourceFingerprint: 8059122549164329eb2a8b833949e7a21c51236010be118d5b60028bd81c87b0
+sourceFingerprint: 2eb7820a1d09f24bd6a498903f105fe442b65cd8230250e01df650fe8496c10a
 contracts: []
-outdatedFor: 4b36bc430568d9f453fb562575b81d803a45668bf470d13686d5d13531acabea
+outdatedFor: 7244fd962af45d77ce5a55062586811f63c437d9b57e55013c66b25fc15fd695
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

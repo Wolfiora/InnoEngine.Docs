@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Settings
 apiSurface: source-clr
-sourceFingerprint: c3d48c9f32724f200555f6e92ef5bf78c6bdf2f920b3096c0b6adb1b32ad8e01
+sourceFingerprint: 8770ec860c82f84feb6020c2b0c170ee383131a40b0fa824f0a6279effe919c3
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Remarks
 
-Execute through SettingsActionIDs.C\_APPLY\_EDITOR on the workspace thread. Capturing the request copies values through Core Serialization. A changed owner revision or definition generation rejects the batch before persistence.
+Execute through SettingsActionIDs.APPLY\_EDITOR on the workspace thread. Capturing the request copies values through Core Serialization. A changed owner revision or definition generation rejects the batch before persistence.

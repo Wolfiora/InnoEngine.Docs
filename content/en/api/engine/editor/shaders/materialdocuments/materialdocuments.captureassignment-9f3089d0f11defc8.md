@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Shaders
 apiSurface: source-clr
-sourceFingerprint: 206be7209658988e7d575c8da745e7c03362f364fcbe78b77019fcfdf492cad4
+sourceFingerprint: cb5c3923863fd1df61cca7dc07218e587e8647395f39bafb1838621cc2970bb8
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,4 @@ outdated: false
 
 ## Returns
 
-Independently owned data for `F:Inno.Editor.Shaders.MaterialActionIDs.C_EDIT_DRAFT`. Capture does not publish or save.
+Independently owned data for `F:Inno.Editor.Shaders.MaterialActionIDs.EDIT_DRAFT`. Capture does not publish or save.

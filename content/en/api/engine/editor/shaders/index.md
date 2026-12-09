@@ -9,12 +9,6 @@ owners: []
 
 Find types in this project category. Each type links to its exact declarations and member contracts.
 
-## Categories
-
-| Category | Purpose |
-| --- | --- |
-| [ImGui](imgui/index.md) | Reusable shader-node, material and parameter inspection presentation over shared authoring services. |
-
 ## Types
 
 | Type | Purpose |
@@ -38,5 +32,6 @@ Find types in this project category. Each type links to its exact declarations a
 | [ShaderPreviewContext](shaderpreviewcontext/index.md) | Carries frame-only preview inputs; persistent provider state must retain stable values rather than this object. |
 | [ShaderPreviewProvider](shaderpreviewprovider/index.md) | Builds domain-owned preview geometry and pass inputs without changing a scene or canonical asset. |
 | [ShaderPreviewProviderAttribute](shaderpreviewproviderattribute/index.md) | Associates a reloadable preview implementation with one open Shader contract. |
+| [ShaderPreviewProviders](shaderpreviewproviders/index.md) | Renders isolated Shader previews using the active generation&#39;s rendering contracts. |
 | [ShaderRerouteCreation](shaderreroutecreation/index.md) | Inserts a typed reroute into an explicitly identified edge of a versioned Shader document. |
 

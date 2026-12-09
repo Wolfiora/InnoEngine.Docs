@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Graph
 apiSurface: editor-script
-sourceFingerprint: d23c22478850db71f790180c391c14cf4bfb097f0374fa91dd47014acbf313ac
+sourceFingerprint: 5555dab7b5b705979945ed8df909bc49cdaf7b3ea30e42a5eee1079ba1c094b2
 apiScope: Editor
 contracts:
 - manual.scripting.use-script-api

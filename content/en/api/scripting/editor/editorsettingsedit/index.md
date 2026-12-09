@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Settings
 apiSurface: editor-script
-sourceFingerprint: f66f5758cfd922e8cdd29c13f5384ce1134940b1982cfd217771b48e27b6e8a1
+sourceFingerprint: bad7e219c7abc90276b52b15480a78b511044953a469e84398b513ac50805d74
 apiScope: Editor
 contracts: []
 
@@ -19,4 +19,4 @@ outdated: false
 
 ## Remarks
 
-Execute through SettingsActionIDs.C\_APPLY\_EDITOR on the workspace thread. Capturing the request copies values through Core Serialization. A changed owner revision or definition generation rejects the batch before persistence.
+Execute through SettingsActionIDs.APPLY\_EDITOR on the workspace thread. Capturing the request copies values through Core Serialization. A changed owner revision or definition generation rejects the batch before persistence.

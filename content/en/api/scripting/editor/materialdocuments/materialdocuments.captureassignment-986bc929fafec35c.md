@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Shaders
 apiSurface: editor-script
-sourceFingerprint: 9d63415300a3d191f16762d0be54a6d54c501763705f81aa0b75e29092c9bc7f
+sourceFingerprint: 92ee353f006b3d9ad023ae7a5c2413551047250e9bd86ac7d402278f6fb602ba
 apiScope: Editor
 contracts: []
 
@@ -27,4 +27,4 @@ outdated: false
 
 ## Returns
 
-Independently owned data for `F:InnoEditor.Shaders.MaterialActionIDs.C_EDIT_DRAFT`. Capture does not publish or save.
+Independently owned data for `F:InnoEditor.Shaders.MaterialActionIDs.EDIT_DRAFT`. Capture does not publish or save.

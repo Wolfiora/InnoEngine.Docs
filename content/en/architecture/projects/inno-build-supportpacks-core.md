@@ -6,9 +6,9 @@ title: Inno.Build.SupportPacks.Core
 kind: project
 owners:
 - Inno.Build.SupportPacks.Core
-sourceFingerprint: 57ca897ed6476ea398f44ac3d80d1cb82aeb72b4a39dfdf5c989f717d8fe41cf
+sourceFingerprint: 7be25d6768e2eb943293fdadf23a518491aa37e579fe61c1f3c73469c536542f
 contracts: []
-outdatedFor: a686ec2cea47f01eb21b2d6d26564a1f4ba50f589de9af7861c734d37d2c8200
+outdatedFor: 1ba3eb889cc5e86d38de96f257a4a856bb61dae69aab3c111f147ac63b191a3c
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

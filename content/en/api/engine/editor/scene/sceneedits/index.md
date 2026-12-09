@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: d9bd0fc34f950a0f8c32efd133d60a3e62961f05eeb6628a5725e61c198dcbd1
+sourceFingerprint: a8dfe477f26479f83024d585dbd1dcf0aed249da732ef2a1a467407df18bae7f
 contracts:
 - project.inno-editor-scene
 

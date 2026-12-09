@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.Products.Standard
 apiSurface: source-clr
-sourceFingerprint: 16090db66c7c0923c81c9bcd3729ef60cb7dc0a7a16ddbbbaa1451a11539d075
+sourceFingerprint: 42284612b301aa971d537bca8302fffb02a2105ab10c862e664752b0d01c918d
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,4 @@ outdated: false
 
 ## Returns
 
-A fresh immutable Editor plan with the ImGuizmo dependency declared explicitly.
+A fresh immutable Editor plan.

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: editor-script
-sourceFingerprint: f83febf1b615b49b17126963e54669fae79a6508bd4dac6fc09096dfa58e18c8
+sourceFingerprint: cbef5148165c692eaddb2124f9292e17a9c28a1af5dcea82d5960c2435ddbdcc
 apiScope: Editor
 contracts: []
 
@@ -29,7 +29,7 @@ outdated: false
 
 ## Returns
 
-Caller-owned neutral arguments for `F:InnoEditor.Scene.SceneActionIDs.C_SET_PROPERTY`.
+Caller-owned neutral arguments for `F:InnoEditor.Scene.SceneActionIDs.SET_PROPERTY`.
 
 ## Remarks
 

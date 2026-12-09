@@ -6,9 +6,9 @@ title: Inno.Editor.PlayMode
 kind: project
 owners:
 - Inno.Editor.PlayMode
-sourceFingerprint: 37376705583619aa292922d2e5a166ff6113b1ece41bb9bf88ce49071a3a3eb7
+sourceFingerprint: fe65a99ccc2b219fdf8e31275b1e6dcf3c4e19d303672fe22ad4c5690d5454cd
 contracts: []
-outdatedFor: f2fdd2de61900dcca9f5db7bfb02901be1ca8e1ba4329816389bc8020aa9e8bd
+outdatedFor: 92c5a34f388f1823573fb862b7ebc68034de7a9a67654489c335ace4f8369afc
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Assets.Pipeline
 apiSurface: source-clr
-sourceFingerprint: 5b904970bdea0a6523151e01cd2ce357ad283c554b4800dd745cc2ab0ff08190
+sourceFingerprint: 70adcb8cf463e73c6bbe984da7c339f89317b3e846332f032144f08a41febc22
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Type parameters
 
-**Type parameter `TAsset`:** Concrete asset source type.
+**Type parameter `TAsset`:** Concrete asset source type, or `T:Inno.Assets.AssetObject` to resolve the declared source type.
 
 ## Parameters
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.ProjectTests
 apiSurface: editor-script
-sourceFingerprint: dbd5f1353825a01d249e68808026b98b3f2f420d7534dbdd1d3950e3019676f2
+sourceFingerprint: 408a1388c6ad3e335a6ab831a8d395fccebcc4c0fcb90d4813f4e406511a9f05
 apiScope: Editor
 contracts: []
 
@@ -19,4 +19,4 @@ outdated: false
 
 ## Parameters
 
-**Parameter `frames`:** The number of frames, from one through `F:InnoEditor.PlayMode.EditorFrameStep.C_MAX_FRAMES`.
+**Parameter `frames`:** The number of frames, from one through `F:InnoEditor.PlayMode.EditorFrameStep.MAX_FRAMES`.

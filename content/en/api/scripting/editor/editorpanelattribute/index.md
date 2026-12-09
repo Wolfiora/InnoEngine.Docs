@@ -1,21 +1,18 @@
 ---
 # Generated metadata. Maintained by API synchronization tooling.
-uid: api.inno.editor.core.editor-script.fed94ca014fc184e
-symbol: scripting:Inno.Editor.Core:T:InnoEditor.Core.EditorPanelAttribute
+uid: api.8d5cdaae619b39819ce9d48aa789e7851e8c56022e33f888b177cc4b447ce194
+symbol: scripting:Inno.Editor.Interactions:T:InnoEditor.Interactions.EditorPanelAttribute
 title: EditorPanelAttribute
 kind: api
 owners:
-- Inno.Editor.Core
+- Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 561f76517af439a74e4253726e1287622f9f2df0f77573b5d6fc239a250bffcc
+sourceFingerprint: 401b4824f9c0f5e602196581e7cca7c4c661d2ff052b1a7f12484126b8c2f194
 apiScope: Editor
-contracts:
-- api.projects.inno-editor-core#lifecycle-and-failure-contracts
-- manual.scripting.use-script-api
+contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: xml
 description: null
 outdated: false
-aliases: []
 ---

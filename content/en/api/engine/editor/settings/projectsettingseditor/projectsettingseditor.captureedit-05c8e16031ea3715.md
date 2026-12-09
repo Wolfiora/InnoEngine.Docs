@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Settings
 apiSurface: source-clr
-sourceFingerprint: 9e07990b51e9176c99f0f7c3d6b0b7a57503225b7d525f7647fa3150e4e2d8cb
+sourceFingerprint: 92e5d2c4dcdf52414850204813b09872ed9be3e1ad27c44b0ec9f0a55a48422b
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -28,4 +28,4 @@ outdated: false
 
 ## Returns
 
-A caller-owned argument for SettingsActionIDs.C\_APPLY\_PROJECT.
+A caller-owned argument for SettingsActionIDs.APPLY\_PROJECT.

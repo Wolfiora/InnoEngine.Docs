@@ -23,7 +23,6 @@ Find types in this declared script scope. Each type links to its exact declarati
 | [Rendering](_projects/rendering/index.md) | Browse Rendering contracts from Inno.Rendering, Inno.Rendering.Assets, Inno.Rendering.Runtime. |
 | [Runtime](_projects/runtime/index.md) | Browse Runtime contracts from Inno.Runtime, Inno.Runtime.Contracts. |
 | [Scene](_projects/scene/index.md) | Scene objects, behaviors, transforms, persistent state and generation recovery. |
-| [Storage](_projects/storage/index.md) | Logical application storage keys, namespaces and asynchronous complete-value operations. |
 | [Text](_projects/text/index.md) | Imported fonts, neutral shaping values, text service contracts and the runtime script facade. |
 | [UI](_projects/ui/index.md) | Backend-neutral retained documents, execution scopes, input, events and immutable rendering deltas. |
 

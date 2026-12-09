@@ -6,11 +6,11 @@ title: Inno.Editor.Core
 kind: project
 owners:
 - Inno.Editor.Core
-sourceFingerprint: 31c0f3800013724914ce54704e710eb63ba46c2836a498d92464868e34d93291
+sourceFingerprint: fc35c8e45215d087bc43b9ed4cf1072c30ba875c71bda1236199cee4197e0615
 contracts:
 - architecture.editor-generations
 - architecture.ownership
-outdatedFor: dde7b1fa6ae42666bc465194eed14f656cbaa1ade150aad6396cf24b2c93267a
+outdatedFor: a861d1c012c6ed90b78738b4d7fc5c910a6bbd2cadd9ee1fa8acec60e103c6b9
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

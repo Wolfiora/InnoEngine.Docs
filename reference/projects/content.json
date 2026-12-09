@@ -272,6 +272,11 @@
       "project": "Inno.Editor.Automation"
     },
     {
+      "path": "content/en/architecture/projects/inno-editor-avalonia.md",
+      "uid": "project.inno-editor-avalonia",
+      "project": "Inno.Editor.Avalonia"
+    },
+    {
       "path": "content/en/architecture/projects/inno-editor-core.md",
       "uid": "api.projects.inno-editor-core",
       "project": "Inno.Editor.Core"
@@ -297,14 +302,14 @@
       "project": "Inno.Editor.Graph"
     },
     {
+      "path": "content/en/architecture/projects/inno-editor-icons.md",
+      "uid": "project.inno-editor-icons",
+      "project": "Inno.Editor.Icons"
+    },
+    {
       "path": "content/en/architecture/projects/inno-editor-imgui.md",
       "uid": "project.inno-editor-imgui",
       "project": "Inno.Editor.ImGui"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-inspection-imgui.md",
-      "uid": "project.inno-editor-inspection-imgui",
-      "project": "Inno.Editor.Inspection.ImGui"
     },
     {
       "path": "content/en/architecture/projects/inno-editor-inspection.md",
@@ -400,6 +405,11 @@
       "path": "content/en/architecture/projects/inno-editor-settings.md",
       "uid": "api.projects.inno-editor-settings",
       "project": "Inno.Editor.Settings"
+    },
+    {
+      "path": "content/en/architecture/projects/inno-editor-settingsediting.md",
+      "uid": "project.inno-editor-settingsediting",
+      "project": "Inno.Editor.SettingsEditing"
     },
     {
       "path": "content/en/architecture/projects/inno-editor-shaders-imgui.md",
@@ -617,11 +627,6 @@
       "project": "InnoEngine.Editor"
     },
     {
-      "path": "content/en/backends/projects/inno-adapter-presentation-imgui.md",
-      "uid": "project.inno-adapter-presentation-imgui",
-      "project": "Inno.Adapter.Presentation.ImGui"
-    },
-    {
       "path": "content/en/contributing/testing/projects/inno-adapter-audio-miniaudio-native-tests.md",
       "uid": "project.inno-adapter-audio-miniaudio-native-tests",
       "project": "Inno.Adapter.Audio.MiniAudio.Native.Tests"
@@ -692,6 +697,11 @@
       "project": "Inno.Editor.Core.Tests"
     },
     {
+      "path": "content/en/contributing/testing/projects/inno-editor-exporting-tests.md",
+      "uid": "project.inno-editor-exporting-tests",
+      "project": "Inno.Editor.Exporting.Tests"
+    },
+    {
       "path": "content/en/contributing/testing/projects/inno-editor-features-tests.md",
       "uid": "project.inno-editor-features-tests",
       "project": "Inno.Editor.Features.Tests"
@@ -700,6 +710,11 @@
       "path": "content/en/contributing/testing/projects/inno-editor-graph-imgui-tests.md",
       "uid": "project.inno-editor-graph-imgui-tests",
       "project": "Inno.Editor.Graph.ImGui.Tests"
+    },
+    {
+      "path": "content/en/contributing/testing/projects/inno-editor-icons-tests.md",
+      "uid": "project.inno-editor-icons-tests",
+      "project": "Inno.Editor.Icons.Tests"
     },
     {
       "path": "content/en/contributing/testing/projects/inno-editor-imgui-native-tests.md",
@@ -732,14 +747,19 @@
       "project": "Inno.Editor.PlayMode.Native.Tests"
     },
     {
+      "path": "content/en/contributing/testing/projects/inno-editor-playmode-tests.md",
+      "uid": "project.inno-editor-playmode-tests",
+      "project": "Inno.Editor.PlayMode.Tests"
+    },
+    {
       "path": "content/en/contributing/testing/projects/inno-editor-settings-tests.md",
       "uid": "project.inno-editor-settings-tests",
       "project": "Inno.Editor.Settings.Tests"
     },
     {
-      "path": "content/en/contributing/testing/projects/inno-editor-shaders-native-tests.md",
-      "uid": "project.inno-editor-shaders-native-tests",
-      "project": "Inno.Editor.Shaders.Native.Tests"
+      "path": "content/en/contributing/testing/projects/inno-editor-shaders-tests.md",
+      "uid": "project.inno-editor-shaders-tests",
+      "project": "Inno.Editor.Shaders.Tests"
     },
     {
       "path": "content/en/contributing/testing/projects/inno-rendering-shaders-native-tests.md",

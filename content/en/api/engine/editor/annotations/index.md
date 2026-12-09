@@ -16,6 +16,8 @@ Find types in this project category. Each type links to its exact declarations a
 | [HeaderAttribute](headerattribute/index.md) | Starts a visually separated Inspector section before the annotated property. |
 | [HelpBoxAttribute](helpboxattribute/index.md) | Draws a wrapped explanatory message before the annotated Inspector property. |
 | [HideIfAttribute](hideifattribute/index.md) | Hides the annotated Inspector property when a sibling member satisfies a condition. |
+| [IconAttribute](iconattribute/index.md) | Declares the Editor icon ID for the annotated class. |
+| [IconIDs](iconids/index.md) | Stable identifiers for built-in editor icons. |
 | [InspectorCondition](inspectorcondition/index.md) | Defines the comparison used by conditional Inspector presentation. |
 | [InspectorMessageType](inspectormessagetype/index.md) | Selects the visual severity of an Inspector help message. |
 | [InspectorNameAttribute](inspectornameattribute/index.md) | Replaces the generated Inspector label for one property. |

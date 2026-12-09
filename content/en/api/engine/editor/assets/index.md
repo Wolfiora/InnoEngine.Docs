@@ -9,12 +9,6 @@ owners: []
 
 Find types in this project category. Each type links to its exact declarations and member contracts.
 
-## Categories
-
-| Category | Purpose |
-| --- | --- |
-| [ImGui](imgui/index.md) | Reusable asset browsing state, icon discovery, styles and inspection presentation. |
-
 ## Types
 
 | Type | Purpose |
@@ -38,4 +32,10 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetOperationValidation](assetoperationvalidation/index.md) | Describes whether an editor asset operation may proceed. |
 | [AssetSampleImportModule](assetsampleimportmodule/index.md) | Owns sample import validation, publication and rollback independently of its progress window. |
 | [AssetSampleImportProgress](assetsampleimportprogress/index.md) | Contains one atomically captured sample import status. |
+| [DataAssetDocuments](dataassetdocuments/index.md) | Owns the default editor for native data assets and publishes detached Inspector values. |
+| [DataAssetInspection](dataassetinspection/index.md) | Snapshot of one open native data asset. |
+| [DataAssetProperty](dataassetproperty/index.md) | A serialized data asset field presented without borrowing its extension instance. |
+| [DataAssetPropertyEdit](dataassetpropertyedit/index.md) | Requests one property replacement in an open native data asset. |
+| [EditorModuleConfiguration](editormoduleconfiguration/index.md) | Reads and edits the serialized configuration of active Editor modules. |
+| [EditorModulePropertyEdit](editormodulepropertyedit/index.md) | Replaces one serialized property on an active Editor module. |
 

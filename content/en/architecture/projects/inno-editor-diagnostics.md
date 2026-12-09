@@ -6,11 +6,11 @@ title: Inno.Editor.Diagnostics
 kind: project
 owners:
 - Inno.Editor.Diagnostics
-sourceFingerprint: 314b5d0107291c72a75f129c1d8868e3c187c41d03dadbb54c87a5fbd27abcdc
+sourceFingerprint: fd170c080dc01e3852c2c319a2ecd3fe94bfcb0d7560fc272f47b912bae6649f
 contracts:
 - manual.editor.console
 - architecture.ownership
-outdatedFor: 0896dd03680fd1183a58675234773b05d8346c124cbbc0399289c884a824d57e
+outdatedFor: 4f4be02aadba89816ee3895c6277c623279ef19af46f9a40d3f47e005ce44419
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

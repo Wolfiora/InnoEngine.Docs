@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Assets.Pipeline
 apiSurface: editor-script
-sourceFingerprint: a970892e3514ad8e59faf6059d456b655f9d724ebe5f576a455f79757e86a070
+sourceFingerprint: e923dd248d70238ab506dda656aa2e135b8d240e6491b70e43500c6362eba0c5
 apiScope: Editor
 contracts: []
 
@@ -19,7 +19,7 @@ outdated: false
 
 ## Type parameters
 
-**Type parameter `TAsset`:** Concrete asset source type.
+**Type parameter `TAsset`:** Concrete asset source type, or `T:InnoEngine.Assets.AssetObject` to resolve the declared source type.
 
 ## Parameters
 

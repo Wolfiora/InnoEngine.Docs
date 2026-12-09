@@ -6,8 +6,9 @@ title: Inno.Plugins
 kind: project
 owners:
 - Inno.Plugins
-sourceFingerprint: 51613ccc145968d557134c77264975b05048592049254b4dae8b3012934d46cc
+sourceFingerprint: 792b09de9acfc502a3739e8d67ac0b179f79a429d73dec965a12d8e384e3ecd2
 contracts: []
+outdatedFor: 77bc91c2a45b81d5c185383e94842a11c1e69e9c0300003fb31acd567303fc6d
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

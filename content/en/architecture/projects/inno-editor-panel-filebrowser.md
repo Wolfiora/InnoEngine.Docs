@@ -6,9 +6,9 @@ title: Inno.Editor.Panel.FileBrowser
 kind: project
 owners:
 - Inno.Editor.Panel.FileBrowser
-sourceFingerprint: 682feccc176b22d4f53782fe41f2029ce01a48aea9b1c7ba31018aa84c0b6fb3
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts: []
-outdatedFor: 4d00f679f28f00091f29147ebfc7fdb31995c0df5fc4ce35e2e2bb19d4c497e4
+outdatedFor: 21749e20830708c1f5db811195edf9baf917690333a0bcf9b983e546933e253b
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

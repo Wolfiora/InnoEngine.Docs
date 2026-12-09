@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.PlayMode
 apiSurface: editor-script
-sourceFingerprint: 33abd5d601ae24fa8e265a5b1aa1e9199195b10d55ff98cdb6f48eb4c2e39201
+sourceFingerprint: 77290689c4bbbcbfa23bbc40e6bbfbe879c5ef66111358777552fe1eecc14adc
 apiScope: Editor
 contracts: []
 

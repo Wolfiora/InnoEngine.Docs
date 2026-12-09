@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.PlayMode
 apiSurface: source-clr
-sourceFingerprint: 48690ae2699f6c4c48c24ebc5217e1da13f379b38c182aef0fddfbe5beecf11c
+sourceFingerprint: edc3fd9125422dea6fa956315b89c52c8c9308619fb53b966a0858392c0e4b5f
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

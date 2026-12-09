@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Settings
 apiSurface: editor-script
-sourceFingerprint: 208790a986c6a42a7cf910161029e0a8fc04dd44e697248d0c4b6dd864fab9d0
+sourceFingerprint: 31d9e16c5220e0c56e1ce2916f802beb243e9e3bcac82cbedad912df36f2a6a3
 apiScope: Editor
 contracts: []
 
@@ -29,4 +29,4 @@ outdated: false
 
 ## Returns
 
-A caller-owned argument for SettingsActionIDs.C\_APPLY\_PROJECT.
+A caller-owned argument for SettingsActionIDs.APPLY\_PROJECT.

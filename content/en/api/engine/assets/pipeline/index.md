@@ -42,6 +42,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetSampleImportTransaction](assetsampleimporttransaction/index.md) | Owns a cancellable sample clone, its pinned generation and its owner-thread publication. |
 | [AssetSampleSourceRewriterAttribute](assetsamplesourcerewriterattribute/index.md) | Registers a source-language sample transformer through the reloadable type catalog. |
 | [AssetSampleTransformContext](assetsampletransformcontext/index.md) | Gives a source-language extension access to a staged sample clone before serialized references are remapped. |
+| [AssetScopeRules](assetscoperules/index.md) | Defines the shared filename and visibility rules for scoped assets. |
 | [AssetSerializationServices](assetserializationservices/index.md) | Provides generation-bound structured serialization without exposing host registries to importer extensions. |
 | [AssetSourceMount](assetsourcemount/index.md) | Maps one isolated asset source to a controlled physical root. |
 | [AssetSourceMountTransaction](assetsourcemounttransaction/index.md) | Holds an isolated source-mount candidate that can be inspected before it atomically replaces the active Asset Database. |
@@ -52,4 +53,5 @@ Find types in this project category. Each type links to its exact declarations a
 | [IAssetSampleSourceRewriter](iassetsamplesourcerewriter/index.md) | Rewrites a source language in a private sample clone before source assets are published. |
 | [IAssetSourceSnapshot](iassetsourcesnapshot/index.md) | Provides read-only authoring source access for active or isolated candidate compilation. |
 | [NativeAssetSourceSerialization](nativeassetsourceserialization/index.md) | Imports and exports editable asset source state through the common native serializer. |
+| [ScopedAssetLookup](scopedassetlookup/index.md) | Views a pipeline&#39;s canonical assets through one execution scope. |
 

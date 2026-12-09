@@ -37,6 +37,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorViewportLayer](editorviewportlayer/index.md) | Describes one model-neutral layer in an Editor viewport composition. |
 | [EditorViewportManipulationPlane](editorviewportmanipulationplane/index.md) | Selects whether transform handles use all axes or a contributor-declared planar orientation. |
 | [EditorViewportManipulationSpace](editorviewportmanipulationspace/index.md) | Describes the exact backend-neutral view and projection used to draw a viewport so host tools can manipulate selected scene transforms without knowing the controller&#39;s camera model. |
+| [EditorViewportNavigation](editorviewportnavigation/index.md) | Applies presentation-independent camera operations to a viewport&#39;s navigation state. |
 | [EditorViewportNavigationCapabilities](editorviewportnavigationcapabilities/index.md) | Declares navigation operations supported by one viewport interaction controller. |
 | [EditorViewportNavigationMode](editorviewportnavigationmode/index.md) | Identifies the active interaction model without prescribing a rendering camera type. |
 | [EditorViewportNavigationProfile](editorviewportnavigationprofile/index.md) | Describes how the host may navigate one provider-owned viewport without exposing the provider&#39;s camera model. |

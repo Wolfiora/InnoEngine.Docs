@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.PlayMode
 apiSurface: source-clr
-sourceFingerprint: 6b2fcac211bcdf2a7cdd09de3c0c466638902c02d69f07e8b07f5f0195595757
+sourceFingerprint: 4ff663b23bef59bdc7c87d46f2a85651a209a865de04aa6d2f7590158ba335d6
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Parameters
 
-**Parameter `frames`:** The frame count, between one and `F:Inno.Editor.PlayMode.EditorFrameStep.C_MAX_FRAMES`.
+**Parameter `frames`:** The frame count, between one and `F:Inno.Editor.PlayMode.EditorFrameStep.MAX_FRAMES`.

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: d8a69683c1c412409fc295a6ff9480e42bb7d5f1ee78b221f67108b964ac11ff
+sourceFingerprint: 9bbb85dfe09b45179dbe46d1d4fe9bf8be51ba7ab7b35da4e072621a189742a4
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -20,7 +20,7 @@ outdated: false
 
 **Parameter `cursor`:** The monotonically increasing journal cursor.
 
-**Parameter `kind`:** The event family, such as `F:Inno.Editor.Interactions.EditorEventKinds.C_ACTION`.
+**Parameter `kind`:** The event family, such as `F:Inno.Editor.Interactions.EditorEventKinds.ACTION`.
 
 **Parameter `utcTime`:** The UTC time the event was recorded.
 

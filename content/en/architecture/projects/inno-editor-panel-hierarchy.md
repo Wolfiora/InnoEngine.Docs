@@ -6,9 +6,9 @@ title: Inno.Editor.Panel.Hierarchy
 kind: project
 owners:
 - Inno.Editor.Panel.Hierarchy
-sourceFingerprint: 3b01b938ebab2e78ac653a6c56afc50026802238dbf81057211d28a4b41c3847
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts: []
-outdatedFor: 5b6479362d2d32d8cc98689af41dfad3f79229f6857c7570403371d8eb799a08
+outdatedFor: d270c78cb05abd1b958d6dec5170ea56c0f5ab7b385be0d1c7a32375a0a2faff
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

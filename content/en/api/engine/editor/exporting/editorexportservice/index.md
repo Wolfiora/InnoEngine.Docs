@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Exporting
 apiSurface: source-clr
-sourceFingerprint: 55ea2c7ac01c9c1c47b4f3bb3328b3d68e42ed220cee0dab908df14343f4d42e
+sourceFingerprint: e6c276fbba798df537c50339bf0cc09880cf6a8e06c0bc49cbd6511fb23b7da6
 contracts:
 - project.inno-editor-exporting
 

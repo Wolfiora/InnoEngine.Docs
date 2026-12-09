@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: 549f794627ea772dc0ffa3357ba834e6ab3d3fd05acdf19ab14b29a1225dfc65
+sourceFingerprint: 5a609c3366ca5464fda35902f5cf88394a920b5391e63e1bc5aec2a735eb6e00
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -28,7 +28,7 @@ outdated: false
 
 ## Returns
 
-Caller-owned neutral arguments for `F:Inno.Editor.Scene.SceneActionIDs.C_SET_PROPERTY`.
+Caller-owned neutral arguments for `F:Inno.Editor.Scene.SceneActionIDs.SET_PROPERTY`.
 
 ## Remarks
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Mathematics
 apiSurface: editor-script
-sourceFingerprint: da171e18d76e4ba5d5b1d995ff8d603b4288f883e15435622d2e150756f851de
+sourceFingerprint: 6c6e3c2be8282d9eee340306960ed753f64c5edb2d5414798c81676b67850158
 apiScope: Runtime
 contracts: []
 
@@ -23,4 +23,4 @@ outdated: false
 
 ## Returns
 
-Inverse matrix, or `P:InnoEngine.Mathematics.Matrix.identity` when the absolute determinant is less than `F:InnoEngine.Mathematics.MathHelper.C_TOLERANCE`.
+Inverse matrix, or `P:InnoEngine.Mathematics.Matrix.identity` when the absolute determinant is less than `F:InnoEngine.Mathematics.MathHelper.TOLERANCE`.

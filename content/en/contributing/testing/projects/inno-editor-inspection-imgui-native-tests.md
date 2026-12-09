@@ -6,8 +6,9 @@ title: Inno.Editor.Inspection.ImGui.Native.Tests
 kind: project
 owners:
 - Inno.Editor.Inspection.ImGui.Native.Tests
-sourceFingerprint: 883357fb75aaa6344adc2b09b87145bbbfdb80efb15f47b2a8a60f73b6ac4af9
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts: []
+outdatedFor: e1f1102c12f0bd1fb1a0ef6c75b810727bcaef225b6242d0982f72162f06081d
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

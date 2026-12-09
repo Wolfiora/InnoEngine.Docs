@@ -6,9 +6,9 @@ title: Inno.Editor.Panel.Inspector
 kind: project
 owners:
 - Inno.Editor.Panel.Inspector
-sourceFingerprint: 7f3e93dbdce0c29aa5c9f1cb836b6a52292b64e77ed22ddfe94d8fd03735e097
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts: []
-outdatedFor: 3cc9fa78d0cff4c6d8015ea97f75f098a8e02d991335fa490c801f035d0b9248
+outdatedFor: 4310741a54edffad46ed623ce13ac4930ce6e569c3e1a6cc6320a54db51aaf40
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

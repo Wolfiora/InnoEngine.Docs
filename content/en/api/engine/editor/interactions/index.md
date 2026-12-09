@@ -35,6 +35,9 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorActionValueKind](editoractionvaluekind/index.md) | Identifies the neutral shape of a declared action parameter without retaining its CLR type. |
 | [EditorActionValueMember](editoractionvaluemember/index.md) | Describes one persistent parameter member using copied neutral metadata. |
 | [EditorArgumentAction&lt;TArgument&gt;](editorargumentaction/index.md) | Defines an editor action whose explicit argument supplies its input independently of a menu target. |
+| [EditorContentModal](editorcontentmodal/index.md) | Defines a blocking modal whose content uses the active Editor&#39;s controls and theme. |
+| [EditorContentPanel](editorcontentpanel/index.md) | Defines a script panel whose content is presented with the active Editor&#39;s controls and theme. |
+| [EditorContext](editorcontext/index.md) | Provides the project, frame and shared capabilities for editor extensions. |
 | [EditorDiagnosticSnapshot](editordiagnosticsnapshot/index.md) | Associates one immutable diagnostic with its producer without retaining a sink or plugin instance. |
 | [EditorDocumentActionIDs](editordocumentactionids/index.md) | Names document operations shared by presentation, plugins and automation. |
 | [EditorDocumentCloseMode](editordocumentclosemode/index.md) | Selects how a dirty document responds to a close request. |
@@ -67,9 +70,11 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorHistoryResult](editorhistoryresult/index.md) | Describes the outcome of applying, undoing, or redoing an editor history operation. |
 | [EditorHistorySnapshot](editorhistorysnapshot/index.md) | Captures history availability and entry counts without retaining operations, handlers or payloads. |
 | [EditorHistoryTransaction](editorhistorytransaction/index.md) | Collects several history operations into one atomic undo and redo entry. |
+| [EditorInspector](editorinspector/index.md) | Defines a replacement body for an editable object or component Inspector. |
+| [EditorInspectorAttribute](editorinspectorattribute/index.md) | Registers a custom Inspector body for a type. |
+| [EditorInspectorTarget](editorinspectortarget/index.md) | Describes the single selection whose Inspector content is being built. |
 | [EditorInteraction](editorinteraction/index.md) | Provides a fluent handle that borrows an optional target for a synchronous interaction request. |
 | [EditorInteractionRuntime](editorinteractionruntime/index.md) | Hosts attribute-discovered editor extensions without depending on a presentation backend. |
-| [EditorInteractions](editorinteractions/index.md) | Provides the single presentation-independent entry point for editor actions, menus, selection, focus, and drag-and-drop. |
 | [EditorMenuAttribute](editormenuattribute/index.md) | Places an editor action at an arbitrary path on a menu surface. |
 | [EditorMenuBuilder](editormenubuilder/index.md) | Collects dynamic menu item placements. |
 | [EditorMenuContext](editormenucontext/index.md) | Provides contextual state while constructing an editor menu. |
@@ -77,14 +82,26 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorMenuModel](editormenumodel/index.md) | Contains a complete immutable menu tree. |
 | [EditorMenuSource](editormenusource/index.md) | Contributes dynamic entries to one or more editor menu surfaces. |
 | [EditorMenuSourceAttribute](editormenusourceattribute/index.md) | Registers a dynamic editor menu source. |
+| [EditorModal](editormodal/index.md) | Defines non-dockable modal editor content. |
+| [EditorModalAttribute](editormodalattribute/index.md) | Registers a centered editor modal for automatic discovery. |
 | [EditorModalExtension](editormodalextension/index.md) | Describes one active modal extension. |
 | [EditorModalExtension.Presentation](presentation/index.md) | Stores immutable modal window policy values read from one extension generation. |
+| [EditorModalProgress](editormodalprogress/index.md) | Captures one operation&#39;s presentation state. |
+| [EditorModule](editormodule/index.md) | Owns optional shared state and lifecycle for one editor feature. Simple panels and actions do not need a module. |
+| [EditorModuleAttribute](editormoduleattribute/index.md) | Registers an editor feature module with a stable identity for automatic discovery. |
 | [EditorObjectReference](editorobjectreference/index.md) | Describes a live editor object without retaining its instance or extension generation. |
 | [EditorOperationPreparingEvent](editoroperationpreparingevent/index.md) | Synchronously closes transient edits before command execution or an extension-handler generation switch. |
 | [EditorOperationSnapshot](editoroperationsnapshot/index.md) | Captures one pending continuous edit without exposing its History transaction. |
+| [EditorPanel](editorpanel/index.md) | Base class for editor panel implementations. |
+| [EditorPanelAttribute](editorpanelattribute/index.md) | Registers an editor panel for automatic discovery. |
+| [EditorPanelContent](editorpanelcontent/index.md) | Describes the controls for one visible interval of a script view. |
 | [EditorPanelExtension](editorpanelextension/index.md) | Describes one active dockable panel extension. |
 | [EditorPanelSnapshot](editorpanelsnapshot/index.md) | Captures a panel&#39;s declaration and visibility without retaining its instance or plugin generation. |
 | [EditorPlanarNavigation](editorplanarnavigation/index.md) | Shares captured planar gestures and mouse-anchored zoom math between scene and graph canvases. |
+| [EditorPresentationRuntime](editorpresentationruntime/index.md) | Owns the Editor interaction runtime and its presentation-specific lifetime. |
+| [EditorProgressModal](editorprogressmodal/index.md) | Describes a blocking progress window whose operation and cancellation are owned by an Editor feature. |
+| [EditorPropertyDrawer](editorpropertydrawer/index.md) | Defines a custom Inspector field using the shared Editor controls and action contracts. |
+| [EditorPropertyDrawerAttribute](editorpropertydrawerattribute/index.md) | Registers a custom Inspector field for one exact target type and property. |
 | [EditorQuery](editorquery-aad1d6874b3d/index.md) | Base contract for read-only Editor queries declared with T:Inno.Editor.Interactions.EditorQueryAttribute. |
 | [EditorQuery&lt;TArgument, TResult&gt;](editorquery-21513ca36804/index.md) | Base class for a query with a declared argument decoded through the shared Editor value contracts. |
 | [EditorQuery&lt;TResult&gt;](editorquery-a2a9a9418b94/index.md) | Base class for a query without an argument. |
@@ -94,12 +111,15 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorQueryDescriptor](editorquerydescriptor/index.md) | Describes one declared query in the active catalog generation. |
 | [EditorQueryRequest](editorqueryrequest/index.md) | Requests one declared query with explicit targets, an optional JSON argument and a bounded page. |
 | [EditorQueryResult](editorqueryresult/index.md) | Holds a query snapshot or the structured reason it could not be captured. |
+| [EditorRuntime](editorruntime/index.md) | Defines the presentation-independent lifecycle of an editor runtime. |
 | [EditorSelectionRange](editorselectionrange/index.md) | Describes a range in the explicit ordered targets supplied to editor/select-range. |
 | [EditorSelectionSnapshot](editorselectionsnapshot/index.md) | Captures ordered selection identities without retaining any domain object or extension instance. |
 | [EditorSelectionState](editorselectionstate/index.md) | Owns ordered transient selection through domain-qualified identities instead of retaining live objects. |
 | [EditorShortcutArguments](editorshortcutarguments/index.md) | Captures explicit action input from a focused presentation surface without implementing the editing operation. |
 | [EditorShortcutAttribute](editorshortcutattribute/index.md) | Associates an editor action with a keyboard shortcut. |
 | [EditorShortcutContext](editorshortcutcontext/index.md) | Borrows the focused area&#39;s explicit targets while a presentation binding captures action input. |
+| [EditorState](editorstate/index.md) | Provides the serialization-neutral parameter used to capture or restore one editor extension&#39;s project state. |
+| [EditorStatistics](editorstatistics/index.md) | Exchanges frame-scoped, reload-safe statistics between independent editor features and viewers. |
 | [EditorToolbarIcon](editortoolbaricon/index.md) | Identifies a presentation-independent symbol for an editor toolbar command. |
 | [EditorToolbarItem](editortoolbaritem/index.md) | Describes one resolved toolbar command. |
 | [EditorToolbarItemAttribute](editortoolbaritemattribute/index.md) | Places an editor action on a compact toolbar surface. |
@@ -119,6 +139,9 @@ Find types in this project category. Each type links to its exact declarations a
 | [IEditorEvents](ieditorevents/index.md) | Reads and appends the bounded, cursor-ordered Editor event journal. |
 | [IEditorHistory](ieditorhistory/index.md) | Exposes reload-safe Undo and Redo operations based exclusively on neutral history changes. |
 | [IEditorHistoryIsolation](ieditorhistoryisolation/index.md) | Creates temporary history branches for transient editor workflows without exposing history internals. |
+| [IEditorInteractionHost](ieditorinteractionhost/index.md) | Provides host features and the workbench with the active workspace&#39;s interaction services. |
+| [IEditorModules](ieditormodules/index.md) | Resolves started modules in the editor generation serving the current lifecycle callback. |
+| [IEditorPanelReloadState](ieditorpanelreloadstate/index.md) | Optionally migrates presentation-neutral panel state across assembly reloads. |
 | [IEditorQueries](ieditorqueries/index.md) | Captures read-only Editor state on its owner thread without opening transactions or presentation surfaces. |
 | [IEditorSelectionCoordinator](ieditorselectioncoordinator/index.md) | Coordinates host-owned selection and the Core identity lifetime of temporary presentations. |
 | [IEditorShutdownParticipant](ieditorshutdownparticipant/index.md) | Advances host-owned retirement after action-client shutdown reports pending work. |

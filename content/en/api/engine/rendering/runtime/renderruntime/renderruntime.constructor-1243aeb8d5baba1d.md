@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: source-clr
-sourceFingerprint: 6f5543e432d25c85cea6ea156cd85901ec886e1fabbab536d7f260062d975267
+sourceFingerprint: ac6155890fdc5a84008d0010e579cc2f8b991db4b5dbe19321d8200ccc4add5e
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -24,7 +24,7 @@ outdated: false
 
 **Parameter `diagnostics`:** Owner-bound structured diagnostic producer.
 
-**Parameter `contributors`:** Optional frame-final contributors such as an ImGui backend.
+**Parameter `contributors`:** Optional frame-final contributors.
 
 **Parameter `targetArtifacts`:** Provider of immutable target artifacts. Editor hosts may provide an asynchronous authoring-backed implementation, while Player hosts provide a source-free deployment implementation.
 

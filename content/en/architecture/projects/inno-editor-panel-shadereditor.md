@@ -6,9 +6,9 @@ title: Inno.Editor.Panel.ShaderEditor
 kind: project
 owners:
 - Inno.Editor.Panel.ShaderEditor
-sourceFingerprint: 58e026dbb7edc88ec81cccf20287d4d0d3707bc22640fc7e7c6e7a41af7b553a
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts: []
-outdatedFor: 47d6e63e443e76282e2b9fa7ff8027d2a13a59d7cee3429fc0e092f49d969ded
+outdatedFor: d4c22ebc86d85539424acaae4f268fd7ed8d05c853f2fb233fda31396b8cbde9
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

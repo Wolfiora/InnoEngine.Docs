@@ -6,9 +6,9 @@ title: Inno.Core.Settings
 kind: project
 owners:
 - Inno.Core.Settings
-sourceFingerprint: b7baafa3a554f11a9ae989da819ce172775d808bf17f9bef7c799c9cf22a8ad4
+sourceFingerprint: 0fdc38b76681c0f170ca6161b4ff073d5357f3c9e62a9890e856b61f52173aff
 contracts: []
-outdatedFor: 178b6fd540c4a8bcdb9cb2d93e619f18ef94930854f1bcdd43f353ddc625234d
+outdatedFor: 0c10ac5a7edaa840dc59177fdcd69a6a131e9c4b5e01656d5ccb380f0692234b
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

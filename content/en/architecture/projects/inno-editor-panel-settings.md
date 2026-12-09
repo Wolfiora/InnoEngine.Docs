@@ -6,9 +6,9 @@ title: Inno.Editor.Panel.Settings
 kind: project
 owners:
 - Inno.Editor.Panel.Settings
-sourceFingerprint: ff0dee6a3f8a2c6a1e1959969bfa0d704bc85f2a47bbb6fc02487e2529089d05
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts: []
-outdatedFor: a189530237669495434289783c3841664652311fb778fb6b0d3601b2ea777a38
+outdatedFor: 64412cf617801d19c6c9059da140fbe6b432446b7b393ad710cb011adff6ff02
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

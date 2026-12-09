@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Settings
 apiSurface: source-clr
-sourceFingerprint: 419016e43779d9c22b0eb0d0256c007e6a205ddd4f5fe8f79bba2b995c7c8a4e
+sourceFingerprint: 395435a622b67239a1632540f9dbb5aa0ac37e93b067467ec8597e672f6098ab
 contracts:
 - api.projects.inno-editor-settings#identity-and-use-contracts
 

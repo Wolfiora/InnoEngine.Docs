@@ -13,7 +13,7 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
-| [EditorSetting](../../../editorsetting/index.md) | Defines one path-addressed Settings page or one custom-drawn Settings field. |
+| [EditorSetting](../../../editorsetting/index.md) | Defines one path-addressed Settings page or field. |
 | [EditorSettingObject](../../../editorsettingobject/index.md) | Represents one isolated, strongly typed object exposed to a Settings field and its consumers. |
 | [EditorSettingPathAttribute](../../../editorsettingpathattribute/index.md) | Places an T:InnoEditor.Settings.EditorSetting at an arbitrary string Settings path. |
 | [EditorSettings](../../../editorsettings/index.md) | Owns the discovered Settings catalog and the project-root Settings document. |

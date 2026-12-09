@@ -6,9 +6,9 @@ title: Inno.Rendering.Assets.Authoring
 kind: project
 owners:
 - Inno.Rendering.Assets.Authoring
-sourceFingerprint: 58facc859bb46fc320012b27f9b1565ce559f9ba9076cebac369ddf94b80f5ef
+sourceFingerprint: 8317dc89f49a306c3d6d6d26a58b64cb6ce65ea3e52895fa600712d2a4723f65
 contracts: []
-outdatedFor: 9f7b5e3a73835d74257edd1caeb9b1fec0b4565e7c032f8189f263741452636c
+outdatedFor: d343262f94ccaabf1b09b9b4f74f2cdd79fc3598d72d9e4a8a2bbc8b2815b3bc
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

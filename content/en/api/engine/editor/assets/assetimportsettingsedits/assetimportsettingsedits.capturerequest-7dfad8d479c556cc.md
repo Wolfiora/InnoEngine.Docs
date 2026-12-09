@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Assets
 apiSurface: source-clr
-sourceFingerprint: f26fa632ab90399b65bef2ce09afb8c2fe554682edb1cfd54d22acfe5d1a62df
+sourceFingerprint: 86de7872288bd9170931ce9e10a6317d4db8b4316ad2235c483251c5ba3a87de
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -24,4 +24,4 @@ outdated: false
 
 ## Returns
 
-A caller-owned argument for AssetActionIDs.C\_IMPORT\_SETTINGS, with an explicit asset entry target.
+A caller-owned argument for AssetActionIDs.IMPORT\_SETTINGS, with an explicit asset entry target.

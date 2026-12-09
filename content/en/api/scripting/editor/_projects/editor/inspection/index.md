@@ -9,12 +9,6 @@ owners: []
 
 Find types in this project category. Each type links to its exact declarations and member contracts.
 
-## Categories
-
-| Category | Purpose |
-| --- | --- |
-| [ImGui](imgui/index.md) | Browse ImGui contracts from Inno.Editor.Inspection.ImGui. |
-
 ## Types
 
 | Type | Purpose |

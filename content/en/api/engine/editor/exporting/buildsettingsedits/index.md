@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Exporting
 apiSurface: source-clr
-sourceFingerprint: e2097c3daaf605703db89b1a870f33625585b9d966b6232ba88037182b87824f
+sourceFingerprint: 558943c7d5004d59b51551056fe1aadf91f226b4201403acbc3ef871d4d08333
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Remarks
 
-All calls run on the workspace owner thread. The host owns the borrowed store and History. Capture before staging; submit the edited value through BuildSettingsActionIDs.C\_APPLY.
+All calls run on the workspace owner thread. The host owns the borrowed store and History. Capture before staging; submit the edited value through BuildSettingsActionIDs.APPLY.

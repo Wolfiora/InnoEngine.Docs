@@ -32,4 +32,5 @@ Find types in this project category. Each type links to its exact declarations a
 | [ModuleHost](modulehost/index.md) | Owns the active managed assembly catalog and transactional module generations. |
 | [ModuleHostOptions](modulehostoptions/index.md) | Selects the isolated host catalog without prescribing storage for contributed module sources. |
 | [ModuleSourceContext](modulesourcecontext/index.md) | Supplies a source with the frozen dependencies and retirement boundary of one candidate generation. |
+| [PortableManagedLibrary](portablemanagedlibrary/index.md) | Validates a portable managed library without loading its code. |
 

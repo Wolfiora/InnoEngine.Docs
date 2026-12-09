@@ -6,10 +6,10 @@ title: Inno.Audio
 kind: project
 owners:
 - Inno.Audio
-sourceFingerprint: a540c9c9a808c491493b14b6b75a5195c40ce026e7fc2bd18d2898996d81cf6d
+sourceFingerprint: 542fdeffc932c747ef9939e11c8fdc334c641bc11444efdd13901d56efa41cad
 contracts:
 - architecture.audio-lifetime#ownership-and-generation-contract
-outdatedFor: e21c9e6937412d30e8d21bd3eac4f54292f9a88b66dd2374a0d724a047c5b587
+outdatedFor: c8485de264d7922f2f64407a06497020a691eadae0b31d0273ebdce32383705d
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

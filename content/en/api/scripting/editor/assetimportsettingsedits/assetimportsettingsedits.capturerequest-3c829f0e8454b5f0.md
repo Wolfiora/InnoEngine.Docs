@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Assets
 apiSurface: editor-script
-sourceFingerprint: 379783f7aab8d8f5a2b687d016824ed728750256e64897f8a7ff0fd08a25f6c6
+sourceFingerprint: e80a52aeaded8aebc3283626b7108016e0aeecd383628e412b2c65b1171201e6
 apiScope: Editor
 contracts: []
 
@@ -25,4 +25,4 @@ outdated: false
 
 ## Returns
 
-A caller-owned argument for AssetActionIDs.C\_IMPORT\_SETTINGS, with an explicit asset entry target.
+A caller-owned argument for AssetActionIDs.IMPORT\_SETTINGS, with an explicit asset entry target.

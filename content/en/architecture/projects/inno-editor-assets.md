@@ -6,9 +6,9 @@ title: Inno.Editor.Assets
 kind: project
 owners:
 - Inno.Editor.Assets
-sourceFingerprint: 8340d163cd0b8f63d250952b9d730e793d0a03e0157e91e3c899da9e27313172
+sourceFingerprint: 7d2b82d67d27dcc486374de1ea8f03361671e03b95b4e26e8d90d2bd96e1b7be
 contracts: []
-outdatedFor: 8d5dbe6cb8c441282e64c262fe88abc6f8eda6073832d7cb28a90b080f84a7b1
+outdatedFor: 1e5b7e56f3bf0ab3ddc34c33244a4e90e80b39d5f039631397742faa246b7283
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

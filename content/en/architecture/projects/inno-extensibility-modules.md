@@ -6,9 +6,9 @@ title: Inno.Extensibility.Modules
 kind: project
 owners:
 - Inno.Extensibility.Modules
-sourceFingerprint: 2334bd921fb683bf8b9bfb4782ec50aaa600e8a10cd463096ed30d24239128a9
+sourceFingerprint: 781e37a5b548ec5ce452cf1ecea1b206d53bb1e87bb8b5da00f7fce3720d000a
 contracts: []
-outdatedFor: b476a128b3cd2666b3becb349fc34688a5384055b0b6034c2cccee6dabd2e433
+outdatedFor: 02bee26404c10c1a5b604b4120e5479a44bbfe5699862b92fb849769269a07d2
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

@@ -6,9 +6,9 @@ title: Inno.Editor.Assets.ImGui
 kind: project
 owners:
 - Inno.Editor.Assets.ImGui
-sourceFingerprint: 26288c895500c5e406c309afa8ec14ca9cc3cfba184691e50f891c5a0125ac28
+sourceFingerprint: 39bdb6eac225071358db3b316265709b9a83293f49880e6481158c309c91f1ea
 contracts: []
-outdatedFor: fae5d2f995d0ceff6d4b8ab6c2c28a6aee726f049d93b2557a5e8ad24b1f6779
+outdatedFor: ed8606ee9e82c3cb444ed67646ffa228754558625df89234dec3d5045be6049b
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

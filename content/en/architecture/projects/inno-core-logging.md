@@ -6,9 +6,9 @@ title: Inno.Core.Logging
 kind: project
 owners:
 - Inno.Core.Logging
-sourceFingerprint: 70a721c877d70e6b814fd0e2f4c0c4032b77bccb504f0a7282fffbf48832b7df
+sourceFingerprint: dd991869692ef31aa92211a7484a491a9826e148d441ae11e71015188bdcf2f8
 contracts: []
-outdatedFor: 06dec4eaad59302c5b3e091ecd2c37d86176fe7b54d85d59c514336e16d25afa
+outdatedFor: de9aeb2ab632072e77dd7c49ef4d372a10eeac1fce44d44fa698b779f8955fd2
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
