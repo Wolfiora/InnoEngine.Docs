@@ -21,6 +21,12 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetCacheOptions](assetcacheoptions/index.md) | Controls cleanup of rebuildable asset database data. |
 | [AssetCatalogCandidate](assetcatalogcandidate/index.md) | Owns the isolated catalog storage used to validate one candidate Asset Pipeline generation. |
 | [AssetChangedEvent](assetchangedevent/index.md) | Batched file-system change event for asset source files. |
+| [AssetChildContext](assetchildcontext/index.md) | Provides read-only inputs for one contribution to a primary import. |
+| [AssetChildContributor](assetchildcontributor-5ebf2ee40a63/index.md) | Contributes independently addressable children to an asset imported by another producer. |
+| [AssetChildContributor&lt;TParent&gt;](assetchildcontributor-5def75488d4f/index.md) | Contributes child assets to imports whose primary type implements the specified asset type. |
+| [AssetChildContributorAttribute](assetchildcontributorattribute/index.md) | Registers an automatically discovered child contributor under a stable producer identity. |
+| [AssetChildInfo](assetchildinfo/index.md) | Describes a published child asset attached to a source without treating the child as a file. |
+| [AssetChildPresentation](assetchildpresentation/index.md) | Describes how an imported child is presented without affecting its identity or type. |
 | [AssetDeploymentScope](assetdeploymentscope/index.md) | Defines whether an imported asset participates in deployed runtime content. |
 | [AssetExportContext](assetexportcontext/index.md) | Provides generation-bound services for one editable asset source export. |
 | [AssetFileEntry](assetfileentry/index.md) | One node in the asset source filesystem index. |
@@ -50,6 +56,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetSourceSnapshot](assetsourcesnapshot/index.md) | Contains detached authoring bytes and conflict-detection state. |
 | [AssetSourceStore](assetsourcestore/index.md) | Reads detached authoring bytes and saves them independently of successful import. |
 | [EditorAssets](editorassets/index.md) | Provides Editor-script asset mutations through the authoring pipeline bound by the current host. |
+| [IAssetChildWriter](iassetchildwriter/index.md) | Stages independently addressable children in one producer&#39;s import candidate. |
 | [IAssetSampleSourceRewriter](iassetsamplesourcerewriter/index.md) | Rewrites a source language in a private sample clone before source assets are published. |
 | [IAssetSourceSnapshot](iassetsourcesnapshot/index.md) | Provides read-only authoring source access for active or isolated candidate compilation. |
 | [NativeAssetSourceSerialization](nativeassetsourceserialization/index.md) | Imports and exports editable asset source state through the common native serializer. |

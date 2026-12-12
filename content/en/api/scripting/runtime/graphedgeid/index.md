@@ -1,11 +1,11 @@
 ---
 # Generated metadata. Maintained by API synchronization tooling.
-uid: api.a6438fa97487f5ff699876b813d5cbc8e8624e0dd6c13344367387d39dc5321f
-symbol: scripting:Inno.Core.Graphs:T:InnoEngine.Graphs.GraphEdgeID
+uid: api.4b67479152b577c1d60d7451fa843ce30adb3b05e559a1e75ce3a7621d6a2b99
+symbol: scripting:Inno.Core.Collections:T:InnoEngine.Graphs.GraphEdgeID
 title: GraphEdgeID
 kind: api
 owners:
-- Inno.Core.Graphs
+- Inno.Core.Collections
 apiSurface: editor-script
 sourceFingerprint: 07299af3d4bbfa86353e1fee7650c69a515cf6b07bc142d475900cbf9ff74b0e
 apiScope: Runtime

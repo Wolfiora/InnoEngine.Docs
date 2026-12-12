@@ -1,11 +1,11 @@
 ---
 # Generated metadata. Maintained by API synchronization tooling.
-uid: api.e1a19e2974e886851f69ce271fe8bc1b54ad669fea8b76bd0368849d931f6e55
-symbol: scripting:Inno.Core.Graphs:T:InnoEngine.Graphs.GraphNodeID
+uid: api.5add8067f2760d79ff735525eb8d3f6d9bf4bfcf78619fb9c622fd594d7813df
+symbol: scripting:Inno.Core.Collections:T:InnoEngine.Graphs.GraphNodeID
 title: GraphNodeID
 kind: api
 owners:
-- Inno.Core.Graphs
+- Inno.Core.Collections
 apiSurface: editor-script
 sourceFingerprint: 59ec7d467b653352e7640032fc2dedd93341ca723982af41f9438ed121869933
 apiScope: Runtime

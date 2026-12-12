@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 857012044cf9e6ed37a5b13df1a0b19ccfaafed5ba8157b7d9d55f0e921dcb3e
+sourceFingerprint: a0176da4dbb5b04251aaa3ce7488d425ccfd80e187408d6a9ba6229672c8b0a0
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,14 +22,14 @@ outdated: false
 
 **Parameter `moduleID`:** The active module's stable ID, when inspecting module configuration.
 
-**Parameter `assetPath`:** The source path when inspecting a data asset draft.
+**Parameter `assetPath`:** The source path when inspecting an asset.
 
-**Parameter `documentID`:** The shared document identity when inspecting a data asset draft.
+**Parameter `documentID`:** The shared document identity when inspecting an editable asset draft, or empty when no draft is open.
 
-**Parameter `assetID`:** The source asset identity when inspecting a data asset draft.
+**Parameter `assetID`:** The source asset identity when inspecting an asset.
 
 **Parameter `revision`:** The captured draft revision when inspecting a data asset draft.
 
 ## Remarks
 
-The presentation uses default layouts for multiple targets, missing targets and read-only selections. The target identifies its owner without holding a live object or draft.
+The presentation uses default layouts for multiple or missing targets. A registered Inspector can display an installed native asset without an editable draft. The target identifies its owner without holding a live object or draft.

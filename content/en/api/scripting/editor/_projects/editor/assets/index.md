@@ -27,6 +27,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetImportSettingsEdits](../../../assetimportsettingsedits/index.md) | Applies importer configuration through the common sidecar pipeline and stable-identity Editor history. |
 | [AssetImportSettingsRequest](../../../assetimportsettingsrequest/index.md) | Contains copied importer properties and the source sidecar fingerprint expected by an explicit asset action. |
 | [AssetOperationValidation](../../../assetoperationvalidation/index.md) | Describes whether an editor asset operation may proceed. |
+| [AssetReferenceChoice](../../../assetreferencechoice/index.md) | Describes a scoped candidate for an editor asset reference field. |
 | [DataAssetDocuments](../../../dataassetdocuments/index.md) | Owns the default editor for native data assets and publishes detached Inspector values. |
 | [DataAssetInspection](../../../dataassetinspection/index.md) | Snapshot of one open native data asset. |
 | [DataAssetProperty](../../../dataassetproperty/index.md) | A serialized data asset field presented without borrowing its extension instance. |

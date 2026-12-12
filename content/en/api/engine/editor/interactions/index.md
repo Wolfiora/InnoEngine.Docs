@@ -112,6 +112,23 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorQueryRequest](editorqueryrequest/index.md) | Requests one declared query with explicit targets, an optional JSON argument and a bounded page. |
 | [EditorQueryResult](editorqueryresult/index.md) | Holds a query snapshot or the structured reason it could not be captured. |
 | [EditorRuntime](editorruntime/index.md) | Defines the presentation-independent lifecycle of an editor runtime. |
+| [EditorSceneCancelReason](editorscenecancelreason/index.md) | Identifies the event retiring transient Scene viewport state. |
+| [EditorSceneCommand](editorscenecommand/index.md) | Describes a toolbar command targeting the shared Editor action router. |
+| [EditorSceneGesture](editorscenegesture/index.md) | Applies Editor actions through the one History gesture owned by a Scene viewport. |
+| [EditorSceneInput](editorsceneinput/index.md) | A platform-neutral input sample delivered to a Scene viewport. |
+| [EditorSceneInputPhase](editorsceneinputphase/index.md) | Identifies an input event delivered by the Scene viewport. |
+| [EditorSceneInputResult](editorsceneinputresult/index.md) | Describes how a Scene input event was handled. |
+| [EditorSceneModeAffinityContext](editorscenemodeaffinitycontext/index.md) | Provides a synchronous query of the active scene&#39;s component types for mode resolution. |
+| [EditorSceneModeAttribute](editorscenemodeattribute/index.md) | Registers an editor extension as a Scene mode. |
+| [EditorSceneModeContext](editorscenemodecontext/index.md) | Provides the shared services and identity of one Scene viewport. |
+| [EditorSceneOverlayLine](editorsceneoverlayline/index.md) | Describes one line segment in the viewport overlay. |
+| [EditorScenePointerButtons](editorscenepointerbuttons/index.md) | Identifies the buttons pressed in a viewport pointer sample. |
+| [EditorScenePointerDevice](editorscenepointerdevice/index.md) | Identifies a viewport pointer&#39;s device. |
+| [EditorSceneToolAttribute](editorscenetoolattribute/index.md) | Registers an editor extension as a Scene tool. |
+| [EditorSceneToolContext](editorscenetoolcontext/index.md) | Provides a tool with the shared viewport identity, selection and reversible edits. |
+| [EditorSceneViewPlan](editorsceneviewplan/index.md) | Describes the selected mode&#39;s output and viewport chrome. |
+| [EditorSceneViewportSession](editorsceneviewportsession/index.md) | Owns one Scene viewport&#39;s mode, tool, logical pointer capture and gesture lifecycle. |
+| [EditorSceneViewSample](editorsceneviewsample/index.md) | Describes the current Scene viewport frame. |
 | [EditorSelectionRange](editorselectionrange/index.md) | Describes a range in the explicit ordered targets supplied to editor/select-range. |
 | [EditorSelectionSnapshot](editorselectionsnapshot/index.md) | Captures ordered selection identities without retaining any domain object or extension instance. |
 | [EditorSelectionState](editorselectionstate/index.md) | Owns ordered transient selection through domain-qualified identities instead of retaining live objects. |
@@ -120,12 +137,17 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorShortcutContext](editorshortcutcontext/index.md) | Borrows the focused area&#39;s explicit targets while a presentation binding captures action input. |
 | [EditorState](editorstate/index.md) | Provides the serialization-neutral parameter used to capture or restore one editor extension&#39;s project state. |
 | [EditorStatistics](editorstatistics/index.md) | Exchanges frame-scoped, reload-safe statistics between independent editor features and viewers. |
+| [EditorTextAnalysisCache](editortextanalysiscache/index.md) | Reuses detached language output until the source revision or active language provider changes. |
+| [EditorTextDocuments](editortextdocuments/index.md) | Resolves text document implementations from the active workspace generation. |
+| [EditorTextLanguageAttribute](editortextlanguageattribute/index.md) | Registers an Editor text language provider in the active extension generation. |
+| [EditorTextLanguages](editortextlanguages/index.md) | Dispatches detached source analysis to a provider in the current Editor generation. |
 | [EditorToolbarIcon](editortoolbaricon/index.md) | Identifies a presentation-independent symbol for an editor toolbar command. |
 | [EditorToolbarItem](editortoolbaritem/index.md) | Describes one resolved toolbar command. |
 | [EditorToolbarItemAttribute](editortoolbaritemattribute/index.md) | Places an editor action on a compact toolbar surface. |
 | [EditorToolbarModel](editortoolbarmodel/index.md) | Contains an immutable resolved toolbar for one interaction area. |
 | [EditorValidationResult](editorvalidationresult/index.md) | Describes whether a requested editor operation is valid and carries a diagnostic when it is rejected. |
 | [EditorValueCodec](editorvaluecodec/index.md) | Converts Editor request and query values through the owning Core metadata without reflection-based member discovery. |
+| [EditorValueInspection](editorvalueinspection/index.md) | Captures a value for inspection without retaining live objects. |
 | [EditorViewportCursor](editorviewportcursor/index.md) | Selects a presentation-independent cursor requested by a viewport tool. |
 | [EditorViewportPointerEvent](editorviewportpointerevent/index.md) | Contains one immutable viewport pointer sample in screen and world coordinates. |
 | [EditorViewportPointerPhase](editorviewportpointerphase/index.md) | Selects the lifecycle phase of one viewport pointer sample. |
@@ -143,8 +165,14 @@ Find types in this project category. Each type links to its exact declarations a
 | [IEditorModules](ieditormodules/index.md) | Resolves started modules in the editor generation serving the current lifecycle callback. |
 | [IEditorPanelReloadState](ieditorpanelreloadstate/index.md) | Optionally migrates presentation-neutral panel state across assembly reloads. |
 | [IEditorQueries](ieditorqueries/index.md) | Captures read-only Editor state on its owner thread without opening transactions or presentation surfaces. |
+| [IEditorSceneMode](ieditorscenemode/index.md) | Supplies an editing model for a Scene viewport. |
+| [IEditorSceneModeAffinity](ieditorscenemodeaffinity/index.md) | Optionally declares which active scene content a registered mode is suited to edit. |
+| [IEditorSceneModeSession](ieditorscenemodesession/index.md) | Owns one viewport&#39;s active Scene mode state. |
+| [IEditorSceneTool](ieditorscenetool/index.md) | Supplies an optional editing tool for a Scene mode. |
+| [IEditorSceneToolSession](ieditorscenetoolsession/index.md) | Owns one viewport&#39;s active Scene tool state. |
 | [IEditorSelectionCoordinator](ieditorselectioncoordinator/index.md) | Coordinates host-owned selection and the Core identity lifetime of temporary presentations. |
 | [IEditorShutdownParticipant](ieditorshutdownparticipant/index.md) | Advances host-owned retirement after action-client shutdown reports pending work. |
+| [IEditorTextDocumentProvider](ieditortextdocumentprovider/index.md) | Exposes an existing document owner&#39;s text to shared Editor clients. |
 | [IEditorValueReferences](ieditorvaluereferences/index.md) | Supplies the domain owner&#39;s explicit identity representation for a synchronous structured value operation. |
 | [IEditorViewportCoordinateConverter](ieditorviewportcoordinateconverter/index.md) | Converts coordinates for one viewport camera without exposing its presentation backend. |
 

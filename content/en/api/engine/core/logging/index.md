@@ -17,7 +17,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [DiagnosticLogSink](diagnosticlogsink/index.md) | Projects changed diagnostic issues into a host&#39;s log stream without introducing another diagnostic owner. |
 | [FileLogSink](filelogsink/index.md) | Writes complete log entries to uniquely named rotating files under the router&#39;s delivery policy. |
 | [ILogSink](ilogsink/index.md) | Defines a log sink that consumes log entries from a T:Inno.Core.Logging.LogRouter. |
-| [Log](log/index.md) | Writes logs with compiler-provided locations and explicitly declared type ownership across managed deployments. |
+| [Log](log/index.md) | Writes logs with compiler-provided source locations and the current log session. |
 | [LogDeliveryMode](logdeliverymode/index.md) | Selects the delivery policy independently of the operating system or execution host. |
 | [LogEntry](logentry/index.md) | Represents an immutable log message dispatched by a T:Inno.Core.Logging.LogRouter. |
 | [Logger](logger/index.md) | Writes category-bound entries through one explicitly owned log router. |

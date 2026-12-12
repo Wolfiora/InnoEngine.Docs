@@ -242,6 +242,11 @@
       "project": "Inno.Core.Settings"
     },
     {
+      "path": "content/en/architecture/projects/inno-editor-animation.md",
+      "uid": "project.inno-editor-animation",
+      "project": "Inno.Editor.Animation"
+    },
+    {
       "path": "content/en/architecture/projects/inno-editor-annotations.md",
       "uid": "api.projects.inno-editor-annotations",
       "project": "Inno.Editor.Annotations"

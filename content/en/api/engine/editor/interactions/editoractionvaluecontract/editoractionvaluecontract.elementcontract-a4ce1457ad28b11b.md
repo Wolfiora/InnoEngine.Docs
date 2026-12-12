@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 0535351bd2f6188cb7c132080e81ab6b77ef676f7226bca70f675ba24a61ad21
+sourceFingerprint: 12290c32372eaca726e2930779a7345cf49b9d839fbf0dc0cd3000bf14ffa4cf
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

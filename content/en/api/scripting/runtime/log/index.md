@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Logging
 apiSurface: editor-script
-sourceFingerprint: b3e91181f55e63d7370a17227ab643b76ce7270cc649f36927ff47f2a99bd4e8
+sourceFingerprint: bb6015bbf54f3f72d48301bf731ab175eed5b38647e66507f7791a6e81e90819
 apiScope: Runtime
 contracts:
 - manual.scripting.use-script-api
@@ -19,3 +19,7 @@ description: null
 outdated: false
 aliases: []
 ---
+
+## Remarks
+
+Use ```M:InnoEngine.Logging.LogRouter.CreateLogger``1``` for a logger with explicit assembly ownership.

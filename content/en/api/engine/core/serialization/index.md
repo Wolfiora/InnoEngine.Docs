@@ -20,6 +20,7 @@ Find types in this project category. Each type links to its exact declarations a
 | Type | Purpose |
 | --- | --- |
 | [GenerateSerializationConverterAttribute](generateserializationconverterattribute/index.md) | Requests a compile-time serialization converter for a closed data-transfer type. |
+| [GraphDocumentCodec](graphdocumentcodec/index.md) | Persists neutral graph documents through the common Inno serialization pipeline. |
 | [ISerializable](iserializable/index.md) | Marks a reference type whose annotated properties can participate in property-based serialization. |
 | [ISerializationMetadataSource](iserializationmetadatasource/index.md) | Supplies declaration access and construction without choosing a runtime reflection implementation. |
 | [OnSerializableRestored](onserializablerestored/index.md) | Marks one nonvirtual instance method to run after restoration succeeds, optionally receiving its SerializationContext. |

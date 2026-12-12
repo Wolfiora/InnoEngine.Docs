@@ -6,7 +6,7 @@ title: Inno.Core.Logging
 kind: project
 owners:
 - Inno.Core.Logging
-sourceFingerprint: dd991869692ef31aa92211a7484a491a9826e148d441ae11e71015188bdcf2f8
+sourceFingerprint: 666bfcc52372799184103c08722a9b3709611a8aa00b3ed2c4ea283ea84a2804
 contracts: []
 outdatedFor: de9aeb2ab632072e77dd7c49ef4d372a10eeac1fce44d44fa698b779f8955fd2
 

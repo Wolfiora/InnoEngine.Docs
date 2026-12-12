@@ -13,10 +13,10 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Category | Purpose |
 | --- | --- |
+| [Collections](collections/index.md) | Deterministic dependency relationships and reference-identity object indexes without resource lifecycle ownership. |
 | [Coroutines](coroutines/index.md) | Frame-driven enumerators with explicit scheduler ownership, supported waits and reverse-order cleanup. |
 | [Diagnostics](diagnostics/index.md) | Host-owned current issue state, revocable producers and complete-report presentation. |
 | [Events](events/index.md) | Ordered event hubs, routed consumption and bounded event admission. |
-| [Graphs](graphs/index.md) | Neutral editable graph documents, generation-scoped definitions, topology validation and current-format serialization. |
 | [Identity](identity/index.md) | Persistent object identity and generation-safe lookup within an explicitly owned runtime domain. |
 | [Input](input/index.md) | Cross-platform key, modifier, mouse-button and cursor values without polling or frame-state ownership. |
 | [Logging](logging/index.md) | Bounded append-only logging, explicit delivery policy, failure quarantine and host-owned sinks. |

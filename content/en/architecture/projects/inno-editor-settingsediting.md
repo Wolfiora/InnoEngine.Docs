@@ -6,7 +6,7 @@ title: Inno.Editor.SettingsEditing
 kind: project
 owners:
 - Inno.Editor.SettingsEditing
-sourceFingerprint: cc6724d783a068261743763f60dd5468280df9d907fd07d6c036f50f7180d6c5
+sourceFingerprint: 9aa1d38f16cabe48b701cb2fec5b00a934dc0e0be7dc3b7e73d5441c5d9d34f9
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,6 +26,10 @@ Identifies an editable field in the project’s Build Settings.
 ### Inno.Editor.SettingsEditing.ClearConsoleOnPlaySetting (engine)
 
 Defines whether starting Play Mode clears ordinary Editor Console logs.
+
+### Inno.Editor.SettingsEditing.CodeAnalysisDelaySetting (engine)
+
+Defines how long the code editor waits after an edit before refreshing semantic analysis.
 
 ### Inno.Editor.SettingsEditing.MaximumFrameRateSetting (engine)
 

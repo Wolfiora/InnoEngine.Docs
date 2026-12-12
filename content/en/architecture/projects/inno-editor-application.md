@@ -6,7 +6,7 @@ title: Inno.Editor.Application
 kind: project
 owners:
 - Inno.Editor.Application
-sourceFingerprint: 6a2bcf375a674db6e5b5a14db96fed066e1b3e18c2f2a9399bbfb8fb16ff2143
+sourceFingerprint: a816da5ed57e7b7eb0e134475cb97d7fc560169e02d37da7e84e1ab76a3b5c2c
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

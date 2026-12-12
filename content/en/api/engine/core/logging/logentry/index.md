@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Logging
 apiSurface: source-clr
-sourceFingerprint: 77c64183622c59caf3b67601e511d5ab034e818fe5776fad9a748c1492f753ba
+sourceFingerprint: 371208313a113c3a2ce8270255f892f4e8d1b7484ccd3eac4a5362129a85e1f5
 contracts:
 - project.inno-core-logging#delivery-and-ownership-contract
 
@@ -22,9 +22,9 @@ aliases: []
 
 **Parameter `level`:** The severity of the log message.
 
-**Parameter `domain`:** The resolved assembly ownership domain.
+**Parameter `domain`:** The explicitly resolved assembly ownership domain, if available.
 
-**Parameter `scope`:** The resolved runtime or editor scope.
+**Parameter `scope`:** The explicitly resolved runtime or editor scope, if available.
 
 **Parameter `category`:** The log category, typically the declaring type name.
 

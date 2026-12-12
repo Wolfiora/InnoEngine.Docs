@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Assets
 apiSurface: source-clr
-sourceFingerprint: 8196f7ef3908a42be6a99c14f38f9d0929cc9eea4f3ef3cc4127a110d19a75cb
+sourceFingerprint: 66d3dc35ae63bbbcda4034f5625fcd3082de00eec4f6b0c362054ac935412f94
 contracts:
 - project.inno-editor-assets
 
@@ -20,4 +20,4 @@ aliases: []
 
 ## Type parameters
 
-**Type parameter `TAsset`:** Native source type edited by the consuming feature.
+**Type parameter `TAsset`:** Detached source value edited by the consuming feature.

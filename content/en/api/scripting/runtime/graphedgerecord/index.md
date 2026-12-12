@@ -1,21 +1,18 @@
 ---
 # Generated metadata. Maintained by API synchronization tooling.
-uid: api.inno.core.graphs.runtime-script.6d2281476a84928a
-symbol: scripting:Inno.Core.Graphs:T:InnoEngine.Graphs.GraphEdgeRecord
+uid: api.cb47993373027c9a27d7a35cc11f31c42c9163a56a69720f448791f1f721a102
+symbol: scripting:Inno.Core.Collections:T:InnoEngine.Graphs.GraphEdgeRecord
 title: GraphEdgeRecord
 kind: api
 owners:
-- Inno.Core.Graphs
+- Inno.Core.Collections
 apiSurface: editor-script
 sourceFingerprint: b0a60e599da2773062d506a399e98af04e943bc77785d1d20e4148f3c5df9c8d
 apiScope: Runtime
-contracts:
-- manual.scripting.use-script-api
-- project.inno-core-graphs#document-and-definition-contract
+contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: xml
 description: null
 outdated: false
-aliases: []
 ---

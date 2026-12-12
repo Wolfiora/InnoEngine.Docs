@@ -20,6 +20,11 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
+| [AnimationPropertyBinding](animationpropertybinding/index.md) | Identifies a writable serialized member on an animation player&#39;s component. |
+| [AnimationPropertyChannel](animationpropertychannel/index.md) | Describes a single independently writable part of a property value. |
+| [AnimationPropertyChannels](animationpropertychannels/index.md) | Supplies independently animatable channels for a serialized value type. Concrete providers use a stable type identity and a parameterless constructor. |
+| [AnimationPropertyTransition](animationpropertytransition-6b6af75da6d5/index.md) | Defines a transition for a serialized property value. Concrete providers use a stable type identity and supply a public parameterless constructor for discovery. |
+| [AnimationPropertyTransition&lt;T&gt;](animationpropertytransition-35d46d80069e/index.md) | Adapts the untyped playback contract to a strongly typed property transition. |
 | [EngineHost](enginehost/index.md) | Owns application-level engine services and creates isolated runtime sessions. |
 | [EngineHostBuilder](enginehostbuilder/index.md) | Collects application-level runtime services before creating an T:Inno.Runtime.EngineHost. |
 | [GameCodeAssembly](gamecodeassembly/index.md) | Identifies one immutable code input independently of its physical deployment representation. |
@@ -31,6 +36,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [GameRuntimeManifest](gameruntimemanifest/index.md) | Stores the immutable startup contract consumed by a deployed game Player. |
 | [GameRuntimeModule](gameruntimemodule/index.md) | Describes one dependency-ordered managed module in a frozen Player generation. |
 | [GameRuntimePlugin](gameruntimeplugin/index.md) | Stores one Plugin&#39;s runtime-only project setting contribution. |
+| [PropertyAnimator](propertyanimator/index.md) | Plays an animation controller&#39;s serialized property tracks on the owning object. |
 | [Random](random/index.md) | Provides Unity-style pseudo-random values from the stream of the runtime session bound to the current execution context. |
 | [RuntimeContentCatalog](runtimecontentcatalog/index.md) | Describes the single immutable content pack deployed with a Player build. |
 | [RuntimeJobExecutionMode](runtimejobexecutionmode/index.md) | Selects how one runtime session executes its frame jobs. |

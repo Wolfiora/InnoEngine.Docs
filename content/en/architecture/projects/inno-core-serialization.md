@@ -6,8 +6,9 @@ title: Inno.Core.Serialization
 kind: project
 owners:
 - Inno.Core.Serialization
-sourceFingerprint: d8a5fafb7826be8f8d1961914bb6e48703b621a2afe940422fb41df2ae903f5c
+sourceFingerprint: 3035e1392287eb194a8167f5c98ec606dfeaec248e7134162d80e0832ca5c8d6
 contracts: []
+outdatedFor: 02b00792dac83a67d360ee7a06c9a1fa46eb19a7089bf71c04373a66f373d988
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

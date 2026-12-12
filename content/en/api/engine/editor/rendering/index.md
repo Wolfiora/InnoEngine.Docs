@@ -52,6 +52,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [IEditorPreviewService](ieditorpreviewservice/index.md) | Provides one shared preview texture bridge for browsers, inspectors, and document canvases. |
 | [IEditorRenderingHost](ieditorrenderinghost/index.md) | Bridges editor extensions to a host-owned render request sink and opaque texture presenter. |
 | [IEditorShaderArtifactValidator](ieditorshaderartifactvalidator/index.md) | Queues immutable shader candidates for validation at the active device&#39;s next frame safety point. |
+| [IRenderGraphCapture](irendergraphcapture/index.md) | Optional Editor rendering host capability for inspecting the next compiled frame. |
 | [PipelineActionIDs](pipelineactionids/index.md) | Identifies the rendering Pipeline feature&#39;s presentation-independent editing actions. |
 | [PipelineDocuments](pipelinedocuments/index.md) | Edits Pipeline sources and typed extension settings without changing canonical rendering assets before Save. |
 

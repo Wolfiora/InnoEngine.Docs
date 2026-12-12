@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Logging
 apiSurface: source-clr
-sourceFingerprint: 399a884e80591da2be2fa5eb1df98977f257b109e253af0e32c50bc4d0deee69
+sourceFingerprint: e576b83421aee946e92c284b0b2436d08f37346684bd0e2e401d8f4bc27bad49
 contracts:
 - project.inno-core-logging#delivery-and-ownership-contract
 
@@ -17,3 +17,7 @@ description: null
 outdated: false
 aliases: []
 ---
+
+## Remarks
+
+Use ```M:Inno.Core.Logging.LogRouter.CreateLogger``1``` for a logger with explicit assembly ownership.

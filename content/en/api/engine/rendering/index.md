@@ -67,11 +67,16 @@ Find types in this project category. Each type links to its exact declarations a
 | [RenderDeviceFrameCounters](renderdeviceframecounters/index.md) | Contains backend-recorded GPU command submissions for the current frame. |
 | [RenderFrameUploadProvider](renderframeuploadprovider/index.md) | Provides protected slice construction for replaceable frame-upload service implementations. |
 | [RenderFrontFace](renderfrontface/index.md) | Selects the winding order interpreted as the front face. |
+| [RenderGraphAttachmentSnapshot](rendergraphattachmentsnapshot/index.md) | A raster attachment in one graph capture. |
 | [RenderGraphBuilder](rendergraphbuilder/index.md) | Builds one generation-scoped render graph from explicit passes and resources. |
 | [RenderGraphCompileResult](rendergraphcompileresult/index.md) | Contains render-graph compilation diagnostics and an optional executable graph. |
 | [RenderGraphDiagnostic](rendergraphdiagnostic/index.md) | Reports one structured render-graph compilation problem. |
 | [RenderGraphMutationScope](rendergraphmutationscope/index.md) | Owns isolated graph additions; earlier pass declarations are frozen and failure removes every addition. |
 | [RenderGraphNameScope](rendergraphnamescope/index.md) | Owns one nested diagnostic-name prefix in a render graph builder. |
+| [RenderGraphPassSnapshot](rendergraphpasssnapshot/index.md) | A declared pass and its scheduling outcome without its execution callback. |
+| [RenderGraphResourceSnapshot](rendergraphresourcesnapshot/index.md) | A named shader or attachment resource declared in one frame graph. |
+| [RenderGraphResourceUseSnapshot](rendergraphresourceusesnapshot/index.md) | A declared access to a logical render graph resource. |
+| [RenderGraphSnapshot](rendergraphsnapshot/index.md) | Frozen inspection data for a single final render graph compilation. |
 | [RenderGraphValidationResult](rendergraphvalidationresult/index.md) | Describes graph validity and scheduling counts without creating resources or executable callbacks. |
 | [RenderIndexFormat](renderindexformat/index.md) | Selects the integer representation of an index buffer. |
 | [RenderLoadAction](renderloadaction/index.md) | Controls how existing attachment contents enter a raster pass. |

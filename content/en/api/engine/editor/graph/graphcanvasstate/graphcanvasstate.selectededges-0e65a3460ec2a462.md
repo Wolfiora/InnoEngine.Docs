@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Graph
 apiSurface: source-clr
-sourceFingerprint: 757c74bfbf4dad9c5347a18fe1f9850750ab7c359c7e8bee66aba2338048f377
+sourceFingerprint: dfa141763fd69dac9c220d766d49623d54da401b96e5fd0add40879b9da60c62
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

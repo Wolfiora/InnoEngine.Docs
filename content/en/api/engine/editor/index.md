@@ -13,6 +13,7 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Category | Purpose |
 | --- | --- |
+| [Animation](animation/index.md) | Browse Animation contracts from Inno.Editor.Animation. |
 | [Annotations](annotations/index.md) | Stateless Inspector presentation metadata with an explicit authoring-only script surface. |
 | [Application](application/index.md) | Browse Application contracts from Inno.Editor.Application. |
 | [Assets](assets/index.md) | Reusable source asset drafts, creation templates, file edits and operation-scoped sample progress. |
