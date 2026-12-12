@@ -32,6 +32,6 @@ Each graphics API has target-isolated output and an integrity manifest. Tasks ve
 
 ## Retire viewports at a safe point
 
-`RetireViewport` removes future draws and delegates window-surface retirement to the device. `DrainViewportRetirements` runs only at an owner-thread safe point outside an open frame. Keep the device alive while GPU resources retire; a viewport close request is not immediate permission to destroy submitted resources or its window.
+`RetireViewportAsync` removes future draws and delegates window-surface retirement to the device. `DrainViewportRetirements` runs only at an owner-thread safe point outside an open frame. Keep the device alive while GPU resources retire; a viewport close request is not immediate permission to destroy submitted resources or its window.
 
-The provider requires explicit `ImGuiInteractionOptions`, and the authoring catalog receives an explicit provider list. Input continues through SDL and Core Events. See [the BGFX lifecycle](bgfx.md) and [presentation context ownership](../extending/presentation-context.md) for the enclosing owners and failure behavior.
+The product supplies the renderer factory to the shared ImGui presentation provider. The renderer receives draw data and borrowed surface targets through the ImGui renderer contract. SDL3 creates the windows and routes input through Core Events in both desktop products. See [the BGFX lifecycle](bgfx.md) and [presentation context ownership](../extending/presentation-context.md) for the enclosing owners and failure behavior.
