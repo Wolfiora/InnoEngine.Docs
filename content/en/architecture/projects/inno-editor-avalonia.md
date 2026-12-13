@@ -6,7 +6,7 @@ title: Inno.Editor.Avalonia
 kind: project
 owners:
 - Inno.Editor.Avalonia
-sourceFingerprint: 310ee9d459c471107c6d582ada503b94d83331a7427731adcd1e360caa6f7e60
+sourceFingerprint: c22f94c8656918f50a92802955f9397a5ca9ab95ac78aadf647df8b560ecd979
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

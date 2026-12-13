@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: source-clr
-sourceFingerprint: 382dadbf8cbce517da68ad230cf67773c40ee70af5bf3c0175aea10c9fd12c0b
+sourceFingerprint: b6ee5318efd36bab2b0e79a133b24e8d8dc233888a831813cbe31acfe5066d05
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Parameters
 
-**Parameter `enabled`:** Whether the primary backbuffer is a model output.
+**Parameter `enabled`:** Whether the host collects and renders models automatically.

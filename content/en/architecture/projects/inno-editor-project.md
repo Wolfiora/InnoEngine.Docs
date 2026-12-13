@@ -6,7 +6,7 @@ title: Inno.Editor.Project
 kind: project
 owners:
 - Inno.Editor.Project
-sourceFingerprint: 2c0a1aab55398aa34b7fd6fbd04a3948f10768810f569485d8cdb7eff7156073
+sourceFingerprint: 7bfba8a62afc7a1c2206b8f398c5152d92224b2919c29014002d6ccecdac7a45
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

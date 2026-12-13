@@ -45,6 +45,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [AnimationParameter](animationparameter/index.md) | Defines an input to animation transitions or blend trees. |
 | [AnimationPlaybackAllocator](animationplaybackallocator/index.md) | Owns opaque playback identity encoding without requiring a runtime to inherit a fake service base. |
 | [AnimationPlaybackHandle](animationplaybackhandle/index.md) | Identifies one generation-checked animation playback owned by a runtime service. |
+| [AnimationPlaybackSnapshot](animationplaybacksnapshot/index.md) | Detached playback state for a single controller. Restoring it requires the same asset, state, transition and parameter identities. It holds no references to the source instance. |
 | [AnimationPlaybackState](animationplaybackstate/index.md) | Describes the observable lifecycle of one animation playback. |
 | [AnimationPlayOptions](animationplayoptions/index.md) | Stores immutable options used to begin one animation playback. |
 | [AnimationSample](animationsample/index.md) | Stores one final blended value emitted for a stable binding identifier. |

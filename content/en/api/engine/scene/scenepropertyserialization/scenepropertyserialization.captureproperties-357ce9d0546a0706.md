@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: source-clr
-sourceFingerprint: c7ee63cabc699ed780226e9f5711fae5c7372497ee2ec3a1f8ea7a25f15d5b6b
+sourceFingerprint: b91963adf251de82333a221df244fdaf34fc9adfe059724fb3cf124eee436d4f
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,7 +22,7 @@ outdated: false
 
 **Parameter `serialization`:** The serialization registry that owns the active converter generation.
 
-**Parameter `assets`:** The resolver used to preserve canonical asset references in captured values.
+**Parameter `assets`:** The resolver used to preserve canonical asset references in captured values, or null in a world without deployed assets.
 
 ## Returns
 

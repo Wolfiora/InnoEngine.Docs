@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scripting.Reload
 apiSurface: source-clr
-sourceFingerprint: 90868970a0c2d351687dbda4f30c028216261973ceb6672565fd3ec58181135b
+sourceFingerprint: 7d65526f1c9c92c79cff74c54be06878d7cc46b306111da5898efa573efb7d22
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,4 @@ outdated: false
 
 ## Remarks
 
-The initial automatic request is immediately ready and does not observe the debounce duration.
+Initial startup and explicit incremental recompilation do not observe the file-change debounce.

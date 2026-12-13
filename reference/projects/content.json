@@ -402,6 +402,11 @@
       "project": "Inno.Editor.Scene"
     },
     {
+      "path": "content/en/architecture/projects/inno-editor-scriptexecution.md",
+      "uid": "project.inno-editor-scriptexecution",
+      "project": "Inno.Editor.ScriptExecution"
+    },
+    {
       "path": "content/en/architecture/projects/inno-editor-scripting.md",
       "uid": "project.inno-editor-scripting",
       "project": "Inno.Editor.Scripting"
@@ -550,6 +555,11 @@
       "path": "content/en/architecture/projects/inno-scripting-compiler.md",
       "uid": "project.inno-scripting-compiler",
       "project": "Inno.Scripting.Compiler"
+    },
+    {
+      "path": "content/en/architecture/projects/inno-scripting-execution-contracts.md",
+      "uid": "project.inno-scripting-execution-contracts",
+      "project": "Inno.Scripting.Execution.Contracts"
     },
     {
       "path": "content/en/architecture/projects/inno-scripting-reload.md",
@@ -770,6 +780,16 @@
       "path": "content/en/contributing/testing/projects/inno-rendering-shaders-native-tests.md",
       "uid": "project.inno-rendering-shaders-native-tests",
       "project": "Inno.Rendering.Shaders.Native.Tests"
+    },
+    {
+      "path": "content/en/contributing/testing/projects/inno-scripting-execution-contracts-tests.md",
+      "uid": "project.inno-scripting-execution-contracts-tests",
+      "project": "Inno.Scripting.Execution.Contracts.Tests"
+    },
+    {
+      "path": "content/en/contributing/testing/projects/inno-scripting-reload-integration-tests.md",
+      "uid": "project.inno-scripting-reload-integration-tests",
+      "project": "Inno.Scripting.Reload.Integration.Tests"
     },
     {
       "path": "content/en/contributing/testing/projects/inno-shell-tests.md",

@@ -27,7 +27,8 @@ Find types in this project category. Each type links to its exact declarations a
 | [ScriptCompilerOptions](scriptcompileroptions/index.md) | Identifies the project and derived-cache locations used by one script compiler. |
 | [ScriptDiagnostic](scriptdiagnostic/index.md) | Represents one source-oriented script compilation diagnostic. |
 | [ScriptModuleDeployment](scriptmoduledeployment/index.md) | Describes the immutable assembly artifacts and dependency topology of one compiled script module. The receiving host chooses how these artifacts enter its module catalog. |
-| [ScriptPackageAssets](scriptpackageassets/index.md) | Contains the managed compile-time and runtime paths selected by the host SDK for a package graph. |
+| [ScriptPackageAsset](scriptpackageasset/index.md) | Represents the exact bytes and origin of one SDK-selected managed package assembly. |
+| [ScriptPackageAssets](scriptpackageassets/index.md) | Contains the managed images selected by the host SDK for a package graph. |
 | [ScriptPackageReference](scriptpackagereference/index.md) | Identifies one exact SDK package dependency declared by a script assembly. |
 | [ScriptPresentationResource](scriptpresentationresource/index.md) | Identifies a staged presentation resource to embed in a script assembly. |
 | [ScriptRuntimeDeploymentInputs](scriptruntimedeploymentinputs/index.md) | Identifies the verified runtime references and registration generators selected by the owning product. |

@@ -6,7 +6,7 @@ title: Inno.Editor.PlayMode
 kind: project
 owners:
 - Inno.Editor.PlayMode
-sourceFingerprint: fe65a99ccc2b219fdf8e31275b1e6dcf3c4e19d303672fe22ad4c5690d5454cd
+sourceFingerprint: 65b238a5b6f98e3ca44e4b2957c7e83f4996030aab5fdb75010b9acf337c8d3f
 contracts: []
 outdatedFor: 92c5a34f388f1823573fb862b7ebc68034de7a9a67654489c335ace4f8369afc
 

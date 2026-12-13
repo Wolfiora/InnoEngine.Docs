@@ -33,6 +33,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [ProjectTests](projecttests/index.md) | Browse ProjectTests contracts from Inno.Editor.ProjectTests. |
 | [Rendering](rendering/index.md) | Backend-neutral viewport contributors, model composition, safe previews and authoring target artifacts. |
 | [Scene](scene/index.md) | Scene document ownership, persistent-ID edits, minimal reversible History and atomic Edit/Play presentation. |
+| [ScriptExecution](scriptexecution/index.md) | Browse ScriptExecution contracts from Inno.Editor.ScriptExecution. |
 | [Scripting](scripting/index.md) | Asset-backed script scheduling, request-bound readiness, neutral reload coordination and progress observation. |
 | [Settings](settings/index.md) | Editor preferences and Project setting drawers share a frontend while preserving separate persistence owners. |
 | [SettingsEditing](settingsediting/index.md) | Browse SettingsEditing contracts from Inno.Editor.SettingsEditing. |

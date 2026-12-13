@@ -41,6 +41,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [RuntimeContentCatalog](runtimecontentcatalog/index.md) | Describes the single immutable content pack deployed with a Player build. |
 | [RuntimeJobExecutionMode](runtimejobexecutionmode/index.md) | Selects how one runtime session executes its frame jobs. |
 | [RuntimeManifestEnvelope](runtimemanifestenvelope/index.md) | Frames the serialized runtime manifest with the application identity required before engine startup. |
+| [RuntimeScenePreparation](runtimescenepreparation/index.md) | Owns the suspended scene set of a session before its first frame. |
 | [RuntimeSession](runtimesession/index.md) | Owns all mutable simulation, identity, asset, scheduling, and logging state for one isolated execution session. |
 | [RuntimeSessionKind](runtimesessionkind/index.md) | Identifies the ownership and lifecycle semantics of an isolated runtime session. |
 | [RuntimeSessionOptions](runtimesessionoptions/index.md) | Defines storage, scheduling, and timing policy for one runtime session. |

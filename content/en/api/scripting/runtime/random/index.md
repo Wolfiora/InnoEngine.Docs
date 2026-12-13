@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Runtime
 apiSurface: editor-script
-sourceFingerprint: 34ad9ea11aab0b10fcef1dc88cb68d1d561c7b72652ab39001471b05cd6efcbc
+sourceFingerprint: 422e2b463e2d29cfb3588dffe14b9d30b36e81a560e5ed8a4bb356c66efea669
 apiScope: Runtime
 contracts: []
 
@@ -19,4 +19,4 @@ outdated: false
 
 ## Remarks
 
-Each session owns one deterministic stream seeded by `P:InnoEngine.Core.RuntimeSessionOptions.randomSeed`, so the same seed and call order reproduce the same values on every platform. The stream belongs to the session's owner thread; jobs and other threads must receive values from it instead of calling this façade. The state is never persisted.
+Each session owns one deterministic stream seeded by `P:InnoEngine.Core.RuntimeSessionOptions.randomSeed`, so the same seed and call order reproduce the same values on every platform. The stream belongs to the session's owner thread; jobs and other threads must receive values from it instead of calling this façade. Live session handoff preserves its position.

@@ -38,6 +38,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [BuildSettings](buildsettings/index.md) | Defines project-owned defaults copied into each temporary game or Plugin export request. |
 | [BuildSettingsStore](buildsettingsstore/index.md) | Persists project-owned export defaults independently from temporary export requests. |
 | [BuildTargetID](buildtargetid/index.md) | Identifies one stable platform and architecture combination supported by the game build pipeline. |
+| [ContentPackWriter](contentpackwriter/index.md) | Writes the deterministic runtime content format shared by the Editor and Player. |
 | [GameBuildContentContext](gamebuildcontentcontext/index.md) | Supplies isolated staging and profile data for target-specific offline artifact generation. |
 | [GameBuildPackageContext](gamebuildpackagecontext/index.md) | Supplies an isolated staging layout to a replaceable platform packager. |
 | [GameBuildRequest](gamebuildrequest/index.md) | Requests one game build from the current validated authoring generation. |

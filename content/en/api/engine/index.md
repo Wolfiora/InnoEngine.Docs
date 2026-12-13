@@ -31,7 +31,7 @@ Browse public C# contracts from src/ and build/ by their owning project. All oth
 | [Rendering](rendering/index.md) | Browse Rendering contracts from Inno.Rendering, Inno.Rendering.Assets, Inno.Rendering.Assets.Authoring, Inno.Rendering.Runtime and related projects. |
 | [Runtime](runtime/index.md) | Browse Runtime contracts from Inno.Runtime, Inno.Runtime.Contracts, Inno.Runtime.Generators. |
 | [Scene](scene/index.md) | Scene objects, behaviors, transforms, persistent state and generation recovery. |
-| [Scripting](scripting/index.md) | Browse Scripting contracts from Inno.Scripting.Api, Inno.Scripting.Compiler, Inno.Scripting.Reload. |
+| [Scripting](scripting/index.md) | Browse Scripting contracts from Inno.Scripting.Api, Inno.Scripting.Compiler, Inno.Scripting.Execution.Contracts, Inno.Scripting.Reload. |
 | [Shell](shell/index.md) | One owner-thread application loop for platform, input, rendering and product retirement. |
 | [Storage](storage/index.md) | Browse Storage contracts from Inno.Storage, Inno.Storage.Runtime. |
 | [Text](text/index.md) | Browse Text contracts from Inno.Text, Inno.Text.Assets, Inno.Text.Runtime. |
