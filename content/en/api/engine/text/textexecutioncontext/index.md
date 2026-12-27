@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Text
 apiSurface: source-clr
-sourceFingerprint: d42ab9ababa9e87edbb48e7f63207105b6050343fab4088f79c77f4a067bad21
+sourceFingerprint: e2e0b3a61f5207806e5977d2d9ec66ffead1706cf94999597790dfef545508ee
 contracts:
 - project.inno-text#shaping-and-glyph-contract
 

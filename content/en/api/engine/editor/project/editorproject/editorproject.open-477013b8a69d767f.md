@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Project
 apiSurface: source-clr
-sourceFingerprint: 2a94880d59077c07ffdaa270d764ea750c040f3777dcec3be3f57fcd07940f71
+sourceFingerprint: cbcb10b9823bff2e393499ccb9ab726e0f7f3a99fd6d6f9c499d5bdfc1ddd234
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -30,7 +30,7 @@ outdated: false
 
 ## Returns
 
-The independently owned project. Dispose it after sessions and compilation have retired.
+The project owner responsible for retiring the acquired services.
 
 ## See also
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Rendering
 apiSurface: source-clr
-sourceFingerprint: 989232987d0ff2b36536748e34206f3f9857c517dbd0d82b549a97242cd6a45c
+sourceFingerprint: 8be4049319e0b58f6fea088f084a697939dd779d53d41180c9666e9307f9c367
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** The contributor is running in an isolated Game world without access to Editor documents.

@@ -6,8 +6,9 @@ title: Inno.Scripting.Api
 kind: project
 owners:
 - Inno.Scripting.Api
-sourceFingerprint: 203b500c5d9e1b0fde1bf19b95fb6ba1af0cfd2db9e24bcc7b0fe0f6b08a39ea
+sourceFingerprint: b4e7760789a727a9f59cba5dbd28375b37245152d950e140b7ab4d6773c0858a
 contracts: []
+outdatedFor: d74d140e801572b8f337a41d55f410d8a081c680fd9587c1e3c384e4a142d641
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

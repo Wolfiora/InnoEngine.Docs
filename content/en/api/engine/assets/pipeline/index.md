@@ -27,7 +27,18 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetChildContributorAttribute](assetchildcontributorattribute/index.md) | Registers an automatically discovered child contributor under a stable producer identity. |
 | [AssetChildInfo](assetchildinfo/index.md) | Describes a published child asset attached to a source without treating the child as a file. |
 | [AssetChildPresentation](assetchildpresentation/index.md) | Describes how an imported child is presented without affecting its identity or type. |
+| [AssetCommand](assetcommand/index.md) | Describes an operation exposed by a custom asset editor. |
+| [AssetCommandParameter](assetcommandparameter/index.md) | Describes one required command argument conveyed as invariant text. |
+| [AssetCommandResult](assetcommandresult/index.md) | Contains the result of a detached asset operation. |
 | [AssetDeploymentScope](assetdeploymentscope/index.md) | Defines whether an imported asset participates in deployed runtime content. |
+| [AssetEditorAttribute](asseteditorattribute/index.md) | Associates an asset editor with an imported asset type. |
+| [AssetEditorChoice](asseteditorchoice/index.md) | Describes one mounted asset without transferring its implementation type. |
+| [AssetEditorFrame](asseteditorframe/index.md) | Binds a native draft and its reference choices to one isolated editing request. |
+| [AssetEditorInput](asseteditorinput/index.md) | Describes one input to a control in the most recently rendered page. |
+| [AssetEditorItem](asseteditoritem/index.md) | Describes a host-rendered field or a drawing primitive in logical pixels. |
+| [AssetEditorPage](asseteditorpage/index.md) | Describes one revision of an isolated asset editor. |
+| [AssetEditorPoint](asseteditorpoint/index.md) | Identifies one sample in a completed editing gesture. |
+| [AssetEditorRequest](asseteditorrequest/index.md) | Carries immutable document input to its owning authoring worker. |
 | [AssetExportContext](assetexportcontext/index.md) | Provides generation-bound services for one editable asset source export. |
 | [AssetFileEntry](assetfileentry/index.md) | One node in the asset source filesystem index. |
 | [AssetFileSystem](assetfilesystem/index.md) | Indexed asset source filesystem model backed by T:Inno.Assets.Pipeline.AssetWatcher. |
@@ -40,6 +51,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetImportHealthSnapshot](assetimporthealthsnapshot/index.md) | Represents an immutable observation of writable-source import failures at one point in time. |
 | [AssetImportSettingsSnapshot](assetimportsettingssnapshot/index.md) | Provides a detached settings value and an optimistic concurrency token for its source sidecar. |
 | [AssetImportWriter&lt;TAsset&gt;](assetimportwriter/index.md) | Collects the complete candidate output of one source import. |
+| [AssetLink](assetlink/index.md) | A direct catalog edge captured without loading either asset. |
 | [AssetLoader](assetloader/index.md) | Coordinates importing, persistent cataloging, canonical loading, reloading and collection for one source and artifact root pair. |
 | [AssetPipeline](assetpipeline/index.md) | Provides the single application-level entry point for importing, loading, saving and collecting assets. |
 | [AssetPipelineMode](assetpipelinemode/index.md) | Defines which side of the asset pipeline an T:Inno.Assets.Pipeline.AssetPipeline instance serves. |
@@ -55,10 +67,41 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetSourcePolicy](assetsourcepolicy/index.md) | Defines which physical entries are excluded from an asset source tree. |
 | [AssetSourceSnapshot](assetsourcesnapshot/index.md) | Contains detached authoring bytes and conflict-detection state. |
 | [AssetSourceStore](assetsourcestore/index.md) | Reads detached authoring bytes and saves them independently of successful import. |
+| [AuthoringAssetProduct](authoringassetproduct/index.md) | Holds a worker-owned object and its named runtime outputs until serialization. |
+| [AuthoringAssetScope](authoringassetscope/index.md) | Resolves detached assets for one isolated authoring operation. |
+| [AuthoringAssetTemplate](authoringassettemplate/index.md) | Describes how the host can create an asset without loading the template assembly. |
+| [AuthoringChild](authoringchild/index.md) | Contains an asset that stays in the worker until serialization. |
+| [AuthoringChildResult](authoringchildresult/index.md) | Carries serialized child properties and presentation to the import transaction. |
+| [AuthoringContributor](authoringcontributor/index.md) | Declares the asset types handled by one contributor. |
+| [AuthoringDataField](authoringdatafield/index.md) | Describes a field by its closed value shape and reference identity. |
+| [AuthoringDataType](authoringdatatype/index.md) | Declares a native data template without transferring its implementation type. |
+| [AuthoringImportResult](authoringimportresult/index.md) | Carries one detached import candidate. |
 | [EditorAssets](editorassets/index.md) | Provides Editor-script asset mutations through the authoring pipeline bound by the current host. |
+| [EditorTargetDeclarations](editortargetdeclarations/index.md) | Validates one set of competing editor declarations before the generation creates any of their instances. |
+| [ElementEditorAttribute](elementeditorattribute/index.md) | Associates an T:Inno.Assets.Pipeline.IElementEditor with one concrete scene element or project setting. Repeat on the same editor for additional targets. Each element can have only one custom editor. |
+| [ElementEditorMode](elementeditormode/index.md) | Identifies the scene presented to an element property editor. |
+| [ElementEditorProperty](elementeditorproperty/index.md) | Describes one field of the selected owner. Null JSON indicates an unavailable value. |
+| [ElementPropertyEditorAttribute](elementpropertyeditorattribute/index.md) | Associates an T:Inno.Assets.Pipeline.IElementPropertyEditor with one concrete scene element. Repeat on the same editor for additional targets. Each element can have only one custom editor. |
 | [IAssetChildWriter](iassetchildwriter/index.md) | Stages independently addressable children in one producer&#39;s import candidate. |
+| [IAssetCommandProvider](iassetcommandprovider/index.md) | Optional operations of an isolated asset editor. The host validates replacements and owns undo and save. |
+| [IAssetEditor](iasseteditor/index.md) | Edits a detached asset inside the authoring process. The host owns the document and its History. Declare each concrete target with T:Inno.Assets.Pipeline.AssetEditorAttribute. |
+| [IAssetEditorSource](iasseteditorsource/index.md) | Routes generation-bound editing separately from the import workload. |
 | [IAssetSampleSourceRewriter](iassetsamplesourcerewriter/index.md) | Rewrites a source language in a private sample clone before source assets are published. |
 | [IAssetSourceSnapshot](iassetsourcesnapshot/index.md) | Provides read-only authoring source access for active or isolated candidate compilation. |
+| [IAuthoringAssetImporter](iauthoringassetimporter/index.md) | Produces a typed asset and named artifacts inside an isolated authoring worker. |
+| [IAuthoringAssetTemplate](iauthoringassettemplate/index.md) | Captures an editor creation template in the worker that owns its implementation. |
+| [IAuthoringChildContributor](iauthoringchildcontributor/index.md) | Produces children for a declared parent asset type inside the worker. |
+| [IAuthoringImportSource](iauthoringimportsource/index.md) | Routes detached source inputs to the worker owning this importer generation. |
+| [IElementEditor](ielementeditor/index.md) | Presents a detached scene element or project setting without transferring worker types to the host. Declare each concrete target with T:Inno.Assets.Pipeline.ElementEditorAttribute. |
+| [IElementPropertyEditor](ielementpropertyeditor/index.md) | Presents detached fields in Edit, Play and Pause. Only explicit interactions can propose replacements. The editor checks the proposal against the exact owner and captured values before applying it. Declare each concrete target with T:Inno.A… |
+| [INativeAssetBaker](inativeassetbaker/index.md) | Opts a native importer into baking its declared source dependencies in the authoring worker. |
+| [InspectorCanvas](inspectorcanvas/index.md) | Draws local shapes and handles using the same input and scaling rules as document canvases. |
+| [InspectorContext](inspectorcontext/index.md) | Builds a custom Inspector for one input sample. Recreate the same controls with stable names on each call. The Editor owns gesture rollback, permission checks and publication to History. |
+| [InspectorDrag](inspectordrag/index.md) | Cumulative pointer movement in canvas coordinates. |
+| [InspectorProperty](inspectorproperty/index.md) | One captured field. Reads use the original value throughout a pointer gesture. |
+| [NativeAssetImporter](nativeassetimporter-fc9f69f2881f/index.md) | Declares a source suffix that uses the native structured asset codec. |
+| [NativeAssetImporter&lt;TAsset&gt;](nativeassetimporter-41fbfc8ca4e5/index.md) | Registers a native asset type with a protocol identifier declared by T:Inno.Assets.Pipeline.AssetImporterAttribute. |
 | [NativeAssetSourceSerialization](nativeassetsourceserialization/index.md) | Imports and exports editable asset source state through the common native serializer. |
+| [NativeDataField](nativedatafield/index.md) | Carries a detached value and its verified host contract. |
 | [ScopedAssetLookup](scopedassetlookup/index.md) | Views a pipeline&#39;s canonical assets through one execution scope. |
 

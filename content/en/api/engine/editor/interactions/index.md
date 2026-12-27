@@ -35,6 +35,8 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorActionValueKind](editoractionvaluekind/index.md) | Identifies the neutral shape of a declared action parameter without retaining its CLR type. |
 | [EditorActionValueMember](editoractionvaluemember/index.md) | Describes one persistent parameter member using copied neutral metadata. |
 | [EditorArgumentAction&lt;TArgument&gt;](editorargumentaction/index.md) | Defines an editor action whose explicit argument supplies its input independently of a menu target. |
+| [EditorAsyncQuery&lt;TArgument, TResult&gt;](editorasyncquery-1d679ae3c880/index.md) | Starts a read on the Editor thread and returns detached data without blocking on a worker. |
+| [EditorAsyncQuery&lt;TResult&gt;](editorasyncquery-26732f84e7a4/index.md) | Captures a detached page without blocking the Editor while an isolated worker responds. |
 | [EditorContentModal](editorcontentmodal/index.md) | Defines a blocking modal whose content uses the active Editor&#39;s controls and theme. |
 | [EditorContentPanel](editorcontentpanel/index.md) | Defines a script panel whose content is presented with the active Editor&#39;s controls and theme. |
 | [EditorContext](editorcontext/index.md) | Provides the project, frame and shared capabilities for editor extensions. |
@@ -89,6 +91,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorModalProgress](editormodalprogress/index.md) | Captures one operation&#39;s presentation state. |
 | [EditorModule](editormodule/index.md) | Owns optional shared state and lifecycle for one editor feature. Simple panels and actions do not need a module. |
 | [EditorModuleAttribute](editormoduleattribute/index.md) | Registers an editor feature module with a stable identity for automatic discovery. |
+| [EditorModuleInfo](editormoduleinfo/index.md) | Detached description of one module or service without live type or instance references. |
 | [EditorObjectReference](editorobjectreference/index.md) | Describes a live editor object without retaining its instance or extension generation. |
 | [EditorOperationPreparingEvent](editoroperationpreparingevent/index.md) | Synchronously closes transient edits before command execution or an extension-handler generation switch. |
 | [EditorOperationSnapshot](editoroperationsnapshot/index.md) | Captures one pending continuous edit without exposing its History transaction. |
@@ -96,6 +99,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorPanelAttribute](editorpanelattribute/index.md) | Registers an editor panel for automatic discovery. |
 | [EditorPanelContent](editorpanelcontent/index.md) | Describes the controls for one visible interval of a script view. |
 | [EditorPanelExtension](editorpanelextension/index.md) | Describes one active dockable panel extension. |
+| [EditorPanelModes](editorpanelmodes/index.md) | Identifies the editor modes in which a panel can open its interactive content. |
 | [EditorPanelSnapshot](editorpanelsnapshot/index.md) | Captures a panel&#39;s declaration and visibility without retaining its instance or plugin generation. |
 | [EditorPlanarNavigation](editorplanarnavigation/index.md) | Shares captured planar gestures and mouse-anchored zoom math between scene and graph canvases. |
 | [EditorPresentationRuntime](editorpresentationruntime/index.md) | Owns the Editor interaction runtime and its presentation-specific lifetime. |
@@ -138,6 +142,8 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorState](editorstate/index.md) | Provides the serialization-neutral parameter used to capture or restore one editor extension&#39;s project state. |
 | [EditorStatistics](editorstatistics/index.md) | Exchanges frame-scoped, reload-safe statistics between independent editor features and viewers. |
 | [EditorTextAnalysisCache](editortextanalysiscache/index.md) | Reuses detached language output until the source revision or active language provider changes. |
+| [EditorTextAssignment](editortextassignment/index.md) | Carries a complete text replacement and its expected document revision. |
+| [EditorTextBatch](editortextbatch/index.md) | Replaces one or more open text drafts of the same provider in one history entry. |
 | [EditorTextDocuments](editortextdocuments/index.md) | Resolves text document implementations from the active workspace generation. |
 | [EditorTextLanguageAttribute](editortextlanguageattribute/index.md) | Registers an Editor text language provider in the active extension generation. |
 | [EditorTextLanguages](editortextlanguages/index.md) | Dispatches detached source analysis to a provider in the current Editor generation. |
@@ -157,13 +163,18 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorViewportToolSession](editorviewporttoolsession/index.md) | Routes focused viewport input to one active tool while enforcing pointer-capture ownership. |
 | [HotKeyGesture](hotkeygesture/index.md) | Describes one keyboard gesture used to invoke an editor command. |
 | [IEditorActions](ieditoractions/index.md) | Exposes the existing Editor action catalog and owner-thread execution independently of presentation. |
+| [IEditorDataInspector](ieditordatainspector/index.md) | Projects native data property declarations through the host document owner. |
 | [IEditorDocumentService](ieditordocumentservice/index.md) | Owns single-instance editor documents independently from reloadable providers and presentation. |
+| [IEditorDocumentStore](ieditordocumentstore/index.md) | Identifies engine-owned document state shared by overlapping module generations of one editor host. |
 | [IEditorEvents](ieditorevents/index.md) | Reads and appends the bounded, cursor-ordered Editor event journal. |
 | [IEditorHistory](ieditorhistory/index.md) | Exposes reload-safe Undo and Redo operations based exclusively on neutral history changes. |
 | [IEditorHistoryIsolation](ieditorhistoryisolation/index.md) | Creates temporary history branches for transient editor workflows without exposing history internals. |
+| [IEditorIconModuleFactory](ieditoriconmodulefactory/index.md) | Creates host-owned configurable glyph bindings for detached project declarations. |
 | [IEditorInteractionHost](ieditorinteractionhost/index.md) | Provides host features and the workbench with the active workspace&#39;s interaction services. |
-| [IEditorModules](ieditormodules/index.md) | Resolves started modules in the editor generation serving the current lifecycle callback. |
+| [IEditorModules](ieditormodules/index.md) | Resolves modules in the editor generation serving the current lifecycle callback. |
+| [IEditorPanelModeSource](ieditorpanelmodesource/index.md) | Reports the current world presentation mode from the built-in Editor mode owner. |
 | [IEditorPanelReloadState](ieditorpanelreloadstate/index.md) | Optionally migrates presentation-neutral panel state across assembly reloads. |
+| [IEditorPreviewPanelFactory](ieditorpreviewpanelfactory/index.md) | Creates a request to open a panel-owned preview world. |
 | [IEditorQueries](ieditorqueries/index.md) | Captures read-only Editor state on its owner thread without opening transactions or presentation surfaces. |
 | [IEditorSceneMode](ieditorscenemode/index.md) | Supplies an editing model for a Scene viewport. |
 | [IEditorSceneModeAffinity](ieditorscenemodeaffinity/index.md) | Optionally declares which active scene content a registered mode is suited to edit. |
@@ -171,8 +182,11 @@ Find types in this project category. Each type links to its exact declarations a
 | [IEditorSceneTool](ieditorscenetool/index.md) | Supplies an optional editing tool for a Scene mode. |
 | [IEditorSceneToolSession](ieditorscenetoolsession/index.md) | Owns one viewport&#39;s active Scene tool state. |
 | [IEditorSelectionCoordinator](ieditorselectioncoordinator/index.md) | Coordinates host-owned selection and the Core identity lifetime of temporary presentations. |
+| [IEditorServices](ieditorservices/index.md) | Resolves the fixed, read-only host services that the engine composed for the current editor workspace. |
+| [IEditorSettingProjection](ieditorsettingprojection/index.md) | Projects authoring declarations into the host settings catalog. |
 | [IEditorShutdownParticipant](ieditorshutdownparticipant/index.md) | Advances host-owned retirement after action-client shutdown reports pending work. |
 | [IEditorTextDocumentProvider](ieditortextdocumentprovider/index.md) | Exposes an existing document owner&#39;s text to shared Editor clients. |
 | [IEditorValueReferences](ieditorvaluereferences/index.md) | Supplies the domain owner&#39;s explicit identity representation for a synchronous structured value operation. |
 | [IEditorViewportCoordinateConverter](ieditorviewportcoordinateconverter/index.md) | Converts coordinates for one viewport camera without exposing its presentation backend. |
+| [IProjectSettingProjection](iprojectsettingprojection/index.md) | Projects isolated setting editors into the project settings catalog for one generation. |
 

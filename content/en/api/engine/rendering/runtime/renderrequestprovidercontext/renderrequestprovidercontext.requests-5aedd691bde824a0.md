@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: source-clr
-sourceFingerprint: 6409449ab66fbe155816a050276d4ffacf1c2b9c07d3e83415d262579e013291
+sourceFingerprint: fbc854d333ae2a106461d8ecab0e6b3e658ddea2b7439b90121035226c3deee8
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+The sink may only be used on the rendering thread during the provider callback. Requests from one callback are admitted together after it completes successfully.

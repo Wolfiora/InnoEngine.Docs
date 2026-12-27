@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Animation
 apiSurface: source-clr
-sourceFingerprint: f76011f49740817810a9259b1999aa473b07672b81180df8defd9757032f592b
+sourceFingerprint: 87bb51b4b74cc9a9a211a9b0839097c01193bcd6001ad00855884d9619b00831
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+Controllers use each authored motion's loop setting and remain live for future transitions until stopped.

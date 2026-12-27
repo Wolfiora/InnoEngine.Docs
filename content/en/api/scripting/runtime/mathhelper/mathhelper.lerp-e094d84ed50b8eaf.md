@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Mathematics
 apiSurface: editor-script
-sourceFingerprint: dfa95715e7889ac2628c90fda27cdb5b49e43966b58edc39ad2f38668146de53
+sourceFingerprint: c3dc943bf0df8f81e16b48a6dd05084f8d0cfe71ac84df9531a9280a0c53ac48
 apiScope: Runtime
 contracts: []
 

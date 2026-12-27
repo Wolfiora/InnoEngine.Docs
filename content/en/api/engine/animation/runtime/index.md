@@ -14,5 +14,6 @@ Find types in this project category. Each type links to its exact declarations a
 | Type | Purpose |
 | --- | --- |
 | [AnimationBindingRuntime](animationbindingruntime/index.md) | Resolves declared binding protocols through transactional, generation-owned extension snapshots. |
-| [AnimationRuntime](animationruntime/index.md) | Owns animation playback, sampling, blending, and marker dispatch for one runtime session. |
+| [AnimationModule](animationmodule/index.md) | Owns animation playback, sampling, blending, and marker dispatch for one runtime session. |
+| [AnimationRuntimeOptions](animationruntimeoptions/index.md) | Configures session playback capacity and property bindings. |
 

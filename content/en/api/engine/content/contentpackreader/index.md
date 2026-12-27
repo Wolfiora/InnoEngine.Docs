@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Content
 apiSurface: source-clr
-sourceFingerprint: 96939e87eff351a0f21418c7efb612560b84cc2630759023237ae7ac81aa54cc
+sourceFingerprint: 7b99c970d3b35322723e169ae4f430f88ffc677e75664e59f210ff571d7e264d
 contracts:
 - project.inno-content
 

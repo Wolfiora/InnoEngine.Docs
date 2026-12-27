@@ -6,7 +6,7 @@ title: Inno.Rendering.Assets.Authoring
 kind: project
 owners:
 - Inno.Rendering.Assets.Authoring
-sourceFingerprint: 964589ab2a03192c0bd9fe8d7b3a5416e99187929e2bc51f7b54f54a68bdf9fd
+sourceFingerprint: 895c66fa05257d85f744fa889f5bf8513fb80c4d8feaae5a702fe1f431109ded
 contracts: []
 outdatedFor: d343262f94ccaabf1b09b9b4f74f2cdd79fc3598d72d9e4a8a2bbc8b2815b3bc
 

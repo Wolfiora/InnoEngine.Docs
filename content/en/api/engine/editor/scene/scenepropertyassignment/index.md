@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: ce61c2b24f0d6c999b287bd9be5de5f49d5fedd62077005a5e9cfc204227b5ed
+sourceFingerprint: 8a697db97b526771abb0b9a3b949f9487b35a53ca79c24dcc3bdcfde935c00b1
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Remarks
 
-This mutable request value belongs to its caller. CreateRequest copies it through Core Serialization before queueing or sharing it. Obtain encoded values through SceneEdits.CreatePropertyAssignment, or supply JSON using the property query's contract. Execution revalidates the current property before changing any target.
+This mutable request value belongs to its caller. CreateRequest copies it through Core Serialization before queueing or sharing it. Supply JSON using the property query's contract. Execution revalidates the current property before changing any target.

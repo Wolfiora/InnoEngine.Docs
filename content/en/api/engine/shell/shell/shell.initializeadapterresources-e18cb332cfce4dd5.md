@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Shell
 apiSurface: source-clr
-sourceFingerprint: 2d8c97c4bf22b4326ab6bee38fda90af89226bca063b72a60e97c18a238bd107
+sourceFingerprint: d09e5e0745662be4da0bab9f02d49e9cad3d349749ff8459300e5d1c09570784
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Exceptions
 
-**Exception `T:System.InvalidOperationException`:** Thrown when common adapter resources are already initialized.
+**Exception `T:System.InvalidOperationException`:** This Shell cannot initialize or another Shell owns the process, including during startup and retirement.

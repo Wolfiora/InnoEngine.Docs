@@ -7,8 +7,8 @@ kind: api
 owners:
 - Inno.Core.Identity
 apiSurface: source-clr
-sourceFingerprint: 4cba44bdc6109482df37977e345b6d05db8502e82a6a8644e6e8c08e8fdf55e2
-outdatedFor: 41055bec7be316f26aa0fa678b5605a3db3b72a82c0996be50d1785de022172d
+sourceFingerprint: c871ba9e38215ac8b9bcacb11da8e2d7dab87d513f2e1fd47eb511e3b9d802e0
+outdatedFor: dc0d34bd5c9f1654947c502b9509f84361f043b7424bb17dba3db1d2f17afb6e
 contracts:
 - api.projects.inno-core-identity#lifecycle-and-failure-contracts
 

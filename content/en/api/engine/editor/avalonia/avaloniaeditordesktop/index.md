@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Avalonia
 apiSurface: source-clr
-sourceFingerprint: 643b757b77b8845467e74954b49c6b8ee02894fc2019b5f9177fb6b91f5df1a5
+sourceFingerprint: fe71fe2380bba482bcae47cf30de2409221f8ccea55cfe62c83c90af42c330a0
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

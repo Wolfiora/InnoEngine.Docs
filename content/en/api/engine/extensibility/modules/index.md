@@ -14,8 +14,8 @@ Find types in this project category. Each type links to its exact declarations a
 | Type | Purpose |
 | --- | --- |
 | [AssemblyCatalogSnapshot](assemblycatalogsnapshot/index.md) | Represents an immutable view of the assemblies participating in one catalog generation. |
+| [AssemblyClassifier](assemblyclassifier/index.md) | Provides ownership and scope metadata helpers for assemblies participating in the Inno runtime. |
 | [AssemblyDomain](assemblydomain/index.md) | Identifies the ownership and reload boundary of a managed assembly. |
-| [AssemblyExtensions](assemblyextensions/index.md) | Provides ownership and scope metadata helpers for assemblies participating in the Inno runtime. |
 | [AssemblyModuleHandle](assemblymodulehandle/index.md) | Identifies a logical assembly module without retaining its runtime assemblies. |
 | [AssemblyModuleInfo](assemblymoduleinfo/index.md) | Provides neutral diagnostic information about a module in an active or candidate catalog. |
 | [AssemblyModuleStatus](assemblymodulestatus/index.md) | Describes the catalog state of a published assembly module generation. |

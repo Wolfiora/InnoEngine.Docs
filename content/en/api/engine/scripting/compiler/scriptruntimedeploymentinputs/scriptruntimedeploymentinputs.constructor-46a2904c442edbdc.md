@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scripting.Compiler
 apiSurface: source-clr
-sourceFingerprint: b380a46b1673fa64fd3c5f5c5b30ae472b44dc4235f383a48e46fc63b4be0b37
+sourceFingerprint: 2de56da1abc04c7db0c88ef98028e7f6bc78d602dbc94449297483194cd5e891
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,4 @@ outdated: false
 
 ## Exceptions
 
-**Exception `T:System.ArgumentException`:** A directory is empty or is not absolute.
+**Exception `T:System.ArgumentException`:** A directory is empty or relative, or the supplied runtime identifier contains invalid characters.

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Identity
 apiSurface: source-clr
-sourceFingerprint: 3d8fe7d641ee6c410540e480e1df6b62ad5ec5a16b15d538116976d5f48bac08
+sourceFingerprint: 7db36630a7332af5d8c539a25e8b4fa495c26a684726e91ddd1c081bd9358e34
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -31,3 +31,5 @@ outdated: false
 **Exception `T:System.ArgumentNullException`:** Thrown when `obj` is null.
 
 **Exception `T:System.InvalidOperationException`:** Thrown when a different live object is already registered with the resolved persistent identity.
+
+**Exception `T:System.ObjectDisposedException`:** The allocator has retired.

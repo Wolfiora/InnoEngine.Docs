@@ -14,11 +14,8 @@ Find types in this project category. Each type links to its exact declarations a
 | Type | Purpose |
 | --- | --- |
 | [MaterialActionIDs](../../../materialactionids/index.md) | Identifies the Material feature&#39;s presentation-independent editing actions. |
-| [MaterialDocuments](../../../materialdocuments/index.md) | Owns Material authoring sessions; native source editing uses the shared asset draft lifecycle. |
 | [ShaderActionIDs](../../../shaderactionids/index.md) | Defines Shader source operations independent of canvas selection and presentation. |
-| [ShaderDocument](../../../shaderdocument/index.md) | Borrows one active Shader document&#39;s identity and neutral persistence status on the workspace owner thread. |
-| [ShaderDocuments](../../../shaderdocuments/index.md) | Owns Shader source documents, recovery, port interpretation and shared History without a presentation or rendering device. |
-| [ShaderGraphDefinitions](../../../shadergraphdefinitions/index.md) | Owns Shader definition registries and source interpretation independently of documents and presentation. |
+| [ShaderDraftSnapshot](../../../shaderdraftsnapshot/index.md) | Captures a Shader graph and its port diagnostics together for isolated inspection and editing. |
 | [ShaderGraphEdit](../../../shadergraphedit/index.md) | Submits one copied graph candidate with its document, expected revision and user-visible operation name. |
 | [ShaderGraphGroup](../../../shadergraphgroup/index.md) | Stores a caller-owned Shader layout group in neutral graph metadata. |
 | [ShaderGraphInspection](../../../shadergraphinspection/index.md) | Contains provider-free Shader graph port and diagnostic snapshots; no collection can mutate the owning document. |

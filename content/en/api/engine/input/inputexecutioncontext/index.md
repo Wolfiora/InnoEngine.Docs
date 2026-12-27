@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Input
 apiSurface: source-clr
-sourceFingerprint: 2510c02020bf98d187cbd891fab7ad7116480ca4cfa59af69210e2276ff5a0ab
+sourceFingerprint: 705d5ce0d075475ce3d288a76acbde18bf5aaf2af2ed8c4fa666ed8efe74ec12
 contracts:
 - project.inno-input#execution-and-ownership-contract
 

@@ -6,7 +6,7 @@ title: Inno.Editor.Core
 kind: project
 owners:
 - Inno.Editor.Core
-sourceFingerprint: 310be35535edf798517f9db1dae7a81e6b534a8026aeb1bf8f95795e05940e50
+sourceFingerprint: 910d342172bdfa0685d039838a8b949eee9eb6ade79f40e76ffa9455caf0e78d
 contracts:
 - architecture.editor-generations
 - architecture.ownership

@@ -6,7 +6,7 @@ title: Inno.Build.SupportPacks.Core
 kind: project
 owners:
 - Inno.Build.SupportPacks.Core
-sourceFingerprint: 7be25d6768e2eb943293fdadf23a518491aa37e579fe61c1f3c73469c536542f
+sourceFingerprint: 934755b63220f152954ed19ad3dda19932e14b573614b64ea3c5167e761688b7
 contracts: []
 outdatedFor: 1ba3eb889cc5e86d38de96f257a4a856bb61dae69aab3c111f147ac63b191a3c
 

@@ -6,8 +6,9 @@ title: Inno.Text
 kind: project
 owners:
 - Inno.Text
-sourceFingerprint: 82fedcd16ac970afa29541cca058325774426cd74a5538f38369b6d073c349bd
+sourceFingerprint: 022466d7bc7760f0f010700d24b88026f8cbb567668d98b8cce3b3c367377ef3
 contracts: []
+outdatedFor: e430ab64696b5d2f5dd343ad053b8f9a7be2ce2779f1b870a711c5598f686c9d
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

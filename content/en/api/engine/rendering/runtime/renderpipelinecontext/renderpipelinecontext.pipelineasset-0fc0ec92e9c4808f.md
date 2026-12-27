@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: source-clr
-sourceFingerprint: a7ce7a7743650fc97e28623b6e7cd6719122497184f43ab36c43768752a8656c
+sourceFingerprint: be1a447fa769da103cbd54f54afcda29022d365c5e1ae6e952eede2d5d523d55
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+Read extension settings through the generation's Configure hook. The canonical asset can contain a candidate revision while this request uses the last successfully configured generation.

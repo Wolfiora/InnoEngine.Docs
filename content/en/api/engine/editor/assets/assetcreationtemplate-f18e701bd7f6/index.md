@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Assets
 apiSurface: source-clr
-sourceFingerprint: ca1ebf9f64f9860d160181f30396e0cf042e7734dfbc64a95e462793660641ed
+sourceFingerprint: 032f21b50e45e5d4b688319441e2408583d5318dd16c9859d41634108cf1abb3
 contracts:
 - project.inno-editor-assets
 

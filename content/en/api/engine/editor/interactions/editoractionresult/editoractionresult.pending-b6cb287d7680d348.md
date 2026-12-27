@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: b66ebdf381f6441a8160b58fb95dfbeaaced08a7fc78a232a252237485706625
+sourceFingerprint: e67acb473664b8b3e279823d22d85712651fdd771bc282cbc5572a12036ad454
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,8 +18,12 @@ outdated: false
 
 ## Parameters
 
-**Parameter `completion`:** The owner-thread task producing the final result; it must not produce another running result.
+**Parameter `completion`:** The task producing the final result; it must not produce another running result.
 
 ## Returns
 
 A running result that transports wait on until `completion` finishes.
+
+## Remarks
+
+Routed actions translate cancellation and faults into terminal results and publish diagnostics on the Editor owner thread.

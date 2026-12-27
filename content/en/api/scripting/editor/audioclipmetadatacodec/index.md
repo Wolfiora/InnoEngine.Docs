@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Audio
 apiSurface: editor-script
-sourceFingerprint: faf8c615bc073cfc89067889cf10ea4208adc245123db8fe09dd663959d626cc
+sourceFingerprint: ec72d5f5d5d929f9476bb6b56fe2022a8c60657498f43d8d4a4bcfd78ec16b77
 apiScope: Editor
 contracts: []
 

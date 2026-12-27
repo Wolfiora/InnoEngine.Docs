@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Storage
 apiSurface: source-clr
-sourceFingerprint: a49e3a1f3100485a74b75c9bca8e08c3c745fcee42ae5c2547a9dc862856ecc4
+sourceFingerprint: 70e1cef8d2324904eba3a847a20070adb8ea99c23672a5c09405488a8a01b680
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

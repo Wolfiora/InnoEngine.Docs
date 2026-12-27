@@ -6,7 +6,7 @@ title: Inno.Editor.ProjectTests
 kind: project
 owners:
 - Inno.Editor.ProjectTests
-sourceFingerprint: 9e4182e50524fa4c839b8793bb494d6653d034a82de3cf706f5c403ade88a33c
+sourceFingerprint: af82845a90941f4bc8442d382911c8e8bae90819d00d1c38955706685c625174
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -23,9 +23,13 @@ outdated: false
 
 Marks a public method as a project Editor test that runs without a runtime world.
 
+### Inno.Editor.ProjectTests.EditorTestCommand (engine)
+
+Identifies a catalog operation and its optional structured argument and exact scene target.
+
 ### Inno.Editor.ProjectTests.EditorTestContext (engine)
 
-Gives an Editor test access to the shared action and query catalog and the open Edit scenes.
+Gives an Editor test a scene snapshot and generation-bound operations on the workspace owner.
 
 ### Inno.Editor.ProjectTests.EditorTestResult (engine)
 
@@ -47,6 +51,10 @@ Marks a public method as a project Play test that runs against a paused, seeded 
 
 Drives the paused preview world of a Play test through the shared `runtime/input` and `preview/step` actions.
 
+### Inno.Editor.ProjectTests.ProjectTestWorker (engine)
+
+Owns discovery and execution of one verified script generation in an authenticated project test process.
+
 ### Inno.Editor.ProjectTests.TestAssert (engine)
 
 Reports project test failures with readable messages.
@@ -59,9 +67,13 @@ Signals a failed project test assertion.
 
 Marks a public method as a project Editor test that runs without a runtime world.
 
+### InnoEditor.PlayMode.EditorTestCommand (Editor)
+
+Identifies a catalog operation and its optional structured argument and exact scene target.
+
 ### InnoEditor.PlayMode.EditorTestContext (Editor)
 
-Gives an Editor test access to the shared action and query catalog and the open Edit scenes.
+Gives an Editor test a scene snapshot and generation-bound operations on the workspace owner.
 
 ### InnoEditor.PlayMode.EditorTestResult (Editor)
 

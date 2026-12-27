@@ -21,6 +21,7 @@ Find types in this project category. Each type links to its exact declarations a
 | Type | Purpose |
 | --- | --- |
 | [IUIBackend](iuibackend/index.md) | Defines the replaceable document, layout, input, and draw-geometry backend boundary. |
+| [IUIInspection](iuiinspection/index.md) | Optional on-demand inspection of a retained UI without consuming input or advancing layout. |
 | [IUIService](iuiservice/index.md) | Provides retained-mode documents and backend-neutral UI frames to scripts and rendering plugins. |
 | [UI](ui/index.md) | Provides script-friendly retained-mode UI operations. |
 | [UIBackendCapabilities](uibackendcapabilities/index.md) | Describes optional behavior implemented by one UI backend generation. |
@@ -36,6 +37,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [UIDocumentLanguageID](uidocumentlanguageid/index.md) | Identifies a document source language independently from any UI backend implementation. |
 | [UIDocumentSource](uidocumentsource/index.md) | Contains immutable text in one explicitly selected UI document language. |
 | [UIDrawCommand](uidrawcommand/index.md) | Describes one draw of a previously published mesh. |
+| [UIElementSnapshot](uielementsnapshot/index.md) | One element in the current layout. Indices are meaningful only within the captured frame. |
 | [UIEvent](uievent/index.md) | Describes one queued document event after a context update. |
 | [UIEventType](uieventtype/index.md) | Identifies one document event made visible to game code. |
 | [UIExecutionContext](uiexecutioncontext/index.md) | Binds one UI service to the current asynchronous execution context. |

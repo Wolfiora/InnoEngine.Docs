@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 3312512d15a6dfc35888d71d85177e10818042201d4da41766f4744b9f9cb116
+sourceFingerprint: ff13c7fb5b449c5cbd48c43876d70f73d28318fff9fbe9e55f6580a7721921ba
 apiScope: Editor
 contracts: []
 
@@ -23,8 +23,12 @@ outdated: false
 
 ## Parameters
 
-**Parameter `module`:** Receives the live module when available. Use it within the current callback.
+**Parameter `module`:** Receives the live module when available; otherwise `null`.
 
 ## Returns
 
 Whether a module was found in the current generation.
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** The match is ambiguous or starting the requested module would create a dependency cycle.

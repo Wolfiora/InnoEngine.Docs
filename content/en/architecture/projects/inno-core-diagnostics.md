@@ -6,9 +6,9 @@ title: Inno.Core.Diagnostics
 kind: project
 owners:
 - Inno.Core.Diagnostics
-sourceFingerprint: 8654c06a72a025cb41ee5ffb55beaa09c47bb7609ec35b3f5d25f7350038fcf7
+sourceFingerprint: 3d0558bffc0db965cbcbf3ffa43da736563371ff3e74dc659492eb4bd228fd07
 contracts: []
-outdatedFor: e2b7e78dcea53935130093c340688b3212c3c5b49696584c806a4e46cf559280
+outdatedFor: 9bc8a55c20aa231af2a60fd696fff3b9c28d79a91b83f73a3b4ede875fca219e
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

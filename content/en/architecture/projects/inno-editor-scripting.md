@@ -6,7 +6,7 @@ title: Inno.Editor.Scripting
 kind: project
 owners:
 - Inno.Editor.Scripting
-sourceFingerprint: e430cb0402712defa8635e3487417a6d4213d8a6b2ac05815f6104b60e8969c8
+sourceFingerprint: 26be87fda8fa0bb6461743bc2daa8d46cc09bd11a00bfe36e14d81f9722b1934
 contracts: []
 outdatedFor: 1279222663a0730f6e32884a408fb52a5c5a9dc2db99bc040c5e376fabc23b76
 

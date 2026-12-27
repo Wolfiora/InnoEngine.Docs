@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: source-clr
-sourceFingerprint: 7453f82fade2f16925607d08ba0bd6dc55c50d82d4cf2416863610e93493b39a
+sourceFingerprint: ec237cd90c71689cabba15ba59c949e7de5d478b75ed3a780c48bf3d0779f288
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,4 +22,4 @@ outdated: false
 
 **Parameter `makeActive`:** Whether the loaded scene becomes active.
 
-**Parameter `initialize`:** Optional synchronous initialization before publication and activation callbacks. The scene must be unloaded; edit its members without loading it elsewhere or retaining it. Failure destroys the candidate and preserves previously loaded scenes. The callback runs in the caller's session execution scope.
+**Parameter `initialize`:** Optional synchronous initialization before publication and activation callbacks. The scene must be unloaded; edit its members without loading it elsewhere or retaining it. Failure destroys the candidate and preserves previously loaded scenes. The callback runs in the target world's execution scope. A successful candidate becomes visible through loaded-scene and committed-member queries after activation returns.

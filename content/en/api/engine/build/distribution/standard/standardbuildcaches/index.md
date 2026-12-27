@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.Distribution.Standard
 apiSurface: source-clr
-sourceFingerprint: 9fc3dd46a853db6c5ea122637c1ee9cfdae25cd70d4a7cf0c1106a8cfd0dbeda
+sourceFingerprint: 1a254c042c63f352ae7e6169d01b36929a8ef45dc7dbc2ee706a705258d6a323
 contracts:
 - project.inno-build-distribution-standard#cache-and-workspace-ownership
 

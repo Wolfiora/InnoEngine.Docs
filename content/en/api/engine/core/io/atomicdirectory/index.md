@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.IO
 apiSurface: source-clr
-sourceFingerprint: a957076534f7dc7ca14d20789064d33ba36de2345b3f3b89b0754becf642d086
+sourceFingerprint: 0f0233546fd9533045c0edb8956d8725850f3e086808c06d1996310f484b8362
 contracts:
 - project.inno-core-io#publication-and-ownership-contract
 

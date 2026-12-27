@@ -18,5 +18,4 @@ Find types in this project category. Each type links to its exact declarations a
 | [PublishTaskHostTask](publishtaskhosttask/index.md) | Publishes one immutable task runtime per content identity before a build loads its private closure. This bootstrap depends only on filesystem primitives and never loads the task runtime being built. |
 | [RegisterTaskPublisherTask](registertaskpublishertask/index.md) | Registers the lightweight publisher&#39;s process owner before any task uses its private load directory. |
 | [RestoreOwnedProjectTask](restoreownedprojecttask/index.md) | Coordinates SDK restore writes for explicitly selected project closures. Parent solution entry points are excluded from these owned restores. |
-| [TaskRuntimeBootstrapOwner](taskruntimebootstrapowner/index.md) | Claims bootstrap storage before SDK compilation without depending on the full task runtime. |
 

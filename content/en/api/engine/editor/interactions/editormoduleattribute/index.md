@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 2eeb7203be7a67c8bdae5810112bf06db97ee26ac0e3223dbdf073c89941a662
+sourceFingerprint: 4cae63f4d9864c4a89c59b2379ab755d608e70f75d018e3d44b7f9183012069e
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+The editor derives start, update and stop order from the modules that each start callback requests through `T:Inno.Editor.Interactions.IEditorModules`. Declared dependencies also apply.

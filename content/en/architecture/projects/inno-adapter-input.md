@@ -6,9 +6,9 @@ title: Inno.Adapter.Input
 kind: project
 owners:
 - Inno.Adapter.Input
-sourceFingerprint: 43a1bac872a8482cca694da5e466d6d7d1afeb4fe2f469c8df48be52d616e6c3
+sourceFingerprint: c6620cdfd324482546ea89bf0af9e50c73756f8334263fe42aad9dc222a147b0
 contracts: []
-outdatedFor: 3004f9830fe463c5a8615180fbfc20aae2990a21e1ec37454a52a0e95e544a83
+outdatedFor: c0672983bd06303623470056bf93b3a19073b29f775ff2a245fcbf5fa31b1159
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

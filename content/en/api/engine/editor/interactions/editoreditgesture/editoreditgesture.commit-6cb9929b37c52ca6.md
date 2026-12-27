@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 86689805ee17a7a57cfaac9683aad2cdd5602cf7469eeb921372fbc3de1a1bc4
+sourceFingerprint: 41e973ee3332865022b1ce13a0a38aba000027c8cfdfb70374777f772b8c2732
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,6 +15,10 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Returns
+
+The committed result, including an asynchronous receipt for a deferred owner.
 
 ## Exceptions
 

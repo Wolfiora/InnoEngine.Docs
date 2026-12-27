@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Jobs
 apiSurface: source-clr
-sourceFingerprint: eb065308b8733b7e9317f6db1a9b3b67a3cdf5d8cbc839d26d423ba5f2760fc5
+sourceFingerprint: 56994d5b742233484b44b6f1484a47e56860e81599751f73a2cd5e16c68b2e1f
 contracts:
 - project.inno-core-jobs#frame-and-queue-contract
 

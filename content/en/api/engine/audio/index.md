@@ -47,18 +47,21 @@ Find types in this project category. Each type links to its exact declarations a
 | [AudioDeviceVoiceHandle](audiodevicevoicehandle/index.md) | Identifies a backend voice allocation, distinct from a service&#39;s preparing playback handle. |
 | [AudioDistanceModel](audiodistancemodel/index.md) | Selects the distance attenuation model for one spatial voice. |
 | [AudioEmitterSnapshot](audioemittersnapshot/index.md) | Describes one immutable source playback request produced by a content provider. |
-| [AudioExecutionContext](audioexecutioncontext/index.md) | Binds one host-owned audio service to the current asynchronous execution context. |
+| [AudioExecutionContext](audioexecutioncontext/index.md) | Binds one session-owned audio service to the current asynchronous execution context. |
 | [AudioListenerHandle](audiolistenerhandle/index.md) | Identifies one spatial listener within a device generation. |
 | [AudioListenerSnapshot](audiolistenersnapshot/index.md) | Describes one immutable listener candidate produced by a content provider. |
 | [AudioListenerState](audiolistenerstate/index.md) | Contains one listener transform used by backend spatialization. |
 | [AudioMixer](audiomixer/index.md) | Contains one validated backend-neutral mixer graph. |
-| [AudioMixerAsset](audiomixerasset/index.md) | Selects a mixer extension and ordered features without defining a game-specific mixing model. |
+| [AudioMixerAsset](audiomixerasset/index.md) | Stores authored bus routing and selects the extensions that contribute to the mixer graph. |
 | [AudioMixerBuilder](audiomixerbuilder/index.md) | Builds and validates an open backend-neutral mixer graph. |
+| [AudioMixerBusConfiguration](audiomixerbusconfiguration/index.md) | Stores the authored routing and initial controls for one mixer bus. |
+| [AudioMixerBusState](audiomixerbusstate/index.md) | Captures one active mixer bus and its current control state without exposing handles or processors. |
 | [AudioMixerExtension](audiomixerextension/index.md) | Builds a base mixer graph on the host control thread. |
 | [AudioMixerExtensionAttribute](audiomixerextensionattribute/index.md) | Marks a reloadable extension that creates the base audio mixer graph. |
 | [AudioMixerFeature](audiomixerfeature/index.md) | Contributes optional buses and processors to a candidate mixer graph. |
 | [AudioMixerFeatureConfiguration](audiomixerfeatureconfiguration/index.md) | Stores one ordered mixer feature selection using only stable data. |
 | [AudioMixerFeatureExtensionAttribute](audiomixerfeatureextensionattribute/index.md) | Marks a reloadable extension that contributes to an audio mixer graph. |
+| [AudioMixerProcessorConfiguration](audiomixerprocessorconfiguration/index.md) | Stores one ordered authored instance of an audio processor. |
 | [AudioParameterID](audioparameterid/index.md) | Identifies one processor parameter without imposing a processor-specific enum. |
 | [AudioPlaybackState](audioplaybackstate/index.md) | Describes the observable lifecycle of one playback voice. |
 | [AudioPlayOptions](audioplayoptions/index.md) | Contains immutable parameters used to create one playback voice. |

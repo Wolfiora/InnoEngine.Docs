@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 54d64d0a32118e6e412ba4f79ab8ee8887d2d727e8e3be7c7eed2dbc20116b06
+sourceFingerprint: df0f9678dd6264586618feab5d4230efcbe5c4c5d743dcb2a2be82166bb46bc8
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -25,3 +25,5 @@ outdated: false
 **Parameter `fraction`:** The completed fraction of the operation.
 
 **Parameter `canCancel`:** Whether this operation currently accepts cancellation.
+
+**Parameter `title`:** An optional stage title that overrides the modal title for the current snapshot.

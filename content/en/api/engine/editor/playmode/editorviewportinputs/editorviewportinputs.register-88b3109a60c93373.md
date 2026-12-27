@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.PlayMode
 apiSurface: source-clr
-sourceFingerprint: f4a5bd4f74af5fb7427e00cd869454607d16e62b34d7a9a1f1957bc2f9beee29
+sourceFingerprint: 47dee40c5bde3034d62ddbe5af2fc8cbfb33ba4f56a8fbd3d43618e714e45080
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -32,4 +32,6 @@ A lease that removes routing and releases held input before returning.
 
 ## Exceptions
 
-**Exception `T:System.InvalidOperationException`:** The identity is already registered or the calling thread is wrong.
+**Exception `T:System.InvalidOperationException`:** The identity is registered, being registered or retiring, or the calling thread is wrong.
+
+**Exception `T:System.ObjectDisposedException`:** The host has disposed its input endpoints.

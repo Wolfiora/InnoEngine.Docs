@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Application
 apiSurface: source-clr
-sourceFingerprint: 82bc08d4d948202b1873fdfa10225d4fba09aa60483f9bdd25903805a4060e2d
+sourceFingerprint: 7539fa8a0d6fe5f2a14e61681bfc909b321f37ca30279a1369fe4153c7d63611
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,6 +18,6 @@ outdated: false
 
 ## Parameters
 
-**Parameter `output`:** The import output writer that receives runtime data and dependency declarations.
+**Parameter `output`:** The import output writer that receives renderer data and dependency declarations.
 
 **Parameter `logicalSize`:** The logical size consumed by draw; ownership remains with the caller unless explicitly stated otherwise.

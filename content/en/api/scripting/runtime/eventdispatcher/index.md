@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Events
 apiSurface: editor-script
-sourceFingerprint: 59743c22071a7210417ef20d70fdd635d7ac34294593184731b23c005bb4f37d
+sourceFingerprint: 42302c58e301a49f9c995ad0d828b89139f00a47a1ff8b8b363fd79cd67368f6
 apiScope: Runtime
 contracts:
 - manual.scripting.use-script-api

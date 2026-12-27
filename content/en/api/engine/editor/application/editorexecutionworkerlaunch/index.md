@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Application
 apiSurface: source-clr
-sourceFingerprint: 2ed736f235bb4f1f49c699849fbb22b8743777bd29091d28bf2f8261a9a35794
+sourceFingerprint: b66f896476143744275e4d9771f66f77898b56d25f9f85973d04123a7f0d9135
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -21,3 +21,7 @@ outdated: false
 **Parameter `productBuildID`:** The build identity used by both ends of the private connection.
 
 **Parameter `createStartInfo`:** Creates fresh launch options for the opened project. The supervisor appends the worker role.
+
+**Parameter `receivePresentation`:** Consumes platform presentation metadata from the authenticated worker. The process is borrowed during the callback.
+
+**Parameter `retirePresentation`:** Releases pending platform presentation for a generation after its process exits.

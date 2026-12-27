@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: editor-script
-sourceFingerprint: 0b015c01051b744493e44d06164d66d689fa04978de7601588ddbc5474f15d4c
+sourceFingerprint: b6b21038396b10e10a4c0c22579abd81793c798dd8da667590e51f3e546493c9
 apiScope: Runtime
 contracts: []
 
@@ -16,3 +16,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** No rendering runtime is bound to this execution scope.

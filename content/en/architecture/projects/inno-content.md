@@ -6,7 +6,7 @@ title: Inno.Content
 kind: project
 owners:
 - Inno.Content
-sourceFingerprint: 880d6040cd1afffec0d00fff318da46e35e64a9ad9600ac9c8c6b025991b2d0a
+sourceFingerprint: 2df61f3eb2544a12ab020ea6beb2aef9bba44f110483fda41ed6e8dd7fef7ce4
 contracts: []
 outdatedFor: 8a223347e49af74348ad5e6f43b4d3ece77ef4de98a2fdfd3c43cddb2469dd51
 

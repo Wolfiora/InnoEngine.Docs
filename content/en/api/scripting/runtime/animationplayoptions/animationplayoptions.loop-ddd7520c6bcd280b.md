@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Animation
 apiSurface: editor-script
-sourceFingerprint: c5176552aa1679bb71d1a858ba97f8692b35740d5adf7dc9fdd64937f9e05e04
+sourceFingerprint: 05cfc8904f160b242e2155e1e9b7eb06b1b79b22580f6f17cf6ca4e67433859d
 apiScope: Runtime
 contracts: []
 
@@ -16,3 +16,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+Controllers use each authored motion's loop setting and remain live for future transitions until stopped.

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: editor-script
-sourceFingerprint: a9d1e6bda794de7f108516be17229d7f9196241a47007cf5f3535090d3bf9a18
+sourceFingerprint: 565aaffa49540a50b4f65e651d1149dca4cbbc18b1d77c1c60a00e90ef3e5590
 apiScope: Runtime
 contracts: []
 
@@ -16,3 +16,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+The sink may only be used on the rendering thread during the provider callback. Requests from one callback are admitted together after it completes successfully.

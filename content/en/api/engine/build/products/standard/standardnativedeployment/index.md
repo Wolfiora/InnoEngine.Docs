@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.Products.Standard
 apiSurface: source-clr
-sourceFingerprint: 14adcea099e0bc0d064c5080d00433a20d468eef5521d8c451f75ffb16a220cb
+sourceFingerprint: 227573cd3d25057c9ee6bc4c9843e3553d958244ab30cf978033200756cdd36b
 contracts:
 - project.inno-build-products-standard
 

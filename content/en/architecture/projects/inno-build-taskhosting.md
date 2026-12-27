@@ -6,8 +6,9 @@ title: Inno.Build.TaskHosting
 kind: project
 owners:
 - Inno.Build.TaskHosting
-sourceFingerprint: 64f9c6e5a60f3013cc547c1a31dca55da20fc17b2fa02a383a40570d875d58d7
+sourceFingerprint: c71aa2d0f3a7ce2ab9100fec547da8c549d2a475deea2bbba1f2b3f68be6f97e
 contracts: []
+outdatedFor: b988fb72de5dc09ed62aef8daddb444c49c230312ba6dba54859be8c7a740285
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

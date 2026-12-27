@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Animation
 apiSurface: editor-script
-sourceFingerprint: 2e89b60cab715ae96dd82afeeaf8b8433c22bd5311041e8993dc6b6d59924d4c
+sourceFingerprint: 50997b50b1df7211e4e86aa8383871c16dabb7fee85eea3abf634588cea8784f
 apiScope: Runtime
 contracts: []
 

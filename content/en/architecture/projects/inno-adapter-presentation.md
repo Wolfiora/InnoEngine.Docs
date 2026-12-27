@@ -6,7 +6,7 @@ title: Inno.Adapter.Presentation
 kind: project
 owners:
 - Inno.Adapter.Presentation
-sourceFingerprint: 9ba24469d9621f71be1fba50d5e2479c786f6163d660fdbd56889b9da4074af4
+sourceFingerprint: 05d06001cb74fb204492f0dfdf85ca96d6425872d58a2357deca4a2601886c0d
 contracts: []
 outdatedFor: 650a1735778adf3e76e6398bc82450120a4ff3667e404841998acd54479d541c
 

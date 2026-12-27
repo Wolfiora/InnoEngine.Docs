@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Adapter.Default
 apiSurface: source-clr
-sourceFingerprint: 468d60a082608099a15bac0d7d2473dd5c6b0629e965fd447d5c3473ab1a7c3f
+sourceFingerprint: ba15d50312ed082cd46773ac15d761c6c91d3cd9008947e29f68804cf819a1b8
 contracts:
 - project.inno-adapter-default
 

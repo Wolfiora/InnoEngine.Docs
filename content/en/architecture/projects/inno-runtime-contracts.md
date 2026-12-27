@@ -6,9 +6,9 @@ title: Inno.Runtime.Contracts
 kind: project
 owners:
 - Inno.Runtime.Contracts
-sourceFingerprint: 4019754541cf779a74a32e0387ac5866f737b7f12c266296ee20d9bbe06bd9c9
+sourceFingerprint: 02e2500f64a741c67a7ac8a61dbc960d0001d9b5d3084cd2b388c8b7f4e749a7
 contracts: []
-outdatedFor: c7dc812db4c57af5d01dfd74f2c0b297f7a0ef100818e569ae2fa11c2199fd5f
+outdatedFor: a6da459e2129028ff8365edcd4897ee76c5350116e9e9e41b2bcaef670081898
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

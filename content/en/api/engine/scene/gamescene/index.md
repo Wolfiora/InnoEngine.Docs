@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: source-clr
-sourceFingerprint: 9f0482cbee2ef0e64e56a1d572ff4ba7f75a1537f64e7d6c86c73232d08e4d43
+sourceFingerprint: 13831f362d4726be7bbc9e09d6044d59ab75598706e8444eed0b0b5598ebf286
 contracts:
 - project.inno-scene#scene-ownership-contract
 
@@ -17,3 +17,7 @@ description: null
 outdated: false
 aliases: []
 ---
+
+## Remarks
+
+Create and remove members within the owning session's execution scope. Scene-wide object and component queries expose committed additions after the current scene lifecycle stage. References to removed members become unavailable immediately. The returned members expose live values on the owner thread.

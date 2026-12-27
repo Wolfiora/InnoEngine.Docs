@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Audio
 apiSurface: source-clr
-sourceFingerprint: b94447aef257f0bdea06f40fd10d8460a083cb7f0ad16ab7c4b610887e06d612
+sourceFingerprint: 57285a6aad54281ab1bc6c1ebb8d36cc4662fccfe76e9a5be69a969aa3b2038b
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -20,7 +20,7 @@ outdated: false
 
 **Parameter `types`:** Active type catalog used for provider and mixer extension generations.
 
-**Parameter `artifacts`:** Authoring artifact lookup shared by Edit and isolated Play sessions.
+**Parameter `artifacts`:** Authoring artifact lookup used by Edit and local Preview sessions.
 
 **Parameter `diagnostics`:** Shared Editor diagnostic hub that owns current audio issues.
 

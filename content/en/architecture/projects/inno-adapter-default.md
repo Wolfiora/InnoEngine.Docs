@@ -6,9 +6,9 @@ title: Inno.Adapter.Default
 kind: project
 owners:
 - Inno.Adapter.Default
-sourceFingerprint: eabf80b392e2bbfcc6832a791901485c26ca9555aa6115c708e928fd7c5df77e
+sourceFingerprint: 3ff970157bc4836c8f1e6bf33e1ef38ec31cb99c9270109723dbce90a1588ca0
 contracts: []
-outdatedFor: c6ce21e51c8765322b978ee1b0484d89386ff0a6eced7ef2d0320ddbf1a53fba
+outdatedFor: 35b8fa9c53dc983ec5e3b8d27ae947f3284bf172af7a2b1451c359271d47aaaa
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

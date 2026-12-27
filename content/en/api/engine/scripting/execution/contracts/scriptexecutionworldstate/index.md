@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scripting.Execution.Contracts
 apiSurface: source-clr
-sourceFingerprint: 2c9e1add3fd5f027128a6c94f4f82a38afd1b2f9caa4028cc2bc29da205eb4f4
+sourceFingerprint: b2d6f301d83b989106dc59c12d9fca0071eece8574e53c321fdc2807e8162776
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,7 +22,7 @@ outdated: false
 
 **Parameter `randomSeed`:** The seed of the world's current random stream.
 
-**Parameter `isPaused`:** Whether the runtime clock has paused scaled simulation.
+**Parameter `isPaused`:** Whether the execution clock is stopped or the runtime has paused scaled simulation.
 
 **Parameter `activeSceneID`:** The persistent identity of the active scene, if there is one.
 

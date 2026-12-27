@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.Toolchains
 apiSurface: source-clr
-sourceFingerprint: 6270eb71fe820c5d0aaca85f793433f6148851d94944ad06748ec48013a8e922
+sourceFingerprint: 30ed1f339dde05321c1adf643b195cee30096e6a469f613d77e00f6972f94d97
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,4 @@ outdated: false
 
 **Exception `T:System.ArgumentNullException`:** Either collection is null.
 
-**Exception `T:System.ArgumentException`:** A generation or protection entry is null.
+**Exception `T:System.ArgumentException`:** A generation or protection entry is null, or the same owner is supplied twice.

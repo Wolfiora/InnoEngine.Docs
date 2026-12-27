@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.ProjectTests
 apiSurface: editor-script
-sourceFingerprint: 03bd4ee8e067a4a8010c589375b7afb71e9951645bf8cc0f9b1d3fcb14e72b7b
+sourceFingerprint: 339dfbe6866c7ac9980833d08400b75851b22a5316e1f636b53f92c021c845f1
 apiScope: Editor
 contracts: []
 

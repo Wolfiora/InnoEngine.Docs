@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scripting.Execution.Contracts
 apiSurface: source-clr
-sourceFingerprint: 2353b0ffaf30b1dff79353b5152b4b286f757a44215a6a0f3e283f1848ce7746
+sourceFingerprint: fa7dee6afc2f4ef2bb6528200209ca2055865b816b2c67c3f872441d7bbb9a47
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

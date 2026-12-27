@@ -15,6 +15,7 @@ Find types in this project category. Each type links to its exact declarations a
 | --- | --- |
 | [GraphicsSettings](../../../graphicssettings/index.md) | Exposes current rendering configuration and immutable device state. |
 | [IPreparedViewDrawable](../../../ipreparedviewdrawable/index.md) | Encodes a resource-ready draw into the owning model&#39;s scene pass. |
+| [IProjectedPointerTarget](../../../iprojectedpointertarget/index.md) | Maps local surface coordinates back to a visible output point for UI inspection. |
 | [IRenderModel](../../../irendermodel/index.md) | Builds view requests from host output sessions without owning a host window. |
 | [IRenderRequestSink](../../../irenderrequestsink/index.md) | Accepts rendering-model-neutral requests without exposing runtime or backend ownership. |
 | [IRenderResourceService](../../../irenderresourceservice/index.md) | Resolves neutral assets and provider-owned uploads into opaque resources for the active device generation. |

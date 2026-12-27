@@ -16,6 +16,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [AvaloniaEditorDesktop](avaloniaeditordesktop/index.md) | Hosts the Editor on the desktop application&#39;s main thread. |
 | [AvaloniaEditorPanel](avaloniaeditorpanel/index.md) | Hosts one Avalonia view per visible interval of an interactive Editor panel. |
 | [AvaloniaEditorRuntime](avaloniaeditorruntime/index.md) | Presents an active interaction runtime in an Avalonia workbench. |
+| [AvaloniaExecutionSurface](avaloniaexecutionsurface/index.md) | Provides the worker&#39;s primary surface to the platform renderer without creating an input endpoint. |
 | [AvaloniaInspectorControls](avaloniainspectorcontrols/index.md) | Creates shared presentation controls for Inspector and Settings content. |
 | [AvaloniaPlatformProvider](avaloniaplatformprovider/index.md) | Connects the Editor&#39;s platform session to the Avalonia desktop dispatcher. |
 | [AvaloniaPresentationProvider](avaloniapresentationprovider/index.md) | Binds the Editor presentation to the platform window supplied by the Avalonia dispatcher. |
@@ -28,4 +29,6 @@ Find types in this project category. Each type links to its exact declarations a
 | [AvaloniaStateGraphNode](avaloniastategraphnode/index.md) | Describes a state to present on the shared graph canvas. |
 | [AvaloniaTimeline](avaloniatimeline/index.md) | Displays a frame ruler, playhead and one lane of keys for an editor document. The caller owns playback, document edits and history. |
 | [AvaloniaViewPanel&lt;TView&gt;](avaloniaviewpanel/index.md) | Creates an Avalonia control when an Editor panel opens. |
+| [AvaloniaViewportComposition](avaloniaviewportcomposition/index.md) | Holds the drawing surface and its in-flight transfer for an Avalonia viewport. |
+| [AvaloniaWorkerOutput](avaloniaworkeroutput/index.md) | Adapts one platform worker output to an Avalonia window on its dispatcher. |
 

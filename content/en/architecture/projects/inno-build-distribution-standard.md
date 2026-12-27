@@ -6,9 +6,9 @@ title: Inno.Build.Distribution.Standard
 kind: project
 owners:
 - Inno.Build.Distribution.Standard
-sourceFingerprint: a552b80f0063ced04a2db86f8a2fdb775d6e3e17508e8bede007dfa5b3f70196
+sourceFingerprint: f886cdd6310749a4333af51df55f1a16bde6d621254afe264ba0b8883dab2961
 contracts: []
-outdatedFor: 6768bb7157492f58d7c67a813a7713615c20df37d5782941afba00e00645793f
+outdatedFor: a11108510cda09248a1b8ef3603d95de53022a0b1e8e89a76b748ae1fd3a4bbf
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

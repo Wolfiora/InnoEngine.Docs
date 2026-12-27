@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Assets
 apiSurface: editor-script
-sourceFingerprint: 409a34b442f6b3a11e6a1f53efd19f288f1433c187b80c51bc5a527e9a99d20c
+sourceFingerprint: 32e2d55db95215e0499da9aac3515be5a9f7dae58fbf4bd11debc4f2dfd8efc0
 apiScope: Editor
 contracts: []
 

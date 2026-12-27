@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scripting.Reload
 apiSurface: source-clr
-sourceFingerprint: d06e13823b9930f8211174d33730c72ec3d10641463aef25ed4c634a9dcc38af
+sourceFingerprint: 09e8d396b3d8ebf169461f8c22d78865e6938e125d5b696a62622516932bbc5e
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

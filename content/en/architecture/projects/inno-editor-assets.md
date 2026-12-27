@@ -6,7 +6,7 @@ title: Inno.Editor.Assets
 kind: project
 owners:
 - Inno.Editor.Assets
-sourceFingerprint: 3d8233cea67d2de31b8eb31bbb61df9081aea973b1537fe401e59cf7f2c2a07a
+sourceFingerprint: 5ec8840b0a88d8fc2de62e5c6574844549b64aba8250eb5f0a80e23c75922d84
 contracts: []
 outdatedFor: 1e5b7e56f3bf0ab3ddc34c33244a4e90e80b39d5f039631397742faa246b7283
 

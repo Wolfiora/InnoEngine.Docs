@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.ScriptExecution
 apiSurface: source-clr
-sourceFingerprint: fa1440f07b4df9a09fc1d242c0c6807f0bf37d3da44a9de11f0e3c75df5e7582
+sourceFingerprint: c5a561bc8e1ec23d5d05da4620c7746d6f57654e4be7bb77a133a252c7db3d84
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Parameters
+
+**Parameter `animation`:** Optional checkpoint implementation. By default the worker uses each world's Animation module.

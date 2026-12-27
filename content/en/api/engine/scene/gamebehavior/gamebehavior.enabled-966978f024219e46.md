@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: source-clr
-sourceFingerprint: 2d1a8cf76d54d7bc01682b2e1948ca862148cf1f7d49c18bb078687a5820fad0
+sourceFingerprint: 91791e8e63043123744dc664e9010f45daff641d9e95d4f56c1bc5b01b1fba91
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,6 +15,10 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** Thrown when attempting to disable the mandatory `T:Inno.Scene.Components.Transform`.
 
 ## Remarks
 

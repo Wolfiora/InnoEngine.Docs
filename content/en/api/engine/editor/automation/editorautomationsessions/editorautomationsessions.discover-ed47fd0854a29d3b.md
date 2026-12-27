@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Automation
 apiSurface: source-clr
-sourceFingerprint: c7f80669af8326362d1e2bfa93917c6a7a52f2193750974d40e40812fa8d9cd1
+sourceFingerprint: 085ec0e3fea95cbc411be3637b740afad2119da0d3167865890f81fbca4c9abc
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

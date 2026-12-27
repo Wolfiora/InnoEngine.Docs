@@ -13,12 +13,12 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
-| [IRuntimeSubsystem](../../../iruntimesubsystem/index.md) | Participates in the ordered lifecycle of one isolated runtime session. |
+| [IRuntimeContent](../../../iruntimecontent/index.md) | Provides content from the owner&#39;s current deployment. |
+| [IRuntimeModules](../../../iruntimemodules/index.md) | Provides read-only access to the current owner&#39;s modules. |
+| [RuntimeContext](../../../runtimecontext/index.md) | Exposes only foundation services and owner metadata, never a complete RuntimeSession or domain service locator. |
 | [RuntimeFixedFrame](../../../runtimefixedframe/index.md) | Provides immutable timing state to one deterministic fixed simulation step. |
 | [RuntimeFrame](../../../runtimeframe/index.md) | Provides immutable timing state to one variable runtime frame. |
-| [RuntimeSubsystem](../../../runtimesubsystem/index.md) | Enforces one control-thread lifecycle while derived runtimes compose their own domain services. |
-| [RuntimeSubsystemAttribute](../../../runtimesubsystemattribute/index.md) | Declares the stable identity, owner and dependencies of a runtime subsystem class. |
-| [RuntimeSubsystemContext](../../../runtimesubsystemcontext/index.md) | Exposes only foundation services and owner metadata, never a complete RuntimeSession or domain service locator. |
-| [RuntimeSubsystemLifetime](../../../runtimesubsystemlifetime/index.md) | Identifies the exclusive owner that creates and retires a stable engine subsystem. |
-| [RuntimeSubsystemRequirement](../../../runtimesubsystemrequirement/index.md) | Selects startup failure behavior without changing runtime-frame or retirement error semantics. |
+| [RuntimeModule](../../../runtimemodule/index.md) | Owns the state of one world and fixed simulation steps. Declare a stable ID with T:InnoEngine.Runtime.RuntimeModuleAttribute. |
+| [RuntimeModuleAttribute](../../../runtimemoduleattribute/index.md) | Registers a T:InnoEngine.Runtime.RuntimeModule for each runtime session. |
+| [RuntimeModuleRequirement](../../../runtimemodulerequirement/index.md) | Selects startup failure behavior without changing runtime-frame or retirement error semantics. |
 

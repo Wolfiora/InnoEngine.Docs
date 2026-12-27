@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Application
 apiSurface: source-clr
-sourceFingerprint: 00f72651b535c8a21fce3d1d1f4076ae26691c3fee13242df1d03735fcd7d90b
+sourceFingerprint: 311549cecfb53482256e59929c4c77a512f94a9888ea4c2bda315d67f795948c
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Returns
 
-A task completed by the next final graph compilation.
+A task completed after the runtime submits the next final graph, or when compilation produces diagnostics without a graph.

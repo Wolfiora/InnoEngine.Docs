@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Jobs
 apiSurface: source-clr
-sourceFingerprint: e6e965f04322bcca3ae6f85bb6458c525378daf81c00e4826d87de35af8daf47
+sourceFingerprint: 1977efe46fdf113f5cd1c54da2b4b23c2e902040da12fe1b49671409211a2faf
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -27,3 +27,9 @@ outdated: false
 ## Returns
 
 A generation-safe handle representing the scheduled operation.
+
+## Exceptions
+
+**Exception `T:System.ArgumentException`:** A supplied handle is uninitialized.
+
+**Exception `T:System.InvalidOperationException`:** A supplied handle belongs to another scheduler or a retired frame.

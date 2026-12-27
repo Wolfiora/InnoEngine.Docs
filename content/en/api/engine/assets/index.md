@@ -40,10 +40,10 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetReferenceInfo](assetreferenceinfo/index.md) | Provides a stable diagnostic snapshot of references known to the asset pipeline. |
 | [AssetReferenceKind](assetreferencekind/index.md) | Identifies a reference source known to the asset pipeline. |
 | [AssetReferenceLocation](assetreferencelocation/index.md) | Describes one engine-known reference location for an asset. |
-| [AssetReferenceProtocol](assetreferenceprotocol/index.md) | Defines the open cross-domain protocol used to resolve persistent asset identities. |
 | [AssetResidencyProvider](assetresidencyprovider/index.md) | Provides controlled lease construction to concrete asset residency implementations. |
 | [AssetResidencyStatistics](assetresidencystatistics/index.md) | Reports current explicit runtime asset residency accounting. |
 | [AssetRuntimeContentInfo](assetruntimecontentinfo/index.md) | Describes one deployed runtime-only asset content snapshot. |
+| [AssetRuntimeEntry](assetruntimeentry/index.md) | Identifies an asset included in a runtime export and the authoring artifact that produced it. |
 | [AssetRuntimeOwner](assetruntimeowner/index.md) | Grants one database exclusive mutation authority over the asset instances it initializes. |
 | [Assets](assets/index.md) | Provides script-facing asset queries through the lookup bound to the current runtime session. |
 | [AssetSerializationContext](assetserializationcontext/index.md) | Creates complete asset-aware converter contexts from an owner-provided reference generation. |

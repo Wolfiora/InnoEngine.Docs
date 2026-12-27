@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Automation
 apiSurface: source-clr
-sourceFingerprint: 3899339da2856ffe5854998070103724f367f545ccdac187419ef8cb0b5d806a
+sourceFingerprint: 476af821a025cf588232eed5fcb3c4492ac255f44b425cb12dcecdf9693469e5
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Parameters
 
-**Parameter `session`:** Explicit discovery record, whose session-qualified pipe name is validated before connecting.
+**Parameter `session`:** Explicit discovery record. Its project, process and startup identity must also match the live endpoint.
 
 **Parameter `cancellationToken`:** Cancels connection or handshake and releases the partially opened transport.
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Assets
 apiSurface: source-clr
-sourceFingerprint: 40686804923399ff8866eadbae545d08fcf1175ae218dd5d7d2c87c186cba552
+sourceFingerprint: 281527036b6712de0a81edb314a97171058944085cc86f28ec8aa4cba463e00b
 contracts:
 - project.inno-assets
 

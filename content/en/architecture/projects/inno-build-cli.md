@@ -6,9 +6,9 @@ title: Inno.Build.Cli
 kind: project
 owners:
 - Inno.Build.Cli
-sourceFingerprint: 544e27310d1fcf72dca9808bb3ce8b8e12f21b927643b8d13f93caf23c4fbd82
+sourceFingerprint: a56a8ae839b5a3006e7b89385457e3093a73dc6ebe31d6f76689598aa3ee595a
 contracts: []
-outdatedFor: b47e214ac89e8e25ddbecb297c84103657da23912ebdee2bc98311286debe560
+outdatedFor: 37b28b4e6923d518c512de9ac547d4be9420f1005c7c3e35fd3e152eb5900695
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

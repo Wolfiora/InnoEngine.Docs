@@ -6,9 +6,9 @@ title: Inno.Runtime.Generators
 kind: project
 owners:
 - Inno.Runtime.Generators
-sourceFingerprint: c029b4def354f6cf0f26cd840a373cb27da705dfec99efdf1494d8afecfb2e76
+sourceFingerprint: 9cb02f3f36381dab8003059e9ef9771b2c5c63dcff196257c3c4bc16820ba606
 contracts: []
-outdatedFor: ef02194ef17d33b00807573837342cad428a49d0ca70884fe5669a6d0c42cc81
+outdatedFor: 5d14dde2f479f3786a09842fa188217b5aa4538b05bf47b8958564f5ff96b8b7
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

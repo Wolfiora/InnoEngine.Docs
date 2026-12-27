@@ -24,7 +24,6 @@ Find types in this project category. Each type links to its exact declarations a
 | [AnimationClipAsset](../../animationclipasset/index.md) | Represents one imported backend-neutral collection of tracks and event markers. |
 | [AnimationClock](../../animationclock/index.md) | Selects the session clock used to advance an animation playback. |
 | [AnimationCondition](../../animationcondition/index.md) | Tests one Boolean animation parameter during transition evaluation. |
-| [AnimationControllerPlayback](../../animationcontrollerplayback/index.md) | Holds one controller instance&#39;s transient state and evaluates one ordered transition per step. |
 | [AnimationControllerStatus](../../animationcontrollerstatus/index.md) | Reports the current state, playback time, and active transition for previews and diagnostics. |
 | [AnimationEventMarker](../../animationeventmarker/index.md) | Stores one stable event marker embedded in an animation clip. |
 | [AnimationExtensionKey](../../animationextensionkey/index.md) | Identifies a held extension value for an authored frame. |
@@ -38,7 +37,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [AnimationPlaybackHandle](../../animationplaybackhandle/index.md) | Identifies one generation-checked animation playback owned by a runtime service. |
 | [AnimationPlaybackState](../../animationplaybackstate/index.md) | Describes the observable lifecycle of one animation playback. |
 | [AnimationPlayOptions](../../animationplayoptions/index.md) | Stores immutable options used to begin one animation playback. |
-| [AnimationSample](../../animationsample/index.md) | Stores one final blended value emitted for a stable binding identifier. |
+| [AnimationSample](../../animationsample/index.md) | Stores one final numeric value or provider-owned segment emitted for a stable binding identifier. |
 | [AnimationState](../../animationstate/index.md) | Describes one node in the animation state graph. |
 | [AnimationTarget](../../animationtarget/index.md) | Identifies a transient animation destination without retaining the destination object. |
 | [AnimationTrack](../../animationtrack/index.md) | Stores one ordered value track targeting a stable binding. |
@@ -46,6 +45,5 @@ Find types in this project category. Each type links to its exact declarations a
 | [AnimationValue](../../animationvalue/index.md) | Stores one backend-neutral scalar, vector, or quaternion animation value. |
 | [AnimationValueKind](../../animationvaluekind/index.md) | Describes the number and interpretation of components in an animation value. |
 | [IAnimationBindingSink](../../ianimationbindingsink/index.md) | Receives final backend-neutral samples after runtime blending has completed. |
-| [IAnimationControllerPlayer](../../ianimationcontrollerplayer/index.md) | Exposes an animation controller playing on a runtime scene component. |
 | [IAnimationExtensionTransition](../../ianimationextensiontransition/index.md) | Applies provider-defined transitions between extension keys. |
 

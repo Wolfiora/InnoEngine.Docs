@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Animation
 apiSurface: source-clr
-sourceFingerprint: e069982a37e0836779b9465b1b5ef0ad3d933fc0849767a458ed8024246ca08b
+sourceFingerprint: aa429d323ee3d0a3df6f70c556554677899d5069db4d0ec2bbe566f8695a6952
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,7 +22,7 @@ outdated: false
 
 **Parameter `state`:** Receives current playback state.
 
-**Parameter `time`:** Receives clip-local time in seconds.
+**Parameter `time`:** Receives clip-local time in seconds, using the dominant motion for a controller.
 
 ## Returns
 

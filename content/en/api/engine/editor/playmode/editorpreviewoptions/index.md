@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.PlayMode
 apiSurface: source-clr
-sourceFingerprint: c813f508018ac648fe0474d7a942dc84d8ef89c6adf2662d281ebfd2ca49f3b6
+sourceFingerprint: dc830cae03594584775bbc21b6fbbe1e287b2fcdecc13108ff785c039dd6ff2e
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Remarks
 
-This composition boundary is not a script API. The factory must provide independent input and transient storage; it must never borrow the ordinary game's input queue or persistent sandbox. Resources added to the lifetime retire after the session and its subsystems. Preview simulation is owner-thread driven.
+This composition boundary is not a script API. The factory must provide independent input and transient storage. Preview resources retire after the modules stop, including failed startup. Preview simulation runs on the owner thread.

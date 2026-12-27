@@ -6,11 +6,11 @@ title: Inno.Audio.Runtime
 kind: project
 owners:
 - Inno.Audio.Runtime
-sourceFingerprint: f5506890bfc5c7584f774a911db2c8458442281cec6b8797a23cca81afc49d4f
+sourceFingerprint: 18f58656000f3c4ffd0c5d269b54cee90ff4c2780ee5eb0ed8fbeb37df7fb281
 contracts:
 - architecture.audio-lifetime#ownership-and-generation-contract
 - architecture.audio-lifetime#retirement-and-failure-contract
-outdatedFor: 7e58b449276e3a7060de5e22840550f0d611659c8c9e2872384eda320393b7b7
+outdatedFor: d6bb8b99609cf195b6013dd66c749492575e92b56e4bf78e2ba6a9006f45b7aa
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

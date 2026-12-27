@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.Toolchains
 apiSurface: source-clr
-sourceFingerprint: 16d425ecbe6bf00785a21464707d2a849d77046eadd8727cc35cab44016d7558
+sourceFingerprint: 88bbaf8873b67aa414a2c15c09b018cfe1184cb33de56283a0abd03a338dbed8
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

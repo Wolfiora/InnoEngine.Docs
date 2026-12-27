@@ -6,10 +6,10 @@ title: Inno.Core.Identity
 kind: project
 owners:
 - Inno.Core.Identity
-sourceFingerprint: 01b7fd15702ae6a7ba041941df38d0dd025ef4eb0a16a3187cef604e7678d90e
+sourceFingerprint: da224b120c8c023a1f52524e38949017e3c218d88b9336ac420a1b19513bc232
 contracts:
 - manual.identity-and-missing
-outdatedFor: 97c1aaf7175701ae7297c0dd75a358e8490e4f40700c1a39457fffd530ff7903
+outdatedFor: 881608dfefbaacff612e9ff1df5a0043643cad249715221123f3bf3b53843542
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

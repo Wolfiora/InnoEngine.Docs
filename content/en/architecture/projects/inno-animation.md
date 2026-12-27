@@ -6,7 +6,7 @@ title: Inno.Animation
 kind: project
 owners:
 - Inno.Animation
-sourceFingerprint: 933137e8219c059b608402c7809f034e92f7b20fc78bb0c0219837a6eed4dee0
+sourceFingerprint: 4416d1b405e6e3a747ef67a16766404331d5745173307658c5f23e664aa8809c
 contracts: []
 outdatedFor: 8c21e5b5e723110d742893c0338dda18e06c02493cfdfe7f72f139d819d63c39
 

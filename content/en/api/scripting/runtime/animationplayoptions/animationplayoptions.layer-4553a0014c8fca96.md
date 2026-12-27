@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Animation
 apiSurface: editor-script
-sourceFingerprint: d1e326281f48489a38021cf2c47103a7ebe6449c89a1fc118e7c220645738b63
+sourceFingerprint: 88836f711c4bebce66d68571d4cc3d842328a2f33fb1410876c899a5eb217ac6
 apiScope: Runtime
 contracts: []
 
@@ -16,3 +16,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+The highest layer supplying a binding wins. Numeric samples of the same kind blend by weight. On the same layer an extension sample takes precedence over numeric samples. Extension samples select the highest-weight instance, with ties retaining the first slot in the frame batch.

@@ -6,7 +6,7 @@ title: Inno.Editor.Graph
 kind: project
 owners:
 - Inno.Editor.Graph
-sourceFingerprint: 0bce71285cd589aa062bfe2e096926d82d32ddee808c7f3928191e800c492214
+sourceFingerprint: 020304afcb0c67d3402409c359e0edaf56bcb4dcd8da718379a898b355ef8c85
 contracts: []
 outdatedFor: 6092ff00aad52020e29cc21a1faffb9213d9680217df58596585a0649dd80aa9
 

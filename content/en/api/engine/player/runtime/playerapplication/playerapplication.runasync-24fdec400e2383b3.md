@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Player.Runtime
 apiSurface: source-clr
-sourceFingerprint: 6b85e639de0da2ad7d2cc7d7ca9182c28d5ab944f45b845e18e02f25d1e08612
+sourceFingerprint: 1239d886bc727e99f65da7e0986b51c2d7a5c08dfce9bc9ff66830acdf7b48e0
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

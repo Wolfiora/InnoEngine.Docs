@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: f9abb6053d858be88dd0e8b66a247afcb42e665b28b197e55d50362cbea2b69e
+sourceFingerprint: 3db7e63139ccc52b9c5f0630100b11fe413c042175e6670b56806e99b7382851
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,8 +22,8 @@ outdated: false
 
 ## Returns
 
-The live module. Use it within the current callback.
+The live module. Values retrieved during start may be cached until stop.
 
 ## Exceptions
 
-**Exception `T:System.InvalidOperationException`:** No available module implements the requested type.
+**Exception `T:System.InvalidOperationException`:** The match is missing or ambiguous, or starting it would create a dependency cycle.

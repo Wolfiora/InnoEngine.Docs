@@ -6,7 +6,7 @@ title: Inno.Core.Settings
 kind: project
 owners:
 - Inno.Core.Settings
-sourceFingerprint: 0fdc38b76681c0f170ca6161b4ff073d5357f3c9e62a9890e856b61f52173aff
+sourceFingerprint: 30799db764737e9d37208b000407e472ac11182dc63edc0762b452becf301e38
 contracts: []
 outdatedFor: 0c10ac5a7edaa840dc59177fdcd69a6a131e9c4b5e01656d5ccb380f0692234b
 

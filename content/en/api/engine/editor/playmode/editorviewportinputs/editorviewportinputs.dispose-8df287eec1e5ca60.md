@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.PlayMode
 apiSurface: source-clr
-sourceFingerprint: 5c4a51aca8dffe252524ebe24643c325ef5cedd4637afb35711a5fa99d88e6f7
+sourceFingerprint: a271ec437cede289c29a082cb96477e8ee2851885eda0e43634b2190f239092c
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.AggregateException`:** One or more borrowed sources failed to release held input. All routes have been revoked.

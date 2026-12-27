@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: source-clr
-sourceFingerprint: e0dba33f41c70cc712f90db1479da2ea7a184e0e07290fab47e6c21a65cea65b
+sourceFingerprint: fe776bdbb55c80430b7c4c16b1096947b1587a82e3dcaea20a435ae7db07e8bd
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

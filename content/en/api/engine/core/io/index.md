@@ -21,6 +21,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [DirectoryCleanupException](directorycleanupexception/index.md) | Reports backup cleanup failure after a complete directory installation has already committed. The installed tree remains authoritative and must not be treated as a failed installation. |
 | [FileByteDocumentStore](filebytedocumentstore/index.md) | Stores one file document with atomic replacement using the common filesystem boundary. |
 | [FileLease](filelease/index.md) | Owns shared reading or exclusive writing rights coordinated by independent processes. |
+| [FileRevisionReader](filerevisionreader/index.md) | Reads opaque file revisions within one volume journal, using content hashes when revision data is unavailable. |
 | [IByteDocumentStore](ibytedocumentstore/index.md) | Reads and replaces one complete document without prescribing its physical location. |
 | [OwnedReadStream](ownedreadstream/index.md) | Keeps an independent read stream and its lifetime pin owned together until both retire. |
 | [PathBoundary](pathboundary/index.md) | Resolves paths while enforcing an explicit filesystem ownership boundary. |

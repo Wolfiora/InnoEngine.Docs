@@ -6,7 +6,7 @@ title: Inno.Animation.Runtime
 kind: project
 owners:
 - Inno.Animation.Runtime
-sourceFingerprint: ea761783afe268425c210abc5d4d06f5e01ded097033a17e4527c97e6d18690d
+sourceFingerprint: cb511b396e7e1aa872e3823bc4da5f49878cda3096176c68f240d33f2af47362
 contracts:
 - manual.animation.play-clips#target-and-playback-lifetime
 outdatedFor: 6059caa0faf7fddc1fe473ae1881f4878d9758f6c7f867baf12176288b6b8ccc

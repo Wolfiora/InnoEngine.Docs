@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Diagnostics
 apiSurface: source-clr
-sourceFingerprint: 7e5aa55feeccfecf47b288d464356d002ca2e5c2a6ff88be9a702ab6ce1409a0
+sourceFingerprint: 744d58ed61715e819f50248affea2cfcb6171f8b9330dc0706426015fd42f206
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -19,3 +19,7 @@ outdated: false
 ## Returns
 
 A strict last-in-first-out scope owned by the caller.
+
+## Exceptions
+
+**Exception `T:System.ObjectDisposedException`:** The host has retired its diagnostics.

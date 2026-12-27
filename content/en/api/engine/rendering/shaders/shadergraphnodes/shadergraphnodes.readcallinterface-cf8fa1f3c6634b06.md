@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Shaders
 apiSurface: source-clr
-sourceFingerprint: 16f628f72af2933aee2e088ef715f071622d185f80b33b4c587327e3fe1d2679
+sourceFingerprint: 13f9f43ed6e295430b34bfc6dd16d2ab4451d78817f924e8291b223717cd2894
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

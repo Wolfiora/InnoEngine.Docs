@@ -6,7 +6,7 @@ title: Inno.Editor.SettingsEditing
 kind: project
 owners:
 - Inno.Editor.SettingsEditing
-sourceFingerprint: 9aa1d38f16cabe48b701cb2fec5b00a934dc0e0be7dc3b7e73d5441c5d9d34f9
+sourceFingerprint: a54e32c97625aac65a1225da4ed125bc254f12c7453f5f7713a1380cb521d42f
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -30,6 +30,18 @@ Defines whether starting Play Mode clears ordinary Editor Console logs.
 ### Inno.Editor.SettingsEditing.CodeAnalysisDelaySetting (engine)
 
 Defines how long the code editor waits after an edit before refreshing semantic analysis.
+
+### Inno.Editor.SettingsEditing.JobBudgetMode (engine)
+
+Selects how the Editor sizes its shared compute budget.
+
+### Inno.Editor.SettingsEditing.JobBudgetSetting (engine)
+
+Stores the Editor's compute policy and the last custom limit as one reversible preference.
+
+### Inno.Editor.SettingsEditing.LightThemeSetting (engine)
+
+Controls the desktop palette independently of the window layout.
 
 ### Inno.Editor.SettingsEditing.MaximumFrameRateSetting (engine)
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.ProjectTests
 apiSurface: source-clr
-sourceFingerprint: 17ddceeba87cae651e2bd017050c14bcf5697a272f22c2149cef90c25b02ed75
+sourceFingerprint: fc8f5ba7ae17d723aef5734f673d622d02ae78a0fbd74d4674f1ebd7a8437abd
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

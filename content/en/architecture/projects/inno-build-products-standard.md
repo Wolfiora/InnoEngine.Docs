@@ -6,7 +6,7 @@ title: Inno.Build.Products.Standard
 kind: project
 owners:
 - Inno.Build.Products.Standard
-sourceFingerprint: b0b35aff225d255a9f08b8836d9911bb915bb18495cc1e6fac1b3e882c0578f5
+sourceFingerprint: 2968327cc9235597c1fda8e002876af6132ae00885f8c6b51c0162589c2330a5
 contracts: []
 outdatedFor: 30001105ac431120f53d895f381cdd459da75adce438f78fbc51ce29a652db48
 

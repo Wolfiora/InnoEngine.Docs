@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Identity
 apiSurface: source-clr
-sourceFingerprint: 7823842ef51fcc069a61f9aaa42efccbf62779d2cdca2582b5c10486b430c88d
+sourceFingerprint: ebde9a57f123a84e8234d40968b5ff5b248f85d747604f30d1ead6756c5cae45
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -23,3 +23,5 @@ A strict last-in-first-out scope owned by the caller.
 ## Exceptions
 
 **Exception `T:System.InvalidOperationException`:** Thrown when scopes are disposed out of order.
+
+**Exception `T:System.ObjectDisposedException`:** The allocator has retired.

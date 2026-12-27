@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Storage
 apiSurface: source-clr
-sourceFingerprint: 405c0d8e47da65374deea415b15539fb11dc00b0bd4a9a493bb0106fca1ce588
+sourceFingerprint: 9f1745a20570593b1146af39a984a5e5afa0c2eea41dfb62422905bfb2519409
 contracts:
 - project.inno-storage#operation-and-ownership-contract
 

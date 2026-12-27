@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Animation
 apiSurface: source-clr
-sourceFingerprint: 9d0b3604a3618c34f6a55cb6be7eaa27b38b200c3cd3557f0916f6105cb95b0b
+sourceFingerprint: 1be4b9f12d7a81c851b21e19bc44cd6eb3a1fcddb7319a8844a8565a858777d8
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+The highest layer supplying a binding wins. Numeric samples of the same kind blend by weight. On the same layer an extension sample takes precedence over numeric samples. Extension samples select the highest-weight instance, with ties retaining the first slot in the frame batch.

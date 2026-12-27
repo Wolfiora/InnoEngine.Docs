@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: source-clr
-sourceFingerprint: b3f838e6d06185d1c1a76ace2c802b426d3f10472cf754af867ed3f38c020578
+sourceFingerprint: 613eef2263677ee2fd4405182be3c8a6b2f7088be1887e599dc82c0293a58f7d
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+This state does not depend on whether lifecycle dispatch is suspended.

@@ -432,6 +432,11 @@
       "project": "Inno.Editor.Shaders"
     },
     {
+      "path": "content/en/architecture/projects/inno-editor-ui.md",
+      "uid": "project.inno-editor-ui",
+      "project": "Inno.Editor.UI"
+    },
+    {
       "path": "content/en/architecture/projects/inno-editor-workbench.md",
       "uid": "project.inno-editor-workbench",
       "project": "Inno.Editor.Workbench"
@@ -707,6 +712,11 @@
       "project": "Inno.Editor.Automation.Tests"
     },
     {
+      "path": "content/en/contributing/testing/projects/inno-editor-avalonia-tests.md",
+      "uid": "project.inno-editor-avalonia-tests",
+      "project": "Inno.Editor.Avalonia.Tests"
+    },
+    {
       "path": "content/en/contributing/testing/projects/inno-editor-core-tests.md",
       "uid": "project.inno-editor-core-tests",
       "project": "Inno.Editor.Core.Tests"
@@ -810,6 +820,11 @@
       "path": "content/en/contributing/testing/projects/inno-testing-editorjourney.md",
       "uid": "project.inno-testing-editorjourney",
       "project": "Inno.Testing.EditorJourney"
+    },
+    {
+      "path": "content/en/contributing/testing/projects/inno-testing-runtime.md",
+      "uid": "project.inno-testing-runtime",
+      "project": "Inno.Testing.Runtime"
     },
     {
       "path": "content/en/contributing/testing/projects/inno-testing-scripting.md",

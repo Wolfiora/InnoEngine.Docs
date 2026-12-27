@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Assets.Authoring
 apiSurface: source-clr
-sourceFingerprint: d7d77a9d7c7dcbeea9c4a03b9a7de790d3770fb8ed4180a3c9e7230c1ef5b9c9
+sourceFingerprint: 2bed7ffdb1f59af8f920e74fba5ca17e207ab4ee968be8391cc9a5866d388b5b
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

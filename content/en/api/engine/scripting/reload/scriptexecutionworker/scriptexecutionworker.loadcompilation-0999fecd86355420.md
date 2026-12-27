@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scripting.Reload
 apiSurface: source-clr
-sourceFingerprint: 1e120d5db615e5cee5968691a71299cdfdf3ef88e0661ce16aaf3f49abd9e372
+sourceFingerprint: 3f1e127c0b8433e9647fb496b4ab170a01631690be2909c49e74d026a7603925
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Parameters
 
-**Parameter `channel`:** The channel authenticated by `M:Inno.Scripting.Reload.ScriptExecutionWorker.Run(System.Guid,System.Action{Inno.Scripting.Execution.ScriptExecutionIdentity,Inno.Scripting.Execution.ScriptExecutionChannel,System.Threading.CancellationToken},System.Threading.CancellationToken)`.
+**Parameter `channel`:** The channel authenticated by `M:Inno.Scripting.Reload.ScriptExecutionWorker.Run(System.Guid,System.Action{Inno.Scripting.Execution.ScriptExecutionIdentity,Inno.Scripting.Execution.ScriptExecutionChannel,Inno.Scripting.Execution.ScriptExecutionChannel,System.Threading.CancellationToken},System.Threading.CancellationToken)`.
 
 **Parameter `projectDirectory`:** The launch-selected project directory.
 

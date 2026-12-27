@@ -29,8 +29,4 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorTextStyle](../../../editortextstyle/index.md) | Identifies an extensible syntax highlighting role independently of the theme. |
 | [EditorTextSymbol](../../../editortextsymbol/index.md) | Describes a source symbol offered for completion and hover. |
 | [EditorTimelineKey](../../../editortimelinekey/index.md) | Identifies a key on an editor timeline and optionally describes its displayed span. |
-| [IEditorTextLanguage](../../../ieditortextlanguage/index.md) | Provides immediate, synchronous language analysis for an Editor draft. |
-| [IEditorTextLanguageProvider](../../../ieditortextlanguageprovider/index.md) | Tracks external analysis inputs shared by an Editor text language&#39;s capabilities. |
-| [IEditorTextSemanticLanguage](../../../ieditortextsemanticlanguage/index.md) | Opens asynchronous, position-aware analysis for a detached Editor draft. |
-| [IEditorTextSemanticRevision](../../../ieditortextsemanticrevision/index.md) | Provides background language queries over one immutable draft revision. |
 

@@ -25,7 +25,6 @@ Find types in this project category. Each type links to its exact declarations a
 | [AssetDraftEdit](assetdraftedit/index.md) | Carries an explicit set of source draft assignments to one feature-owned editing action. |
 | [AssetEditingModule](asseteditingmodule/index.md) | Handles asset creation actions in the Editor file browser. |
 | [AssetEditor](asseteditor/index.md) | Customizes editor interactions for one imported asset type. |
-| [AssetEditorAttribute](asseteditorattribute/index.md) | Associates an asset editor with an imported asset type. |
 | [AssetEditorContext](asseteditorcontext/index.md) | Provides an immutable snapshot for an asset editor operation. |
 | [AssetFallbackInspection](assetfallbackinspection/index.md) | Captures read-only asset information when no specialized inspector owns the selection. |
 | [AssetImportSettingsEdits](assetimportsettingsedits/index.md) | Applies importer configuration through the common sidecar pipeline and stable-identity Editor history. |
@@ -42,4 +41,6 @@ Find types in this project category. Each type links to its exact declarations a
 | [DataAssetPropertyEdit](dataassetpropertyedit/index.md) | Requests one property replacement in an open native data asset. |
 | [EditorModuleConfiguration](editormoduleconfiguration/index.md) | Reads and edits the serialized configuration of active Editor modules. |
 | [EditorModulePropertyEdit](editormodulepropertyedit/index.md) | Replaces one serialized property on an active Editor module. |
+| [InputBindingCapture](inputbindingcapture/index.md) | Owns one view&#39;s pending rebind target and describes overlapping bindings in the authored draft. |
+| [InputBindingEdit](inputbindingedit/index.md) | Reassigns a stable input binding slot in one open native asset draft. |
 

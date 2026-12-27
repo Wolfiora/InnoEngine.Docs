@@ -13,11 +13,14 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
+| [EditorShaderDocuments](editorshaderdocuments/index.md) | Resolves template factories and preview providers in the generation that owns the shader extensions. |
 | [MaterialActionIDs](materialactionids/index.md) | Identifies the Material feature&#39;s presentation-independent editing actions. |
 | [MaterialDocuments](materialdocuments/index.md) | Owns Material authoring sessions; native source editing uses the shared asset draft lifecycle. |
 | [ShaderActionIDs](shaderactionids/index.md) | Defines Shader source operations independent of canvas selection and presentation. |
+| [ShaderChecks](shaderchecks/index.md) | Owns revision-bound shader checks and their optional preview surfaces on the editor thread. |
 | [ShaderDocument](shaderdocument/index.md) | Borrows one active Shader document&#39;s identity and neutral persistence status on the workspace owner thread. |
 | [ShaderDocuments](shaderdocuments/index.md) | Owns Shader source documents, recovery, port interpretation and shared History without a presentation or rendering device. |
+| [ShaderDraftSnapshot](shaderdraftsnapshot/index.md) | Captures a Shader graph and its port diagnostics together for isolated inspection and editing. |
 | [ShaderFunctionDocuments](shaderfunctiondocuments/index.md) | Registers ShaderSource text with the shared asset draft and document lifecycle. |
 | [ShaderGraphDefinitions](shadergraphdefinitions/index.md) | Owns Shader definition registries and source interpretation independently of documents and presentation. |
 | [ShaderGraphEdit](shadergraphedit/index.md) | Submits one copied graph candidate with its document, expected revision and user-visible operation name. |

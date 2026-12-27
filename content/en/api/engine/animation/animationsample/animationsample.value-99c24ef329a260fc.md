@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Animation
 apiSurface: source-clr
-sourceFingerprint: 0ebbe1041fcf91871c632c62e7c49aa48cb5c302356fb605f9307efaa0ff1006
+sourceFingerprint: fd1b0de8852e8f1fef63515fb30845b7a8c65d7eaf7bc7e036de082746754e4a
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

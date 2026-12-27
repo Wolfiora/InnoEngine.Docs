@@ -6,7 +6,7 @@ title: Inno.Editor.Icons
 kind: project
 owners:
 - Inno.Editor.Icons
-sourceFingerprint: f89b3fed303307b51298f910ea0ebed6d94feb56b451b339aa6809f6ffc6c36d
+sourceFingerprint: e46c530aa5e37798401cb4c75127afd14089fa3f4d6ac5017100bae613a3097b
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

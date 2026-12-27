@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: source-clr
-sourceFingerprint: abce6d0cfa73df9710af3eaa907bc9a0868eb949716f98402e7134a883ad67d6
+sourceFingerprint: ee4fca0eb6cdfa342cf151051380c91722f6f292fe43a3b85526c8ecdf3cfa1a
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -19,3 +19,7 @@ outdated: false
 ## Parameters
 
 **Parameter `scene`:** The scene to load.
+
+## Remarks
+
+A new scene is initialized before publication. Activation failure preserves the previous set. Failure retiring an old scene is reported after the new scene has become active.

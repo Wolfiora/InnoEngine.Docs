@@ -6,9 +6,9 @@ title: Inno.Extensibility.Types
 kind: project
 owners:
 - Inno.Extensibility.Types
-sourceFingerprint: fb373fead4359ec19f443cc8093d9bf7749785a9a688b8a7043773cae59ce63d
+sourceFingerprint: 1d44269b8dfcccf8bc679f9cb45ea8eba74319a180a98263f7b3f8c8dedc6784
 contracts: []
-outdatedFor: 382245084edf9eedd711380e4a8ab0f6a22da3e5ecd71644f950c8b1f2d267e2
+outdatedFor: 0844bde188eca6c3cde203bd36c7ce87efbf540905907ac1dd41fa0d0c65478e
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

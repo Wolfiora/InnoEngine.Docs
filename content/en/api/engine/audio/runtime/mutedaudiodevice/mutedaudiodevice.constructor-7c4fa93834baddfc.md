@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Audio.Runtime
 apiSurface: source-clr
-sourceFingerprint: f141eb0e6ad707a32e7fc49efc9b8091b6facc45244fcd333511d47b9b4b9579
+sourceFingerprint: c888b5f7d88e3f18d5b9d645b4fc77f048126ca5711b86c5b865d0672c268445
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -21,3 +21,7 @@ outdated: false
 **Parameter `sampleRate`:** Positive logical output sample rate used for capability reporting.
 
 **Parameter `limits`:** Optional finite device resource capacities.
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** The process has exhausted its device generations.

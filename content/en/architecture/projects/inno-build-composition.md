@@ -6,9 +6,9 @@ title: Inno.Build.Composition
 kind: project
 owners:
 - Inno.Build.Composition
-sourceFingerprint: f6e8ab024fc67721a6e5da349eb37887a221268bc702d44db40d0793b6f11411
+sourceFingerprint: c73e5195a5a026c260bf2dd42d87df98a21f718681531ddd61873c59937aecb7
 contracts: []
-outdatedFor: e5c39487aa33bbf227581a30202ad79fadfdc748c02a4d95453fa8ff5f06ac74
+outdatedFor: bf5420b3909e3684722386eb3bb9bc1f9aedda501ef9f67f39017de87035c555
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

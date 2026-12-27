@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Engine.Default
 apiSurface: source-clr
-sourceFingerprint: 31b833ae22555d608319a2e039af3f4fd8e3da2c4f805553799949fb7cae15a0
+sourceFingerprint: 5cc6777334a8859115dcaab4658749cf49fdd503c033585d4947689a69ad9ef5
 contracts:
 - project.inno-engine-default
 
