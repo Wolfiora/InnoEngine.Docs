@@ -5,39 +5,47 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Assets.ImGui
-  - Inno.Editor.Panel.FileBrowser
+  - Inno.Editor.Assets
+  - Inno.Editor.Annotations
 contracts:
-  - project.inno-editor-assets-imgui
   - project.inno-editor-assets
 
 # Authoring metadata. Edit these fields and the text below.
 title: Extend asset browsing and presentation
-description: Add source actions, type/extension icons and inspection without
-  coupling panels or taking over file transactions.
+description: Validate asset operations, add commands and declare an icon
+  without taking over file transactions.
 ---
 # Extend asset browsing and presentation
 
-Asset editing, browser presentation and the File Browser panel have separate owners. Add reusable discovery/presentation through Assets.ImGui and source mutations through Assets. The panel consumes those services; public extension contracts do not belong to its internal window implementation.
+The Files panel is part of the Editor presentation and has no public extension surface of its own. An extension changes how one asset type behaves in it through an `AssetEditor`, adds commands through ordinary Editor actions, and declares an icon with `IconAttribute`.
 
 ## Validate behavior without moving files yourself
 
-An AssetEditor can validate Open/Rename/Delete/Drag and observe committed operations. AssetPipeline still owns source/metadata transactions, including changes coming from outside the Editor. Do not move source/meta/artifact files directly from a presentation callback.
+Derive from `AssetEditor` in `Inno.Editor.Assets` and apply `AssetEditorAttribute` with the imported asset type. Every callback receives an `AssetEditorContext`, an immutable source and catalog snapshot for the operation.
 
-Use ordinary typed Editor actions and menus for extra commands. Tree/List/Grid submit the same area and AssetFileEntry target, so one declaration reaches all views. Context menus combine containing-directory creation actions with selected-entry operations; a file's Create context is its parent directory, while a directory targets itself.
+| Member | Purpose |
+| --- | --- |
+| `CanOpen`, `Open` | Open an entry when no more specific typed open action handled it. `CanOpen` returns `false` by default. |
+| `ValidateRename` | Accept or reject a move to a normalized source-relative path before the transaction begins. |
+| `OnRenamed` | Runs after a move transaction commits, with the old and new paths. |
+| `ValidateDelete` | Accept or reject a deletion before the transaction begins. |
+| `OnDeleted` | Runs after a deletion transaction commits. |
 
-Create templates remain [the asset creation protocol](asset-drafts.md). Use the shared source creation and rename request for Shader/Material/custom assets so undo restores the original persistent ID. Navigation, selection and best-effort notifications are not a second mutation transaction.
+A validation returns `AssetOperationValidation.valid`, or a diagnostic that describes the rejection.
 
-## Declare one icon policy
+AssetPipeline owns the source and metadata transaction, including changes that come from outside the Editor. Do not move source, metadata or artifact files from a callback. The `On…` callbacks observe a committed operation; they are not a second transaction.
 
-Apply AssetIconAttribute to any discoverable declaration container. It has no instance role and can carry multiple type or extension mappings. Type specificity takes precedence; otherwise choose the longest matching extension suffix, then priority. Extensions are case-insensitive, may omit the initial dot and can include a compound suffix.
+## Add commands
 
-A selected declaration can contain a registered full Settings path or a literal glyph. Settings-backed icons read the actual serialized value object; the Settings foundation does not implement an icon resolver. Registry replacement follows the current type generation, and removed mappings release their old types before falling back to less-specific built-ins or the generic file icon.
+Use ordinary typed Editor actions and menus for extra commands; see [Register an action and menu](editor-actions.md). Asset entries are `AssetFileEntry` targets.
 
-All browser views and Inspector headers share the feature's icon provider. Do not duplicate type switches in individual panels. Embedded hosts must supply required Appearance settings; missing Folder/icon configuration is an error, not permission to borrow another host's state.
+Create templates remain [the asset creation protocol](asset-drafts.md). Use the shared creation and rename requests for custom assets so undo restores the original persistent ID.
 
-## Keep styles and transient values scoped
+## Declare an icon
 
-AssetBrowserStyle captures current user Zoom before drawing. It does not retain a UI session or multiply DPI twice. Browser-specific grid/icon/breadcrumb/column choices stay here; generic pane/splitter/toolbar metrics remain shared. Reacquire a style value after the frame-boundary scale update.
+Apply `IconAttribute` from `Inno.Editor.Annotations` to a class to select its Editor icon. Pass a built-in ID from `IconIDs`, or a namespaced ID for a registered font glyph. The declaration applies to the exact class only and is omitted from Player script assemblies.
 
-Use controls only in the current UI session, owner thread and context. Persist stable IDs and neutral navigation values, not plugin instances, types or draw delegates. Missing, read-only and unassigned are distinct states. The [File Browser manual](../manual/editor/files.md) describes user-visible root, rename, sample and move behavior.
+## Related guidance
+
+- [Browse project files](../manual/editor/files.md) describes the panel from the user's side.
+- [Add an Inspector drawer](inspectors.md) covers custom asset inspection.

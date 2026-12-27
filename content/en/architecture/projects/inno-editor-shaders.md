@@ -27,7 +27,7 @@ Read the linked task or ownership explanation before using the exact API below.
 
 ## Edit without publishing prematurely
 
-[Material draft editing](../../manual/editor/material-drafts.md) explains detached reads, immediate History samples, atomic batches of versioned assignments, gesture identity and explicit Save/Revert/Close. AssetDraftDocuments supplies codecs, dirty/recovery state and neutral History. The module registry supplies dependencies; the service does not draw ImGui or own a panel.
+[Material draft editing](../../manual/editor/material-drafts.md) explains detached reads, immediate History samples, atomic batches of versioned assignments, gesture identity and explicit Save/Revert/Close. AssetDraftDocuments supplies codecs, dirty/recovery state and neutral History. The module registry supplies dependencies; the service does not draw UI or own a panel.
 
 ShaderParameterPresentation records grouping, descriptions, visibility and finite ranges with native Serialization, stable binding IDs and the owner reference context. It does not mutate runtime shader interfaces or existing parameter values.
 

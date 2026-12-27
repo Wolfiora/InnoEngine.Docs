@@ -5,7 +5,8 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Panel.Logging
+  - Inno.Editor.Diagnostics
+  - Inno.Editor.Avalonia
 contracts:
   - architecture.ownership
   - manual.editor.console
@@ -16,11 +17,11 @@ description: Locate Console-specific styles and preserve the panel's behavior an
 ---
 # Customize Console presentation
 
-Console-specific appearance belongs to `Inno.Editor.Panel.Logging`. Its internal `Styling/ConsoleStyle` owns level colors, card styling, expansion controls, and auto-scroll tolerance. These values are not script APIs or serialized contracts.
+The Console view belongs to `Inno.Editor.Avalonia`, under `Panels/Console`. Its level colors are the `EditorConsoleInfoBrush` and `EditorConsoleWarningBrush` theme resources; errors use the shared `EditorErrorBrush`. History, grouping and the Clear-on-Play policy belong to `Inno.Editor.Diagnostics`. None of these values is a script API or a serialized contract.
 
 ## Locate the actual owner
 
-Inspect the panel's style implementation before changing a shared palette. The general Editor palette expresses reusable base colors; Console policy belongs to the Console.
+Inspect the Console view before changing a shared theme resource. The Editor theme expresses reusable base colors; Console policy belongs to the Console.
 
 Distinguish a color adjustment from changes to layout, input, selection, or the rendering lifecycle. Those changes carry different behavioral obligations even when they occur in the same panel.
 
@@ -29,14 +30,14 @@ Distinguish a color adjustment from changes to layout, input, selection, or the 
 - Keep logs distinct from current diagnostics.
 - Keep filtering, Collapse, expanded details, and copy operations consistent.
 - Follow new entries only when the reader is already at the bottom.
-- Preserve the single scrolling entry region and balanced ImGui scopes.
+- Preserve the single scrolling entry region.
 - Do not persist transient log content or selection state as project data.
 
 Read [logs and diagnostics](../manual/editor/console.md) for user-visible behavior.
 
 ## Respect host-driven lifetime
 
-The host creates and drives the panel. `OnDraw` is not a general entry point for another extension. A drawing failure is handled through the existing quarantine and retirement behavior; it must not leave native UI stacks or borrowed references unbalanced.
+The host creates and drives the panel, and creates the Console view for each visible interval. The panel is not an entry point for another extension. A failure is handled through the existing quarantine and retirement behavior; it must not leave subscriptions or borrowed references behind.
 
 Entry identities distinguish log and diagnostic sources and preserve the complete sequence identity. Do not replace that identity with a shortened hash that can alias different entries.
 

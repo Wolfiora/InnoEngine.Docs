@@ -43,7 +43,7 @@ The validator shares parsed C# trees within one source-check invocation. It chec
 
 Retirement checks reject direct catches of retirement-pending/timeout exception types. Cleanup inspects the full exception tree through the Core retirement contract and preserves pending retirement. Registry implementations cannot replace propagation with a direct `OnCleanupFailed` call. These checks recognize declared syntax patterns; they do not prove arbitrary aliasing, native callbacks or dynamic exception behavior.
 
-Editor-specific checks cover duplicate aliases/XML summaries and loop-local ImGui ID cleanup. A `finally` must preserve pairing on normal completion, exceptions and `break`. Other Begin/End or Push/Pop protocols still require ownership review and appropriate Native tests.
+Editor-specific checks cover duplicate aliases and XML summaries. Begin/End or Push/Pop protocols still require ownership review and appropriate tests.
 
 Project checks enforce solution membership and the actual component/platform owner, distinguish fixture projects from products, restrict entry executables to Editor and Build, and reject reverse dependencies into entry. Domain-test transitive dependencies must not enter binding generation or Native product preparation. Filtering tests at runtime cannot establish that isolation.
 
@@ -69,7 +69,7 @@ Editor references used by public signatures must remain public compile dependenc
 
 Current-host products use current compiled metadata. Foreign product combinations may use an explicit source-signature audit where no matching host SDK output exists. Unresolved types fail. That source audit neither runs generators nor proves unused public references after generation; complete generated boundaries still need the owning platform build.
 
-Host/Shell signatures cannot expose concrete adapters. Native leakage checks cover their implemented BGFX, SDL3 and MiniAudio rules. ImGui presentation has additional specialized checks; this does not claim a universal proof for all foreign types.
+Host/Shell signatures cannot expose concrete adapters. Native leakage checks cover their implemented BGFX, SDL3 and MiniAudio rules. This does not claim a universal proof for all foreign types.
 
 BGCS/Cpp2C profiles explicitly separate target-owned managed/C++ output directories. Neither output may contain another target's output, because atomic replacement must not remove another publisher's files.
 

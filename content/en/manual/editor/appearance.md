@@ -5,9 +5,9 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Workbench
+  - Inno.Editor.Avalonia
 contracts:
-  - project.inno-editor-workbench
+  - project.inno-editor-avalonia
 
 # Authoring metadata. Edit these fields and the text below.
 title: Adjust Editor scale, icons and pacing

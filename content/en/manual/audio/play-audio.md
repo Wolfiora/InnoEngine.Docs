@@ -67,6 +67,24 @@ Use `AudioPlayOptions.defaultValue` or a constructor that validates bus, load mo
 
 For scheduled playback, pass a finite non-negative absolute audio-clock time to `PlayScheduled`; read the clock through `Audio.dspTime`. It is not a wall-clock timestamp. Scheduling and streaming depend on active device capabilities. A clip may remain in preparation before it can start.
 
+## Position a voice
+
+A voice is not positioned unless its options carry `AudioSpatialOptions`. Pass them in `AudioPlayOptions.spatial` when starting the voice, and move a live voice by calling `SetVoiceParameters` with new `AudioVoiceParameters`. Without spatial options, `pan` places the voice between left (-1) and right (1).
+
+| Option | Meaning | Default |
+| --- | --- | --- |
+| `position`, `direction`, `velocity` | World-space position, forward direction and velocity of the source. Velocity is used for Doppler. | Required |
+| `distanceModel` | `None`, `Inverse`, `Linear` or `Exponential` attenuation | `Inverse` |
+| `minDistance`, `maxDistance` | Distance where attenuation begins, and distance beyond which it is clamped | 1, 100 |
+| `rolloff` | Attenuation strength for the distance model | 1 |
+| `coneInnerAngle`, `coneOuterAngle` | Full-volume cone and outer cone, in degrees | 360, 360 |
+| `coneOuterGain` | Gain outside the outer cone, from 0 to 1 | 1 |
+| `dopplerFactor` | Doppler multiplier; 0 disables it | 1 |
+
+The constructor rejects values that are not finite, a maximum distance below the minimum, an outer cone smaller than the inner cone and angles outside 0 to 360.
+
+A positioned voice is heard relative to the listener. Scripts do not create the listener through the `Audio` facade: an [audio content provider](../../extending/audio-content.md) submits listener and emitter snapshots from the content it owns. The active device decides how positioning is rendered; check `Audio.capabilities` before relying on it.
+
 ## Preload without blocking the update loop
 
 `PreloadAsync` waits for actual device preparation. Continue running owner-thread updates while awaiting it; synchronously blocking that thread can prevent the operation from completing. Pass cancellation from the operation that owns the preload.

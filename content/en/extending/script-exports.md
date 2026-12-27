@@ -48,7 +48,7 @@ Select `Runtime`, `Editor` or `Authoring` deliberately. Mapping a namespace alon
 
 The export attribute's string-name overload can select a script-facing name for a nongeneric type. The IDE facade, logical references and XML documentation identity follow that name; emitted runtime references retain the original CLR type. Open generic renaming is rejected, not implemented through a second wrapper type.
 
-Keep the alias declaration with the feature that owns the export. For example, the Editor ImGui feature owns its `ImGuiIcon` and `NativeImGui` exports; a panel consuming them does not maintain a second alias manifest.
+Keep the alias declaration with the feature that owns the export. For example, the Editor Scene feature exports `SceneQueryClient` to Editor scripts as `SceneQueries` and `SceneEditClient` as `SceneEdits`; a panel consuming them does not maintain a second alias manifest.
 
 ## Declare attachable metadata at the domain
 

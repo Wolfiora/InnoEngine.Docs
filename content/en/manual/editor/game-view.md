@@ -5,9 +5,11 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Panel.GameView
+  - Inno.Editor.PlayMode
+  - Inno.Editor.Avalonia
 contracts:
-  - project.inno-editor-panel-gameview
+  - project.inno-editor-playmode
+  - project.inno-editor-avalonia
 
 # Authoring metadata. Edit these fields and the text below.
 title: Use the Game View

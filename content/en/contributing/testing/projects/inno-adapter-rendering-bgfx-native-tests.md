@@ -23,7 +23,7 @@ outdated: false
 
 Noop cases execute a graph and submit a frame, reset public command counters per frame, reject unsupported platform handles before native creation, and defer persistent texture destruction. Composition cases verify that the embedded target program matches the device backend and fullscreen layout.
 
-Color cases require exactly one sRGB encoding across the default backbuffer and ImGui shader, and verify distributed texture/output-transfer bindings. These tests protect composition behavior that a successful native load alone cannot establish.
+Color cases require exactly one sRGB encoding across the default backbuffer and presentation output, and verify distributed texture/output-transfer bindings. These tests protect composition behavior that a successful native load alone cannot establish.
 
 ## Shader targets and offline tools
 

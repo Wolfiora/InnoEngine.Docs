@@ -20,7 +20,6 @@ When writing a new case, start with [reusable test support and fixtures](support
 - [Diagnostic ownership tests](projects/inno-core-diagnostics-tests.md): Verify replacement, clearing, severity and independent report owners.
 - [Event routing and observation tests](projects/inno-core-events-tests.md): Verify consumption scopes, delivery order and observation boundaries.
 - [Execution and retirement tests](projects/inno-core-execution-tests.md): Verify owner-thread contexts, admission and retryable resource retirement.
-- [Graph document and validation tests](projects/inno-core-graphs-tests.md): Verify graph lookup, connection compatibility and recoverable missing definitions.
 - [Persistent and runtime identity tests](projects/inno-core-identity-tests.md): Verify detached identities, explicit registration and runtime domain isolation.
 - [File ownership and publication tests](projects/inno-core-io-tests.md): Verify protected readers, atomic replacement, path boundaries and rollback.
 - [Job admission and scheduling tests](projects/inno-core-jobs-tests.md): Verify bounded scheduling, callbacks, determinism and measured worker behavior.
@@ -46,13 +45,8 @@ When writing a new case, start with [reusable test support and fixtures](support
 
 - [Graph transactions](projects/inno-editor-graph-tests.md): managed document history and Missing recovery.
 - [History and navigation](projects/inno-editor-interactions-tests.md): managed undo/redo and pointer capture.
-- [Conditional inspection](projects/inno-editor-inspection-imgui-native-tests.md): predicate selection and ambiguity.
 - [Editor runtime](projects/inno-editor-core-tests.md): Workbench lifecycle, commands, selection and panel retirement.
-- [Graph canvas](projects/inno-editor-graph-imgui-tests.md): projection, hit testing, selection and port geometry.
 - [Editor settings](projects/inno-editor-settings-tests.md): Console discovery, persistent settings and shared history.
-- [Viewport and native context](projects/inno-editor-imgui-native-tests.md): window metrics, fonts and acknowledged retirement.
-- [Play Mode](projects/inno-editor-playmode-native-tests.md): compilation transitions, game input and retained diagnostics.
-- [Native panels](projects/inno-editor-panels-native-tests.md): Console card layout and popup placement.
 - [Asset history and audio preview](projects/inno-editor-features-tests.md): file undo/redo and independent Edit/Play lifetimes.
 - [Startup and script projection](projects/inno-editor-interactive-tests.md): early rejection and the actual product API surfaces.
 - [Scripting and authoring](projects/inno-editor-scripting-tests.md): Inspector, viewport and Shader Editor workflows.
@@ -75,8 +69,6 @@ Managed domain success does not stand in for native presentation or scale eviden
 - [SDL windows and native surfaces](projects/inno-adapter-platform-sdl3-native-tests.md): real host integration and lifetime rules.
 - [SDL loading and ABI](../../backends/projects/inno-native-sdl3-tests.md): generated import and library-owner behavior.
 - [RmlUi documents and native lifecycle](projects/inno-adapter-ui-rmlui-native-tests.md): actual imports, fonts, events and stale-handle rejection.
-- [ImGui deployment and ABI](../../backends/projects/inno-native-imgui-tests.md): context lifetime, symbol loading and layouts.
-- [ImGuizmo borrowed state](../../backends/projects/inno-native-imguizmo-tests.md): owned style retirement and parent-state restoration.
 
 ## Content and runtime services
 

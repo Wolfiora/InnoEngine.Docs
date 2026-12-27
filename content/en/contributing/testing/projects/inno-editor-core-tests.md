@@ -18,11 +18,11 @@ outdated: false
 ---
 # Inno.Editor.Core.Tests
 
-`Inno.Editor.Core.Tests` owns Editor runtime behavior that requires the actual Editor ImGui and Workbench implementations. Domain graph/history/navigation suites remain independent of these native preparation dependencies.
+`Inno.Editor.Core.Tests` owns Editor runtime behavior: actions, menus, shortcuts, selection, History, panel and modal lifecycle, property drawers, statistics and layout initialization. Domain graph/history/navigation suites remain independent of these native preparation dependencies.
 
 ## Behavior covered
 
-Editor runtime fixtures exercise discovery, commands, selection, panel retirement, failure compensation and state restoration. Graph canvas geometry belongs to [Graph canvas tests](inno-editor-graph-imgui-tests.md), asset history to [Editor feature tests](inno-editor-features-tests.md) and settings to [Editor settings tests](inno-editor-settings-tests.md).
+Editor runtime fixtures exercise discovery, commands, selection, panel retirement, failure compensation and state restoration. Graph documents belong to [Editor graph tests](inno-editor-graph-tests.md), asset history to [Editor feature tests](inno-editor-features-tests.md) and settings to [Editor settings tests](inno-editor-settings-tests.md).
 
 [MissingProjectDocumentReceivesOnlyTheStandardLayout](https://github.com/Wolfiora/InnoEngine/blob/a3cd152241ca0cd16293cfac5151378169d697cf/tests/editor/framework/Inno.Editor.Core.Tests/EditorLayoutInitializationTests.cs) is a source entry point for this suite.
 

@@ -26,7 +26,7 @@ Read the linked task or ownership explanation before using the exact API below.
 
 [Export a game or plugin](../../manual/editor/export.md) explains the File-menu workflow, Support Pack preparation, owner-thread Build start and failure/commit boundaries. EditorExportService and EditorExportProgress are public contracts. The private forms/actions are not alternate Build APIs.
 
-Workbench owns the UI. The service owns its tasks, queued progress and cancellation through the existing Build pipeline/lifetime scope, without referencing ImGui, Panel or Hosting. Project Assets remains the authoring source; temporary export settings and output do not rewrite project settings or source assets.
+The presentation owns the UI. The service owns its tasks, queued progress and cancellation through the existing Build pipeline/lifetime scope, without referencing the presentation, a panel or Hosting. Project Assets remains the authoring source; temporary export settings and output do not rewrite project settings or source assets.
 
 ## Observe the operation you can cancel
 

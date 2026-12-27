@@ -61,7 +61,7 @@ Store project-related neutral values, such as persistent IDs, paths, numbers and
 | --- | --- |
 | Captured module/panel values | Project `editor.ini` sections. |
 | Panel `isOpen` | Automatically retained by panel identity. |
-| ImGui layout | A separate part of the same host-owned document. |
+| Dock layout | A separate part of the same host-owned document. |
 | Selection and focus | Current Editor session; not restored from disk. |
 | Undo history, dirty content and compiler intermediates | Their real owner; not extension-state persistence. |
 

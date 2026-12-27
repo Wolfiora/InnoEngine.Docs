@@ -6,7 +6,7 @@ kind: how-to
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
   - Inno.Editor.Settings
-  - Inno.Editor.Panel.Settings
+  - Inno.Editor.Avalonia
 contracts:
   - api.projects.inno-editor-settings#identity-and-use-contracts
 

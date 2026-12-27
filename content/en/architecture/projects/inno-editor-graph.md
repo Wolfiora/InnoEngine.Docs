@@ -24,7 +24,7 @@ Read the linked task or ownership explanation before using the exact API below.
 
 ## Begin with document identity
 
-[Edit a graph document](../../extending/graph-documents.md) explains persistent IDs, the 128-document bound, controller invalidation, atomic edits, gesture History and Missing/reload recovery. This layer has no Shader or ImGui semantics.
+[Edit a graph document](../../extending/graph-documents.md) explains persistent IDs, the 128-document bound, controller invalidation, atomic edits, gesture History and Missing/reload recovery. This layer has no Shader or presentation semantics.
 
 GraphEditorModule owns sessions through a resource collection and indexes them using its allocator and persistent document IDs. GraphDocumentController carries a weak identity; it cannot keep a session alive or operate on a later reopened generation. GraphCanvasState is transient presentation state, with frozen selection snapshots rather than exposed mutable sets.
 

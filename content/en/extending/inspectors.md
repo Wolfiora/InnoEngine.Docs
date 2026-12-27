@@ -5,102 +5,110 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
+  - Inno.Editor.Interactions
   - Inno.Editor.Inspection
-  - Inno.Editor.Inspection.ImGui
 exampleMode: host
 exampleProjects:
-  - Inno.Editor.Inspection.ImGui
-  - Inno.Editor.ImGui
-  - Inno.Assets
+  - Inno.Editor.Interactions
 contracts:
   - project.inno-editor-inspection
 
 # Authoring metadata. Edit these fields and the text below.
 title: Add an Inspector drawer
-description: Reuse shared property presentation, feature-owned mutations and
-  generation-scoped discovery.
+description: Replace an Inspector body or one property field while the host
+  keeps headers, validation and History.
 ---
 # Add an Inspector drawer
 
-Use `Inno.Editor.Inspection.ImGui` to implement target and property drawers. The Inspector panel owns its window. The presentation assembly owns drawer registries and drawing contexts. The neutral inspection service delegates edits to the feature that owns the data and history.
+The Inspector presents standard fields for every visible property. An extension can replace the body shown for one type with `EditorInspector`, or replace one property's field with `EditorPropertyDrawer`. Both describe their content with the shared builder, so they need no UI framework reference. Both live in `Inno.Editor.Interactions`.
 
 ## Choose a target drawer
 
-Derive from `InspectionDrawer<TTarget>` and declare its target/priority. `BindName` returns the display name and optional setter together, so the header observes one consistent snapshot. A null setter makes the name read-only.
+| Extension | Registered by | Replaces |
+| --- | --- | --- |
+| `EditorInspector` | `[EditorInspector(typeof(T), includeDerived)]` | The body below the host's header for an object, component or asset of type `T`. |
+| `EditorPropertyDrawer` | `[EditorPropertyDrawer(typeof(T), "property")]` | The field of one serialized property on the exact type `T`. |
 
-Resolution prefers exact type, then inheritance distance, priority and stable type name. A new type generation builds a complete candidate snapshot; construction failures or registration conflicts preserve the previous snapshot. Conditional drawers may use `CanInspect`, but multiple actual matches still report ambiguity rather than choosing discovery order.
+An Inspector target must be a closed class type. The exact type takes precedence over an inheritable base declaration, and each type permits one registration. `includeDerived` matches derived classes only when there is no closer registration.
 
-Use `DrawProperties` for runtime-visible SerializableProperty members. The first group without an explicit Header becomes Properties. The context provides Editor/Interactions and the shared property renderer, not SceneEdits or every feature service. Inject only the required domain services through composition.
+A property drawer is built for a visible, editable property on a single selection. A read-only or mixed selection uses the standard field. The presentation also uses default layouts for multiple or missing targets.
+
+## Read the target
+
+`EditorInspectorTarget` identifies the single selection being inspected. It does not hold a live object or draft.
+
+| Value | Set when inspecting |
+| --- | --- |
+| `reference` | A scene, object, component or system. |
+| `moduleID` | The configuration of an active module. |
+| `assetPath`, `assetID` | An asset. |
+| `documentID`, `revision` | An editable asset draft. `documentID` is empty when no draft is open. |
+
+`isReadOnly` is `true` for an asset from a read-only installed source. A view can still offer navigation and previews, but must not submit asset edits.
 
 ## Route changes through the feature
 
-An `IPropertyDrawer` matches the declared property type and reads/writes through PropertyDrawContext. `SetValue` delegates mutation to the feature's `IInspectionPropertyEditService`, which records its neutral History. Do not mutate the serialized owner directly or introduce Scene dependencies into the generic renderer.
+The host renders the selection and component headers and owns document Apply and Revert. A custom Inspector submits edits through shared Editor actions from `context.actions`. To keep a standard field inside a custom scene Inspector layout, call `content.AddPropertyRow` with the property name; the host keeps that field's drawer, validation and History.
 
-Dynamic DrawValue inputs can provide tooltips, read-only state, HDR color and numeric bounds without inventing CLR attributes. Draft rendering separates a neutral state owner from a value owner borrowed for this frame; retained text must not keep plugin settings alive.
+A property drawer never modifies the target. It receives the current serialized value as `valueJson` and a `setValue` callback. Call `setValue` with replacement JSON from a control callback while the content is active. The owner of the property validates the value and records History.
 
-Color values remain linear. Swatches display sRGB; edited RGB decodes to linear before SetValue, while alpha passes unchanged. Ordinary float/vector/Rect/rotation/Transform controls use compact one-decimal presentation without rounding stored values. Precise text editing retains round-trip precision and the same declared range bounds.
-
-## Add useful presentation metadata
-
-[Editor annotations](../architecture/projects/inno-editor-annotations.md) control presentation without deciding persistence or changing serialization schema. Header descriptions and Tooltip are hover help. Text is persistent neutral explanation; HelpBox presents explicit informational/warning/error state. Multiple visibility conditions combine with AND, including truth/equality/null/reference-assignment conditions.
-
-An essential instruction should remain visible instead of being available only on hover. Custom metadata derives from InspectorPresentationAttribute and is interpreted by an explicitly registered attribute drawer. It can combine visibility, read-only state, labels, help and bounds or draw decorators. Generation/priority resolution avoids a central switch for plugin extensions.
-
-Authoring uses retain the conditional annotations. Player compilation semantically erases authoring-only uses, custom derived declarations and imports, while SerializableProperty retains runtime persistence. Do not put an authoring annotation object into runtime state.
-
-## Isolate inline failures and retained text
-
-`DrawInlineChild` follows the same renderer resolution, disabled scope, error reporting and full child-path identity as a normal property, without adding another row. A child drawer failure is presented locally; parents and later fields keep drawing. Inline rendering does not change readonly or SetValue semantics.
-
-Use TryGetTextState/SetTextState/ClearTextState for incomplete numeric, Guid or collection text. State belongs to one renderer, is keyed by a weak inspected owner, full property path and local key, and stores only neutral strings. Different hosts/renderers/objects cannot share accidental text state or retain a collectible generation through a static dictionary.
-
-## Share icons without panel dependencies
-
-Use `IInspectionIconProvider<TTarget>` to obtain a feature's icon policy. The Inspector composition depends on that interface instead of File Browser. Scene/object drawers read the same full-path settings objects as the other presentations; Settings is not a second icon resolver.
-
-Editor scripts receive selected drawer/property-edit contracts, not registries, activators or concrete feature mutation adapters. See the [Inspection reference](../architecture/projects/inno-editor-inspection.md) for the feature's edit contract.
+Return `false` from the drawer's `BuildContent` to fall back to the standard field. Call `content.UsePropertySection()` to present the drawer as a full-width section titled by the host instead of an inline row.
 
 ## Host drawer examples
 
+A custom Inspector body that keeps one host row and adds a label:
+
+```csharp
+using Inno.Editor.Interactions;
+
+public sealed class Spawner
+{
+    public int count { get; set; }
+}
+
+[EditorInspector(typeof(Spawner))]
+public sealed class SpawnerInspector : EditorInspector
+{
+    protected override void BuildContent(
+        EditorPanelContent content,
+        EditorInspectorTarget target,
+        EditorContext context
+    ) {
+        content.AddPropertyRow(nameof(Spawner.count));
+        content.AddLabel("Spawns happen at the start of each wave.");
+    }
+}
+```
+
+A property drawer that offers a reset button and otherwise keeps the standard field:
+
 ```csharp
 using System;
-using Inno.Assets;
-using Inno.Editor.Inspection.ImGui;
+using Inno.Editor.Interactions;
 
-[InspectionDrawer(typeof(TextAsset), priority: 100)]
-public sealed class TextAssetDrawer : InspectionDrawer<TextAsset>
+[EditorPropertyDrawer(typeof(Spawner), nameof(Spawner.count))]
+public sealed class SpawnerCountDrawer : EditorPropertyDrawer
 {
-    public override string icon => "T";
-
-    protected override (string name, Action<string>? setter) BindName(
-        InspectionDrawContext context,
-        TextAsset target
-    ) => (target.name, null);
-
-    protected override void Draw(
-        InspectionDrawContext context,
-        TextAsset target
+    protected override bool BuildContent(
+        EditorPanelContent content,
+        EditorInspectorTarget target,
+        string valueJson,
+        Action<string> setValue
     ) {
-        context.DrawProperties();
+        if (target.isReadOnly)
+        {
+            return false;
+        }
+        content.AddLabel("Count: " + valueJson);
+        content.AddButton("Reset", () => setValue("0"));
+        return true;
     }
 }
 ```
 
-```csharp
-using Inno.Editor.Inspection.ImGui;
-using Inno.Editor.ImGui;
-using Inno.Editor.ImGui.ImGuiWidget;
+## Related guidance
 
-public readonly record struct AuthoringWeight(float value);
-
-[PropertyDrawer(typeof(AuthoringWeight), priority: 100)]
-public sealed class AuthoringWeightDrawer : IPropertyDrawer
-{
-    public void Draw(PropertyDrawContext context)
-    {
-        float value = context.GetValue() is AuthoringWeight current ? current.value : 0f;
-        if (EditorUISession.current.widgets.CompactSliderFloat($"##{context.path}", ref value, 0f, 1f))
-            context.SetValue(new AuthoringWeight(value));
-    }
-}
-```
+- [Build consistent Editor controls](editor-widgets.md) lists the builder members.
+- [Register an action and menu](editor-actions.md) covers the actions an Inspector submits.
+- [Inno.Editor.Annotations](../architecture/projects/inno-editor-annotations.md) describes the attributes that shape standard fields.
+- [Inspect and edit properties](../manual/editor/inspector.md) describes the Inspector from the user's side.

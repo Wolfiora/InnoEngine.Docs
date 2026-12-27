@@ -48,7 +48,7 @@ An explicitly supplied tool runner is borrowed by content compiler factories. If
 
 ## Native product closures
 
-The distribution's internal `StandardNativeComponents` composition distinguishes Player, Editor and shader-tools requests. Player excludes ImGui, ImGuizmo and offline tools. Editor adds presentation and authoring tools. Shader-tools preparation selects only the offline compiler closure. These are immutable plans whose target bindings and SDK are frozen before execution.
+The distribution's internal `StandardNativeComponents` composition distinguishes Player, Editor and shader-tools requests. Player excludes offline tools. Editor adds presentation and authoring tools. Shader-tools preparation selects only the offline compiler closure. These are immutable plans whose target bindings and SDK are frozen before execution.
 
 The Browser static-player aggregate has real static build steps and no independent dynamic-build step. It belongs to the Browser aggregate executor; running it through the standalone executor is rejected.
 

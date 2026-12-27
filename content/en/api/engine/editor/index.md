@@ -20,7 +20,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [Audio](audio/index.md) | Session-owned Editor preview audio and isolated Edit/Play generations. |
 | [Automation](automation/index.md) | Browse Automation contracts from Inno.Editor.Automation. |
 | [Avalonia](avalonia/index.md) | Browse Avalonia contracts from Inno.Editor.Avalonia. |
-| [Core](core/index.md) | Presentation-independent Editor context, extension lifecycle, frame statistics and reload coordination. |
+| [Core](core/index.md) | Presentation-independent Editor frame, statistic, code-editing, timeline and reload coordination contracts. |
 | [Diagnostics](diagnostics/index.md) | The bounded Console backend, immutable occurrences and current diagnostic lifetime. |
 | [Exporting](exporting/index.md) | Presentation-independent export service, operation-scoped progress, cancellation and retirement. |
 | [Graph](graph/index.md) | Neutral graph editing sessions, weak controllers, canvas interaction state and recoverable History. |

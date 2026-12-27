@@ -23,11 +23,14 @@
             - slug: manual/editor/hierarchy
             - slug: manual/editor/scene-view
             - slug: manual/editor/inspector
+            - slug: manual/editor/modules
         - label: Content tools
           items:
             - slug: manual/editor/files
             - slug: manual/editor/material-drafts
             - slug: manual/editor/shader-editor
+            - slug: manual/editor/code-editor
+            - slug: manual/editor/animation
             - slug: manual/editor/audio-preview
         - label: Play, diagnose and export
           items:
@@ -35,6 +38,7 @@
             - slug: manual/editor/game-view
             - slug: manual/editor/console
             - slug: manual/editor/statistics
+            - slug: manual/editor/render-graph-viewer
             - slug: manual/editor/export
     - label: Scenes and objects
       items:
@@ -94,11 +98,14 @@
             - slug: manual/audio/play-audio
             - slug: manual/audio/mix-audio
             - slug: manual/animation/play-clips
+            - slug: manual/animation/control-state-machines
         - label: Input, text and UI
           items:
             - slug: manual/input/read-input
+            - slug: manual/input/bind-actions
             - slug: manual/text/shape-text
             - slug: manual/ui/use-documents
+            - slug: manual/ui/build-a-hud
             - slug: manual/ui/author-rml
     - label: Data and persistence
       items:
@@ -181,9 +188,7 @@
         - label: Script integration examples
           items:
             - slug: extending/examples/inno-editor-assets-editor-script
-            - slug: extending/examples/inno-editor-imgui-editor-script
             - slug: extending/examples/inno-editor-inspection-editor-script
-            - slug: extending/examples/inno-editor-panel-shadereditor-editor-script
             - slug: extending/examples/inno-editor-playmode-editor-script
             - slug: extending/examples/inno-editor-scripting-editor-script
             - slug: extending/examples/inno-editor-scripting-runtime-script
@@ -245,8 +250,6 @@
           items:
             - slug: backends/bgfx
             - slug: backends/bgfx-shaders
-            - slug: backends/imgui-rendering
-            - slug: backends/imgui-context
             - slug: backends/rmlui
         - label: Devices and text
           items:

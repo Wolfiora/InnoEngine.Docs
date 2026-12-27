@@ -5,8 +5,8 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Panel.Logging
   - Inno.Editor.Diagnostics
+  - Inno.Editor.Avalonia
 
 # Authoring metadata. Edit these fields and the text below.
 title: Logs and diagnostics
@@ -76,4 +76,4 @@ To produce those records, follow [write and retain logs](../diagnostics/write-lo
 
 The host creates and drives the panel. Extensions must not invoke its drawing lifecycle manually. For presentation changes, read [customize the Console](../../extending/customize-console.md).
 
-For grouping, native entry identity, layout and retirement mechanisms, read the [Console project explanation](../../architecture/projects/inno-editor-panel-logging.md).
+For history, grouping and entry identity, read the [Editor diagnostics project](../../architecture/projects/inno-editor-diagnostics.md).

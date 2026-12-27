@@ -12,7 +12,7 @@ description: Exercise real panels, input and authoring composition without copyi
 ---
 # Shared native Editor test fixtures
 
-`Inno.Testing.Editor.Native` owns the shared implementation of real ImGui contexts, input injection and temporary authoring projects used by contract and scale suites. Consumers use project references; they do not copy source, reference another test assembly or expose production internals.
+`Inno.Testing.Editor.Native` owns the shared fixture that creates a temporary project, its authoring services and the shared scene workspace for contract suites. Consumers use project references; they do not copy source, reference another test assembly or expose production internals.
 
 ## Choose a fixture
 
@@ -34,11 +34,11 @@ Project fixtures optionally enable actual settings and accept the public byte-do
 
 All returned services are borrowed. Do not dispose them separately or retain them after the fixture. `CreateScene` creates and loads an additive scene owned by the Edit session. `RefreshTypes` rebuilds the explicitly selected type catalog.
 
-Retirement preserves the established order for interaction, native UI, Console, plugins, assets, settings, execution, session and engine, then removes only the fixture's temporary project. Consumers must disable overlapping parallel use of ImGui global context and preserve owner-thread construction, drawing and disposal. Missing native inputs or discovery and failed real service operations remain errors, never fake usable hosts.
+Retirement preserves the established order for interaction, native UI, Console, plugins, assets, settings, execution, session and engine, then removes only the fixture's temporary project. Consumers use and dispose the complete fixture on one thread; returned services remain owned by the fixture. Missing native inputs or discovery and failed real service operations remain errors, never fake usable hosts.
 
 ## Infrastructure boundary
 
-This library declares `IsTestProject=false` and uses `xunit.assert` without the `xunit.core` build configuration. It has no independently discovered cases or execution layer. [Play Mode](inno-editor-playmode-native-tests.md) and other actual consumers declare their own execution and native prerequisites.
+This library declares `IsTestProject=false` and uses `xunit.assert` without the `xunit.core` build configuration. It has no independently discovered cases or execution layer. [Play Mode tests](inno-editor-playmode-tests.md) and other actual consumers declare their own execution and native prerequisites.
 
 Its public support API remains documented, including overloads and ownership. Being under `tests/` does not exempt it from signature coverage; test discovery classes and reusable infrastructure have different responsibilities.
 

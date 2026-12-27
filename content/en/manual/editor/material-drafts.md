@@ -16,7 +16,7 @@ description: Record detached material edits, preserve recovery and publish only
 ---
 # Edit a material source draft
 
-Material authoring separates a draft from the Assets owner's canonical material and the published runtime value. The UI-free `MaterialDocuments` service manages edits and recovery; presentation controls and shader-node drawers belong to the ImGui feature layer.
+Material authoring separates a draft from the Assets owner's canonical material and the published runtime value. The UI-free `MaterialDocuments` service manages edits and recovery; presentation controls and shader-node fields belong to the Avalonia presentation.
 
 ## Read and replace a detached value
 

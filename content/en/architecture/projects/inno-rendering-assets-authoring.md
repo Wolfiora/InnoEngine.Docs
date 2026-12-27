@@ -45,7 +45,7 @@ Supply live, explicitly owned dependencies as described above. These examples co
 
 ```csharp
 using System.Collections.Generic;
-using Inno.Core.Graphs;
+using Inno.Core.Collections;
 using Inno.Core.Serialization;
 using Inno.Rendering.Assets.Authoring;
 

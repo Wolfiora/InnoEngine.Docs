@@ -5,10 +5,11 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Panel.Hierarchy
+  - Inno.Editor.Scene
+  - Inno.Editor.Avalonia
 contracts:
-  - project.inno-editor-panel-hierarchy
   - project.inno-editor-scene
+  - project.inno-editor-avalonia
 
 # Authoring metadata. Edit these fields and the text below.
 title: Organize scenes and objects in Hierarchy

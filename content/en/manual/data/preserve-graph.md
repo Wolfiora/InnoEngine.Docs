@@ -5,12 +5,12 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Core.Graphs
+  - Inno.Core.Collections
 contracts:
-  - project.inno-core-graphs#document-and-definition-contract
+  - project.inno-core-collections#graph-and-store-contract
 exampleMode: host
 exampleProjects:
-  - Inno.Core.Graphs
+  - Inno.Core.Collections
 
 # Authoring metadata. Edit these fields and the text below.
 title: Preserve an editable graph across extension changes
@@ -28,7 +28,7 @@ This is a general node/port model. It does not provide a graph editor widget, sh
 The host supplies an active `SerializationRegistry` and a generation-scoped definition resolver. The example below creates one node and validates it; `math.float` is an illustrative definition ID that the caller must actually provide. If absent, validation preserves the node and reports a Missing warning.
 
 ```csharp
-using Inno.Core.Graphs;
+using Inno.Core.Collections;
 using Inno.Core.Serialization;
 
 static GraphValidationResult CreateAndValidate(
@@ -74,4 +74,4 @@ Use `Clone` for an independently mutable neutral copy, or `ReplaceContents` to p
 
 `GraphDocumentCodec.Encode` and `Decode` already persist the current neutral document through the shared serialization pipeline. Node/edge order is preserved, while property and metadata keys are written in ordinal order. Decoding creates a detached mutable document; it does not validate current definition availability or confer execution readiness.
 
-The asset owner still controls file format ownership, writes, catalog registration and publication. There is no legacy schema reader, former-ID alias or automatic migration promised by this model. Follow the [Graph reference](../../architecture/projects/inno-core-graphs.md) for exact codec and validation contracts.
+The asset owner still controls file format ownership, writes, catalog registration and publication. There is no legacy schema reader, former-ID alias or automatic migration promised by this model. Follow the [Graph reference](../../architecture/projects/inno-core-collections.md) for exact codec and validation contracts.

@@ -20,8 +20,6 @@ Understand how native and managed integrations fit into InnoEngine. These guides
 - [Inno.Adapter.Modules.DotNet](inno-adapter-modules-dotnet.md)
 - [SDL window and surface tests](../../contributing/testing/projects/inno-adapter-platform-sdl3-native-tests.md)
 - [Inno.Adapter.Platform.Sdl3](inno-adapter-platform-sdl3.md)
-- [Inno.Adapter.Presentation.ImGui.Bgfx](inno-adapter-presentation-imgui-bgfx.md)
-- [Inno.Adapter.Presentation.ImGui.Sdl3](inno-adapter-presentation-imgui-sdl3.md)
 - [Rendering backend, surface and deployment smoke tests](../../contributing/testing/projects/inno-adapter-rendering-bgfx-native-tests.md)
 - [Inno.Adapter.Rendering.Bgfx](inno-adapter-rendering-bgfx.md)
 - [Inno.Adapter.Serialization.DotNet](inno-adapter-serialization-dotnet.md)
@@ -37,8 +35,6 @@ Understand how native and managed integrations fit into InnoEngine. These guides
 - [Inno.Build.Toolchains.Bgfx.Shaders](inno-build-toolchains-bgfx-shaders.md)
 - [Inno.Build.Toolchains.Bgfx.Tools](inno-build-toolchains-bgfx-tools.md)
 - [Inno.Build.Toolchains.Bgfx](inno-build-toolchains-bgfx.md)
-- [Inno.Build.Toolchains.ImGui](inno-build-toolchains-imgui.md)
-- [Inno.Build.Toolchains.ImGuizmo](inno-build-toolchains-imguizmo.md)
 - [Inno.Build.Toolchains.MiniAudio](inno-build-toolchains-miniaudio.md)
 - [Inno.Build.Toolchains.Sdl3](inno-build-toolchains-sdl3.md)
 - [Inno.Build.Toolchains.Text](inno-build-toolchains-text.md)
@@ -47,10 +43,6 @@ Understand how native and managed integrations fit into InnoEngine. These guides
 ## Native
 
 - [BGFX implementation boundary](inno-native-bgfx.md)
-- [ImGui deployment and ABI tests](inno-native-imgui-tests.md)
-- [ImGui implementation boundary](inno-native-imgui.md)
-- [ImGuizmo loading and borrowed-state tests](inno-native-imguizmo-tests.md)
-- [ImGuizmo implementation boundary](inno-native-imguizmo.md)
 - [Native deployment lookup boundary](inno-native-libraryloading.md)
 - [MiniAudio loading and initialization tests](inno-native-miniaudio-tests.md)
 - [MiniAudio implementation boundary](inno-native-miniaudio.md)

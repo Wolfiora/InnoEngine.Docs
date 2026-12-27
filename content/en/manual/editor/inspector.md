@@ -5,10 +5,11 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Panel.Inspector
+  - Inno.Editor.Inspection
+  - Inno.Editor.Avalonia
 contracts:
-  - project.inno-editor-panel-inspector
   - project.inno-editor-inspection
+  - project.inno-editor-avalonia
 
 # Authoring metadata. Edit these fields and the text below.
 title: Inspect and edit the current target

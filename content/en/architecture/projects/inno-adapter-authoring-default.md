@@ -27,13 +27,13 @@ Start with [composing a runtime host](../../extending/runtime-host.md) and [runt
 
 ## Authoring-only composition
 
-`DefaultAuthoringAdapterCatalog` delegates runtime families to `DefaultAdapterCatalog` and adds explicitly supplied rendering-authoring and presentation providers. `EditorHost` consumes `IAuthoringAdapterCatalog`, not concrete SDL applications, BGFX devices, MiniAudio devices or ImGui contexts. This catalog belongs to the authoring closure, not Player execution.
+`DefaultAuthoringAdapterCatalog` delegates runtime families to `DefaultAdapterCatalog` and adds explicitly supplied rendering-authoring and presentation providers. `EditorHost` consumes `IAuthoringAdapterCatalog`, not concrete SDL applications, BGFX devices, MiniAudio devices or UI framework contexts. This catalog belongs to the authoring closure, not Player execution.
 
 Platform, Rendering and Storage factories remain required in the runtime options. Both authoring and presentation provider collections are required; an empty collection deliberately installs no provider for that family.
 
 ## Preflight and atomic creation
 
-Before allocating a GPU device, rendering-authoring registration validates exact runtime/authoring Backend ID pairing. Duplicate, missing and null registrations fail explicitly. Standard products select BGFX and ImGui; a custom product may select other compatible implementations.
+Before allocating a GPU device, rendering-authoring registration validates exact runtime/authoring Backend ID pairing. Duplicate, missing and null registrations fail explicitly. The standard Editor selects BGFX and the Avalonia presentation provider; a custom product may select other compatible implementations.
 
 Presentation uses the open `PresentationBackendID`, a frozen `supportedBackends` set and explicit context options. Unknown IDs, unassigned or duplicate providers and null results are errors. If shader, renderer or context creation fails, release all previously acquired resources and fail startup; never publish a half-initialized context.
 

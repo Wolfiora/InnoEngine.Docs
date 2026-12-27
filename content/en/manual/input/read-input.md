@@ -56,7 +56,15 @@ public static class PlayerInput
 
 Two consumers can query a press without taking it away from each other. The backend consumes transient state when it captures the next snapshot, not when a script reads it. A retained snapshot is still the old frame; read the current service for new state.
 
-Use committed text for text entry instead of translating physical key codes into characters. Physical key state does not encode keyboard layouts or input-method composition. The current stable contract does not include IME pre-edit/candidate presentation, gamepads or touch.
+Use committed text for text entry instead of translating physical key codes into characters. Physical key state does not encode keyboard layouts or input-method composition. Touch is not part of the current contract.
+
+## Read gamepads and other devices
+
+`Input.snapshot.devices` lists the connected devices of this frame. Each `InputDeviceState` has a `typeID` and its reported `controls` by control ID; a standard gamepad has the type `inno.input.gamepad` and the control names of `GamepadControl`. `Input.snapshot.deviceChanges` holds the ordered changes of the frame.
+
+`Gamepad.GetValue` reads one control of a gamepad state and applies a rescaled dead zone, 0.15 by default, to axes and triggers. Buttons do not repeat automatically.
+
+To let players use the keyboard and a gamepad for the same thing, prefer named actions: [Bind actions to keys, buttons and gamepads](bind-actions.md).
 
 ## Interpret keys and modifiers
 
@@ -73,7 +81,7 @@ The common event backend ignores globally consumed events. The Editor filters Ga
 - **No active scope:** run the query within the correct runtime frame and verify subsystem composition. The facade fails explicitly rather than silently returning empty input.
 - **A key remains absent:** verify window identity, focus, global event consumption and GameView routing before changing gameplay logic.
 - **Two sessions interfere:** ensure the factory creates a separate backend for each session. Do not share one consuming backend across them.
-- **Text differs from physical keys:** consume committed Unicode text. Pre-edit/candidate UI is outside the current contract.
+- **Text differs from physical keys:** consume committed Unicode text.
 
 Domain tests can use a synthetic backend. Real event-pump, window and device behavior still requires the owning platform's integration tests.
 

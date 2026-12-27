@@ -7,14 +7,14 @@ kind: how-to
 owners:
   - Inno.Editor.Core
   - Inno.Editor.Interactions
-  - Inno.Editor.ImGui
+  - Inno.Editor.Avalonia
 contracts:
   - architecture.ownership
   - manual.identity-and-missing
 exampleMode: host
 exampleProjects:
-  - Inno.Editor.Core
-  - Inno.Editor.ImGui
+  - Inno.Editor.Interactions
+  - Inno.Editor.Avalonia
 
 # Authoring metadata. Edit these fields and the text below.
 title: Add an Editor panel
@@ -23,47 +23,72 @@ description: Register a dockable panel and participate in the Editor's
 ---
 # Add an Editor panel
 
-An Editor panel is a discovered extension whose lifetime belongs to the Editor host. You provide its identity, content and owned state; the host creates the dockable window, attaches the extension, routes drawing and retires the generation.
+An Editor panel is a discovered extension whose lifetime belongs to the Editor host. You provide its identity, content and owned state; the host creates the dockable window, attaches the extension, creates one view for each visible interval and retires the generation.
 
-This guide describes the current host Editor and ImGui presentation path. A public CLR member is not automatically available to Editor scripts. In particular, the host lifecycle entry points `Attach`, `Draw` and `Detach` are excluded from script projection.
+This guide describes the current host Editor and its Avalonia presentation. A public CLR member is not automatically available to Editor scripts. In particular, the host lifecycle entry points `Attach`, `Draw` and `Detach` are excluded from script projection.
 
 ## Prerequisites
 
 Your extension assembly must participate in the current Editor's type discovery and product composition. Adding a class to an arbitrary assembly on disk does not load that assembly into the Editor. Use the existing host or plugin contribution that owns your extension.
 
-Reference `Inno.Editor.Core` for the panel contract. An ImGui panel also needs `Inno.Editor.ImGui` for the active presentation session. Domain state and shared behavior should remain in their existing owners instead of moving into the panel.
+Reference `Inno.Editor.Interactions` for the panel contract and `Inno.Editor.Avalonia` for the view host. Domain state and shared behavior should remain in their existing owners instead of moving into the panel.
 
 ## Declare a stable panel identity
 
-Derive from `EditorPanel` and apply `EditorPanelAttribute`. Choose an identity that remains stable when the display title changes. The identity is used for generated menu routing, visibility and state retention.
+Derive from `AvaloniaViewPanel<TView>` and apply `EditorPanelAttribute`. Choose an identity that remains stable when the display title changes. The identity is used for generated menu routing, visibility and state retention.
 
-The following host-side panel displays a hint through the current ImGui session. Compile it in an Editor extension assembly with the references above; it is not a standalone application or a runtime-script example.
+The following host-side panel shows one line of text. Compile it in an Editor extension assembly with the references above; it is not a standalone application or a runtime-script example.
 
 ```csharp
-using Inno.Editor.Core;
-using Inno.Editor.ImGui;
+using Avalonia.Controls;
+using Inno.Editor.Avalonia;
+using Inno.Editor.Interactions;
 
 [EditorPanel("sample.resource-notes", "Resource Notes", order: 600, menuPath: "Diagnostics")]
-internal sealed class ResourceNotesPanel : EditorPanel
+internal sealed class ResourceNotesPanel : AvaloniaViewPanel<TextBlock>
 {
-    protected override void OnDraw(EditorContext context)
-    {
-        EditorUISession.current.widgets.Hint("Select a resource to inspect its owner.");
-    }
+    protected override TextBlock CreateView(EditorContext context)
+        => new() { Text = "Select a resource to inspect its owner." };
 }
 ```
+
+`CreateView` returns a new, unparented Avalonia control. A control that already has a parent is rejected. Optionally apply `IconAttribute` to give the panel an icon.
 
 `menuPath` is a slash-delimited path beneath the generated **Panel** menu. Empty segments are rejected; surrounding segment whitespace is normalized. `separatorBefore` starts a visual group in the final category. `defaultOpen` applies before retained visibility is available.
 
 The current extension generation supplies the menu's checked state from `isOpen`. Do not maintain a second visibility flag for the menu.
+
+## Write a panel in an Editor script
+
+An Editor script does not reference Avalonia. Derive from `EditorContentPanel` and describe the content in `BuildContent`; the host presents it with the Editor's own controls and theme.
+
+```csharp
+using InnoEditor.Interactions;
+
+[EditorPanel("sample.resource-notes", "Resource Notes", menuPath: "Diagnostics")]
+internal sealed class ResourceNotesPanel : EditorContentPanel
+{
+    protected override void BuildContent(EditorContext context)
+    {
+        ui.AddLabel("Select a resource to inspect its owner.");
+        ui.AddButton("Refresh", () => { });
+    }
+}
+```
+
+`BuildContent` runs when the panel opens. A button callback is queued for the next presentation frame and runs only while that visible interval is still active. Override `refreshOnSelectionChange` to return `true` when the content is built from `context.queries`; the previous controls and queued callbacks are then discarded on each selection change, so keep independent state on the panel. `fillsPanel` lets the final view fill the panel and manage its own scrolling, and `opensInDocumentArea` places a new tab in the main document area unless a saved or user-selected placement exists.
+
+Use shared Editor actions for project changes that participate in selection, History and reload.
 
 ## Let the host run the lifecycle
 
 | Callback | Responsibility |
 | --- | --- |
 | `OnAttach` | Acquire panel-owned resources and subscribe through the appropriate owner. |
-| `OnDraw` | Render the current frame using the active presentation session. |
+| `CreateView` or `BuildContent` | Create the content for one visible interval. The host calls it each time the panel opens. |
 | `OnDetach` | Release subscriptions and owned resources, including partially completed attachment. |
+
+`AvaloniaEditorPanel` seals `OnOpen`, `OnDraw` and `OnClose`. When the panel closes, the host moves focus out of the view, removes it from the window and calls `Dispose` on it if the view implements `IDisposable`. Own external subscriptions in the view and release them there.
 
 Do not call `Attach`, `Draw` or `Detach` yourself from the extension. `Attach` rejects duplicate attachment. `Draw` rejects an unattached or not-ready instance. Detachment is idempotent after completion and also compensates a failed attachment.
 
@@ -71,9 +96,11 @@ If work is still active, detachment can report `RetirementPendingException`. Kee
 
 An ordinary draw failure closes and quarantines the failing instance for that generation. A pending retirement is not converted into an ordinary draw fault. Quarantine does not excuse a cleanup failure or permit a failed instance to continue capturing state.
 
-## Keep frame resources borrowed
+## Keep the view owned by its interval
 
-Read `EditorUISession.current` inside the active draw scope. Do not retain its frame-scoped UI resources, borrowed objects or plugin instances for later frames or generations. Keep persistent identifiers for state that must survive replacement and resolve them through the owning service when needed.
+Do not keep a view, its controls or plugin instances for a later open interval or generation. Keep persistent identifiers for state that must survive replacement and resolve them through the owning service when needed.
+
+A view from a reloadable assembly cannot register its own Avalonia properties or routed events, because those registrations can retain the retired assembly.
 
 For asynchronous work, use the owning operation's cancellation and retirement protocol. Completion of an ordinary `await` does not establish that execution resumed on the UI owner thread.
 
@@ -83,7 +110,7 @@ For asynchronous work, use the owning operation's cancellation and retirement pr
 - `allowScrolling` defaults to `true`. A full canvas can return `false` and manage navigation inside its content.
 - `initialSize` is an initial floating size in UI coordinates. Zero leaves native auto-sizing in control; a saved layout takes precedence.
 
-Use the shared presentation style for spacing, zoom and colors. Domain logic should not depend on native widget IDs or an ImGui window handle.
+Use the Editor theme resources for spacing and colors. Domain logic should not depend on a control instance or a window handle.
 
 ## Persist readable project state deliberately
 
@@ -91,7 +118,7 @@ Override protected `Capture(EditorState)` only when the panel owns project state
 
 When capture is enabled, `Restore(EditorState)` runs after attachment and before replacement capture. Missing or incompatible values use the fallback supplied to `EditorState.Get`. Only successfully restored instances may capture subsequent state; reentrant discovery during restoration must not write default values over the saved document.
 
-The current host coordinates readable sections and ImGui layout in the same `editor.ini` document. Do not introduce another panel-settings file or a separate writer for that document. Unknown extension sections are retained when an extension is temporarily absent.
+The current host coordinates readable sections and the dock layout in the same `editor.ini` document in the project root. Do not introduce another panel-settings file or a separate writer for that document. Unknown extension sections are retained when an extension is temporarily absent.
 
 ## Handle assembly replacement
 

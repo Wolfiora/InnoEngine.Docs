@@ -27,11 +27,11 @@ Platform-specific system integration stays with the platform. Sharing a backend 
 
 ## Current backend areas
 
-The source contains backend areas for Bgfx, DotNet, FileSystem, ImGui, Interop, MiniAudio, RmlUi, Sdl3, and Text. Consult the actual selected product and API surface instead of assuming that every area participates in every deployment.
+The source contains backend areas for Bgfx, DotNet, FileSystem, Interop, MiniAudio, RmlUi, Sdl3, and Text. Consult the actual selected product and API surface instead of assuming that every area participates in every deployment.
 
 ## Native ownership
 
-The [BGFX](projects/inno-native-bgfx.md), [ImGui](projects/inno-native-imgui.md) and [ImGuizmo](projects/inno-native-imguizmo.md) implementation overviews locate the engine's rendering and Editor presentation boundaries without mirroring third-party API references.
+The [BGFX](projects/inno-native-bgfx.md) implementation overview locates the engine's rendering boundary without mirroring third-party API references.
 
 Use the engine facade and its documented ownership protocol. Do not directly call an upstream function or release its handle merely because the native library exports it. Bindings expose an ABI; they do not erase the facade's threading, borrowing, or shutdown constraints.
 
@@ -48,7 +48,6 @@ Native generation and deployment belong to the build pipeline. Runtime loaders c
 - [Load dynamic modules](dotnet-modules.md) for explicit host discovery and collectible generations.
 - [Publish a managed deployment](dotnet-publishing.md) for SDK and process diagnostics.
 - [Prepare a content cache](file-content-cache.md) for verified publication and concurrent readers.
-- [Present Editor UI](imgui-rendering.md) for color transfer and viewport lifetime.
 
 ## Project integration reference
 

@@ -63,7 +63,7 @@ Playback copies track/keyframe data and marker payloads after validation. Editin
 
 ## Choose clocks, layers and markers
 
-Scaled time follows the session's scaled frame clock; unscaled time uses its unscaled interval. Step and Linear tracks sample compatible values. Positive weights contribute within the highest active layer for each target/binding pair. Different destinations remain separate even when they use the same binding ID. Pausing stops time advancement while retaining the current sampled contribution.
+Scaled time follows the session's scaled frame clock; unscaled time uses its unscaled interval. A keyframe without an outgoing curve holds its value until the next keyframe; one with a curve interpolates along that cubic Bézier curve. Positive weights contribute within the highest active layer for each target/binding pair. Different destinations remain separate even when they use the same binding ID. Pausing stops time advancement while retaining the current sampled contribution.
 
 Markers carry stable event IDs and neutral payload bytes through the session event dispatcher. Current forward advancement emits markers in the interval after the previous time through the new time, including crossed loop segments. A marker exactly at time zero is not emitted merely by starting playback or wrapping to zero. Do not assume a marker is a native audio callback or an owner-independent asynchronous task.
 
@@ -75,4 +75,4 @@ Markers carry stable event IDs and neutral payload bytes through the session eve
 - **A previous handle stops working:** check completion, explicit stop and session generation instead of reusing its slot identity.
 - **Capacity is exhausted:** coordinate active playback ownership; the default 16,384-playback limit is finite and rejects additional admission.
 
-Continue with [animation bindings](../../extending/animation-bindings.md) or the [runtime reference](../../architecture/projects/inno-animation-runtime.md).
+To play an asset with states and transitions, see [Drive an animation state machine](control-state-machines.md). Continue with [animation bindings](../../extending/animation-bindings.md) or the [runtime reference](../../architecture/projects/inno-animation-runtime.md).
