@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scripting
 apiSurface: source-clr
-sourceFingerprint: 75fd3c66c45674d4a8aeba91212e0bf58ab15086639f8fe60b3bd9faf50eb56b
+sourceFingerprint: 54d369263ab9c966d0c0479ac024dfbbb53f454cf9bd60da7e27fca789c4711b
 contracts:
 - project.inno-editor-scripting
 
@@ -29,3 +29,5 @@ aliases: []
 **Parameter `cancellationRequested`:** Whether cancellation is draining owned work.
 
 **Parameter `canCancel`:** Whether this exact operation currently admits cancellation.
+
+**Parameter `isApplying`:** Whether the host is preparing or publishing a replacement generation.

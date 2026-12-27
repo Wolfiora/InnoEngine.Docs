@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Identity
 apiSurface: source-clr
-sourceFingerprint: 97a4d0f516d089a7891dfd0bd9fd2bccc86ae98c1b71f7ca9073c64bca9c4309
+sourceFingerprint: 27223b5178aa2038bc673046e449dbc602cd47ea26e5b8897fec37d79f9b8f92
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

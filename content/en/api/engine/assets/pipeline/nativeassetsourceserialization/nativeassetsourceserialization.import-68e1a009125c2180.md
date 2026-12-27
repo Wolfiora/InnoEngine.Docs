@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Assets.Pipeline
 apiSurface: source-clr
-sourceFingerprint: 70adcb8cf463e73c6bbe984da7c339f89317b3e846332f032144f08a41febc22
+sourceFingerprint: e691f0f7794314914833dba4eaa9b45b0e2ba45d0f0e3d17f33d22841009fd99
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -33,5 +33,7 @@ outdated: false
 A detached asset ready for an import transaction.
 
 ## Exceptions
+
+**Exception `T:Inno.Assets.Pipeline.AssetImportExtensionUnavailableException`:** Thrown when the declared asset type has not been published by the host or the authoring worker.
 
 **Exception `T:System.InvalidOperationException`:** Thrown when the source type identity is incompatible.

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Events
 apiSurface: source-clr
-sourceFingerprint: ae99397dc2ecc69a9ffe3870f53ff4a10d99853eceacf32dfc3e3d4eeab7da8b
+sourceFingerprint: d09d3ea631a36721015895fd6642ec5567728534a6266832a2f7992bb426dc07
 contracts:
 - project.inno-core-events#dispatch-and-lifetime-contract
 

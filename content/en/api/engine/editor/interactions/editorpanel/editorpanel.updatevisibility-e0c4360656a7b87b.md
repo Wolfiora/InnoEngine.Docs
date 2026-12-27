@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 5fcb3bc11989b3e49922a9df891b33e700ceb354ce3e5b54523b096bd4ce54fa
+sourceFingerprint: dcab97aac3ed2035381edea327b9375bf87b76043fc98ac99da5b8cbc08dddfd
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -30,4 +30,4 @@ outdated: false
 
 ## Remarks
 
-Opening failures schedule close compensation. Non-pending callback failures propagate to the extension owner.
+Opening and refresh failures schedule close compensation. Non-pending callback failures propagate to the extension owner.

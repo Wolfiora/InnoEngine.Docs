@@ -6,7 +6,7 @@ title: Inno.Editor.Settings
 kind: project
 owners:
 - Inno.Editor.Settings
-sourceFingerprint: 1d331aad6b38c4d45a121a5aec0cccd742a51c07e4796972ba1867031c245046
+sourceFingerprint: 0211c0153db7443306d317baf59b781576305c638fc2f058bd262f5069f9a059
 contracts:
 - architecture.editor-generations
 - architecture.ownership

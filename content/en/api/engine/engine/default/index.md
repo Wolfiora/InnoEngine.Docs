@@ -14,5 +14,6 @@ Find types in this project category. Each type links to its exact declarations a
 | Type | Purpose |
 | --- | --- |
 | [DefaultEngine](defaultengine/index.md) | Provides explicit default product composition, independent of Editor and Player loop implementations. |
-| [EngineSessionComposition](enginesessioncomposition/index.md) | Supplies strongly typed product-owned inputs to the default engine composition without exposing concrete backends. |
+| [EngineSessionComposition](enginesessioncomposition/index.md) | Supplies product resources and adapter selections for the default session services. |
+| [GameHud](gamehud/index.md) | Connects a session&#39;s game document to action routing and the active output. The document survives presentation device changes. |
 

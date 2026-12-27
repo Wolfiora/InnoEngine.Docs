@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: editor-script
-sourceFingerprint: 88cf6b05dbcbbc20bfa649f290f7d9100201c16ab23beec8f32d8a21a56a9adf
+sourceFingerprint: 8d60fc983f063f09791310d1cba8695a03e6b9a421261acf6c0d7a3f37e1f781
 apiScope: Editor
 contracts: []
 
@@ -19,4 +19,4 @@ outdated: false
 
 ## Remarks
 
-Null channels retain their current values. The action revalidates ownership and parent invertibility on execution. Local values and incoming references remain governed by the existing scene history and identity rules.
+Null channels retain their current values. The scene owner revalidates the target and parent invertibility on execution. Local values and incoming references remain governed by the existing scene history and identity rules.

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Audio
 apiSurface: source-clr
-sourceFingerprint: 264f0dd3feaa52d030ab23db29cb07af9aaf9318cecd5dc7bbe96c0c4020daf0
+sourceFingerprint: 055a8822fadc54a518f66be29463b6e3b0c09c3deac31125a43e198e9d810359
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,8 @@ outdated: false
 
 ## Returns
 
-The preview voice handle, initially in the preparing state.
+The new preview voice handle, or an invalid handle when playback is unavailable.
+
+## Remarks
+
+Replaces the current Editor preview without stopping other Edit session audio.

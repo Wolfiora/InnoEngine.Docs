@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Rendering
 apiSurface: editor-script
-sourceFingerprint: 6afe618611873b8d628fe4b65eb9fba834771631f4684b9c337d599a34558e0e
+sourceFingerprint: 92276c57e34e53aacf09ef747a52a5c9a47c34f9e4034a6932c6f0ab03b5c1a1
 apiScope: Editor
 contracts: []
 
@@ -16,3 +16,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** The contributor is running in an isolated Game world without access to Editor documents.

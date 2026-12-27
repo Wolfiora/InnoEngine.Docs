@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Mathematics
 apiSurface: source-clr
-sourceFingerprint: f4a76a4f00178b3741914330a59b1fc24c54c7da43780cf1fad0f620fd3dd748
+sourceFingerprint: 1ffc8abd121319a40e32ea830f8c34dfb54f782118d4ff5c13bf128bd4a91e8d
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

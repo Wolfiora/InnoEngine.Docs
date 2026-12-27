@@ -16,6 +16,10 @@ Find types in this project category. Each type links to its exact declarations a
 | [Gamepad](../../gamepad/index.md) | Queries standard gamepads through the same session-owned device protocol as plugin devices. |
 | [IInputService](../../iinputservice/index.md) | Exposes the current immutable input snapshot to runtime systems and scripts. |
 | [Input](../../input/index.md) | Provides script-friendly access to the current frame&#39;s input snapshot. |
+| [InputActionEdge](../../inputactionedge/index.md) | Records one ordered activation or deactivation of an action in the captured frame. |
+| [InputActionFrame](../../inputactionframe/index.md) | Freezes the evaluated action values and ordered activation edges for one runtime frame. |
+| [InputActionKind](../../inputactionkind/index.md) | Determines the dimensions and normalization of an action. |
+| [InputActionState](../../inputactionstate/index.md) | Contains an action&#39;s final value and aggregate edges from one evaluation frame. |
 | [InputChange](../../inputchange/index.md) | One neutral transition in delivery order. Retained values do not hold event handlers or platform buffers. Key and button fields apply to their respective kinds; position holds movement or wheel values. Composition values apply to compositio… |
 | [InputChangeKind](../../inputchangekind/index.md) | Identifies ordered keyboard, pointer and text transitions. |
 | [InputDeviceChange](../../inputdevicechange/index.md) | Describes one ordered transition retained independently of the plugin that produced it. |

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: a0176da4dbb5b04251aaa3ce7488d425ccfd80e187408d6a9ba6229672c8b0a0
+sourceFingerprint: f8abc9214ff1d09795d9c49ebddc44fd8698a9b7e49e07dc5e0a104019b0801a
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Parameters
 
-**Parameter `reference`:** The live scene, object, component or system identity, when inspecting a scene selection.
+**Parameter `reference`:** The exact scene, object, component or system reference, when inspecting a scene selection.
 
 **Parameter `moduleID`:** The active module's stable ID, when inspecting module configuration.
 

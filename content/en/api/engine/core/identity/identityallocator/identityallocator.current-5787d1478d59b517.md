@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Identity
 apiSurface: source-clr
-sourceFingerprint: 45ecba01f0d1f1c0c164a76171e0fd5472436b9c5ce88f834e15f0d99fe3c576
+sourceFingerprint: c604605e064ab7a73956eefe7b44485a1127651f6d5c888d9da91a5af9beae3f
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -19,3 +19,5 @@ outdated: false
 ## Exceptions
 
 **Exception `T:System.InvalidOperationException`:** Thrown when the caller is outside a runtime session execution scope.
+
+**Exception `T:System.ObjectDisposedException`:** The allocator has retired.

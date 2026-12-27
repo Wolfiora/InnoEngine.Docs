@@ -6,7 +6,7 @@ title: Inno.Editor.Shaders
 kind: project
 owners:
 - Inno.Editor.Shaders
-sourceFingerprint: ab441ecf6b06e43e83e7006e825d711dbe6d7d13367e52e32d92e4b53014064f
+sourceFingerprint: 0b0c1fddd22dea12046a39ad1f93a4184f1dde0a5c434c9ff46ed8d81f1ddc9f
 contracts: []
 outdatedFor: e8b4039c11e03fd0504e2a5e5bdc28ef6658f684075d82fb7cc08103768d723f
 

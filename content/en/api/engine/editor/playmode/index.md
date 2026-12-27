@@ -14,6 +14,9 @@ Find types in this project category. Each type links to its exact declarations a
 | Type | Purpose |
 | --- | --- |
 | [EditorFrameStep](editorframestep/index.md) | Selects how many fixed-delta frames a paused preview or Play session simulates. |
+| [EditorInputActionReading](editorinputactionreading/index.md) | Reports scalar components and activation flags for an action observed in Play. |
+| [EditorInputDeviceReading](editorinputdevicereading/index.md) | Reports one device from the same Play frame as the evaluated actions. |
+| [EditorInputMonitor](editorinputmonitor/index.md) | Reports device and action readings from the most recent Play input frame. |
 | [EditorPlayExecutionOptions](editorplayexecutionoptions/index.md) | Supplies the desktop Play loop with project-owned execution, viewport input and presentation. |
 | [EditorPlayModeController](editorplaymodecontroller/index.md) | Implements the deterministic state machine for one editor Play Mode workflow. |
 | [EditorPlayModeEnter](editorplaymodeenter/index.md) | Configures one Play Mode entry requested by an action client. |

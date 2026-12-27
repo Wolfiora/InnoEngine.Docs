@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 19582b312c6a0f17ee73b3dfafb668fdca8fffdd15cb1e573a0fc51da0ecd597
+sourceFingerprint: 55a93697da96243b8d3e9933c70cdd23cc3cfea6c196f1512c3c14c8c4aab9b9
 apiScope: Editor
 contracts: []
 

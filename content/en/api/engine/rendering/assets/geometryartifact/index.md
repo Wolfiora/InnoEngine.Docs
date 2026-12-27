@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Assets
 apiSurface: source-clr
-sourceFingerprint: ab6bc8305188e427738b5e284d75245cbe70f3acf11784f0fdc2fd57e71d712b
+sourceFingerprint: 85ba4dae9d2698e6d865108223cd7b8926037ff1511116e3ed8f0cf351da003b
 contracts:
 - project.inno-rendering-assets
 

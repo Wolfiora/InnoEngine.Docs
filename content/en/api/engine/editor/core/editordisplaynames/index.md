@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Core
 apiSurface: source-clr
-sourceFingerprint: 48b4da4b1e0db6dce56b30b24aa3515e7f6c97cea45d956584cc01ac947d6303
+sourceFingerprint: 5e7c065ace672d9ccd03ce6db0e88d9a1aa716a12d45cf36da247a4250c9c83d
 contracts:
 - api.projects.inno-editor-core#lifecycle-and-failure-contracts
 

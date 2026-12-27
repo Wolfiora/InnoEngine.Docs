@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Assets.Pipeline
 apiSurface: editor-script
-sourceFingerprint: 41dcc4b66cae8f5e6d6fc53c27e72e08cc3589b14c07aa9647c24913e5b64ba0
+sourceFingerprint: 6c38fac537a91fee7ddbf73f2032752e6235c697610b544c22ce83db3836f3ad
 apiScope: Editor
 contracts:
 - manual.scripting.use-script-api

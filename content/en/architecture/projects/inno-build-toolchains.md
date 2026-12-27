@@ -6,7 +6,7 @@ title: Inno.Build.Toolchains
 kind: project
 owners:
 - Inno.Build.Toolchains
-sourceFingerprint: 9f2a7fb3af7b982a43c9566374a28fafd38f107d916082f484ec253206abd5d2
+sourceFingerprint: f187c52905caca6a07889475b8de7b1ddce907f982a79953526bd68feda374ff
 contracts: []
 outdatedFor: 521579d03546399907b96785012b424f7a4d6e03a2c7c18a597616e1b5f59a7f
 

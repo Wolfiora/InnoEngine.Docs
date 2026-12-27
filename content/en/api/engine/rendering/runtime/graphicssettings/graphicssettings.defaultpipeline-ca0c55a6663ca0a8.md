@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: source-clr
-sourceFingerprint: 4cd1fcfb66a7e28a0906fb9419aeab0175f18b8ffded3173db17f774df10e478
+sourceFingerprint: 166c679912878fb0e885ab6a8bf6cb68d1e492c719c5e8e9c2bb5d6ca092b7be
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** No rendering runtime is bound to this execution scope.

@@ -6,7 +6,7 @@ title: Inno.Editor.Automation
 kind: project
 owners:
 - Inno.Editor.Automation
-sourceFingerprint: 34fd957c8e9eaeb70232972af39c028822f9fcd9476655d96e8886181e8435c2
+sourceFingerprint: 03bf3a8fbbdd8263ec2e2dd78036dcc140cf728d26bf284889b5abd2d0db7570
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

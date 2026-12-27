@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Runtime
 apiSurface: source-clr
-sourceFingerprint: 25efb51f48183730e2237fc40e91636ee03bb003c5cbbaa01d4b852c74299dae
+sourceFingerprint: 6f9fb4d68a8f47cdeb9e2d7c3f23fbbb7847549b62c95d8c5af379842b8ece51
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,4 +22,4 @@ outdated: false
 
 ## Exceptions
 
-**Exception `T:System.IO.InvalidDataException`:** Module ordering, ownership, dependencies, code names or fingerprints differ.
+**Exception `T:System.IO.InvalidDataException`:** Code unit ordering, ownership, dependencies, code names or fingerprints differ.

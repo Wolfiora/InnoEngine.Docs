@@ -6,7 +6,7 @@ title: Inno.Rendering.Shaders
 kind: project
 owners:
 - Inno.Rendering.Shaders
-sourceFingerprint: c647e665a7f1ef1028ce9245dd09eff4bc564ffb1865aaf243e08087f52c96c5
+sourceFingerprint: c9973b30f6696a16d12cd6d93ea4926b3fc4eef0710872b2fe4ea81ff307e8f0
 contracts: []
 outdatedFor: c8308e075286409736bac740a9a5a0926591fe20104ba0539f41292d9188618b
 

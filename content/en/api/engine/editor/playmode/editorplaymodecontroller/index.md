@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.PlayMode
 apiSurface: source-clr
-sourceFingerprint: 87a116151ebb6e6057691c8b1927b9bd47938c9192216243a76ebc13c3bedd26
+sourceFingerprint: 49ef07212618ea8f40580a5bf961e427bb7e78b9e8e7e2dfe1c13298d5e1931b
 contracts:
 - project.inno-editor-playmode
 
@@ -20,4 +20,4 @@ aliases: []
 
 ## Remarks
 
-The editor host advances transitions at frame-safe points. Editable scenes remain owned by the scene workspace while the controller owns only the isolated runtime session.
+The editor host advances transitions at frame-safe points. Editable scenes remain owned by the scene workspace while the controller owns the connection to the Play worker.

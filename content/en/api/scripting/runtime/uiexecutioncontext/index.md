@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.UI
 apiSurface: editor-script
-sourceFingerprint: 49c2b2db20870d570b41f03b613b4475de1b659f9984d30510c68e6745c14169
+sourceFingerprint: ce4bf09854db2b6ff13a8ecf7b498350b1b822fd0c3e356bfc8e5f2e493b1004
 apiScope: Runtime
 contracts: []
 

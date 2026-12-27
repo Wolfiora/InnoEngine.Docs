@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: editor-script
-sourceFingerprint: b46446d7a38e7c9003d676a31a7670a8370d8a457c7ea0935b8e253917855bbc
+sourceFingerprint: beead3e658c80935414a9af6197f7620b9f4fa312019c0a55996f175634063dd
 apiScope: Runtime
 contracts: []
 
@@ -16,3 +16,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+This state does not depend on whether lifecycle dispatch is suspended.

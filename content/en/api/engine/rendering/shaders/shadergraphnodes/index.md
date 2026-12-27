@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Shaders
 apiSurface: source-clr
-sourceFingerprint: d95bf70635e93cc360fd61741528521b9288d628b2b4144c11751c18a41192e8
+sourceFingerprint: 67313bd3e3e27b977754b6761c1574b0081548a3dfb9f6515495aa9d5373ceae
 contracts:
 - project.inno-rendering-shaders
 

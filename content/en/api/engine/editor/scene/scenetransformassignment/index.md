@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: bcf3966fb4ab0b471fdc8efceef173b67b8d54c75913182a79239de112501192
+sourceFingerprint: f7a4a44448c4c79a11238aca3bc0c54b0860730470ef8908748b520049a98812
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Remarks
 
-Null channels retain their current values. The action revalidates ownership and parent invertibility on execution. Local values and incoming references remain governed by the existing scene history and identity rules.
+Null channels retain their current values. The scene owner revalidates the target and parent invertibility on execution. Local values and incoming references remain governed by the existing scene history and identity rules.

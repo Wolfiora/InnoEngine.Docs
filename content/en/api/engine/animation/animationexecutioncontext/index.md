@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Animation
 apiSurface: source-clr
-sourceFingerprint: 70cb7c251b6d76f539134d49930bc2557b399996c7f6f6ba53384ebdb8cbed4e
+sourceFingerprint: 32b954043aaf61fb2cba928e44804bdcf2f6eaa216d0cd4d5419142fdaad7dc4
 contracts:
 - project.inno-animation#target-and-service-contract
 

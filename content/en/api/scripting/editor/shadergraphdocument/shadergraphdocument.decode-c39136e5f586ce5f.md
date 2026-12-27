@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Shaders
 apiSurface: editor-script
-sourceFingerprint: e2aa0cc8babbc31dfbcbadebaae1905003cd4617d959186c2500826ebee0fc38
+sourceFingerprint: ba7f360fe7023574baaa2c45c2342aca77445e8d119f107673949afaf4e7d27e
 apiScope: Editor
 contracts: []
 

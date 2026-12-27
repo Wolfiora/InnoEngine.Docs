@@ -6,7 +6,7 @@ title: Inno.Editor.Annotations
 kind: project
 owners:
 - Inno.Editor.Annotations
-sourceFingerprint: 309a975b52552828bc9403d2ddb4ad8d8b154d9f9a491e3928fa785710df8903
+sourceFingerprint: 4032e5e9cb784665f5e92030d971712b71b67d4d891437ceeec2a0e5f2953441
 contracts:
 - architecture.ownership
 outdatedFor: 1169f5fb9e218d8fc73515929ca992a6328aa4356d9fd7ed97b1d117bfba99c1

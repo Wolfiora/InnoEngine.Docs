@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Diagnostics
 apiSurface: source-clr
-sourceFingerprint: a6bc202e09477913ecf18ebcc5259d42bb34738807756f200518ec0c5f6c9172
+sourceFingerprint: 8b0851597b969ea6342cf1c0e742169aa18976ad16fae40227b69a79249c2c41
 contracts:
 - project.inno-core-diagnostics#producer-and-presentation-contract
 

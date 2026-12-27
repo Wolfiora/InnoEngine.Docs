@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.Toolchains
 apiSurface: source-clr
-sourceFingerprint: 407998c9ee2c6f72c14479821709e0237763b6a8231bb5346c61efbfa0e5d51e
+sourceFingerprint: 6ff393d6d9d043183b8957254d5cf72aec045d2751ccbeed72297130e6ce0f5c
 contracts:
 - project.inno-build-toolchains
 

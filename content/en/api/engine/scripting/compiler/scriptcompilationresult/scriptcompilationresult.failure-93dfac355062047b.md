@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scripting.Compiler
 apiSurface: source-clr
-sourceFingerprint: cbf1168ff2967a714d89cba3b5c830fd294981c36096c60bbc1308eac14f2d44
+sourceFingerprint: 679ee0f733b39be6c6ba04f8febbfe57d884aefabf8a66406cd20103c1d8ec59
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,4 +22,4 @@ outdated: false
 
 ## Returns
 
-A failed immutable result with no output directory or module deployments.
+A failed immutable result with no output directory or code deployments.

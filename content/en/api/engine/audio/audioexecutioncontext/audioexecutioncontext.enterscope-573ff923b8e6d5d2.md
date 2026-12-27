@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Audio
 apiSurface: source-clr
-sourceFingerprint: 0cbcd7cd4709039b9f5b709d215bab8b18c7b80d610860dbadefdd3303a8047a
+sourceFingerprint: 293fbb71a07773adac514cd2781f1ca75e710c6897ef2a396b9661a704d5f0bb
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Parameters
 
-**Parameter `audio`:** Host-owned audio service exposed to script-facing operations.
+**Parameter `audio`:** Session-owned audio service exposed to script-facing operations.
 
 ## Returns
 

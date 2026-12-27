@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Audio
 apiSurface: source-clr
-sourceFingerprint: 85fdd29d9dfe76bdaafb150ffc070c5a44798aadf941bbf9f34ec58a6a4e1763
+sourceFingerprint: df32c7fa15a7860af3c7270cea9b0b546914ab67628fa82ee7fcf3bb2039bfee
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

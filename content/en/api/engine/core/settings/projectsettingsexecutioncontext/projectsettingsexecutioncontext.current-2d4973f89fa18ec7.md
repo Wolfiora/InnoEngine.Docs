@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Settings
 apiSurface: source-clr
-sourceFingerprint: 862fa2f510fbe43e108ca175234daa9065298ebe2ec556ed047f71426c8f233e
+sourceFingerprint: 8f3a2fa40b3b1e6fc3a00ef4d07fc5c9e2f2f0aad3c982f2d4ef127d01e3538c
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -19,3 +19,5 @@ outdated: false
 ## Exceptions
 
 **Exception `T:System.InvalidOperationException`:** Thrown when no settings lookup is active for the caller.
+
+**Exception `T:System.ObjectDisposedException`:** The bound project has closed.

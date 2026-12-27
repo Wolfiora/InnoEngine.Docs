@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Audio
 apiSurface: source-clr
-sourceFingerprint: 1f2de8c2e6e5b6fc4e20f761cd010ca89f97b1e4d17518fc46481a575f8b4915
+sourceFingerprint: f1b6b6959df85582bcf28dc86b84aae5f2d839d2a58e7fef17dd90604fa4e9cd
 contracts:
 - project.inno-audio#playback-and-device-contract
 

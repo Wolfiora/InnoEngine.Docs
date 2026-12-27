@@ -6,9 +6,9 @@ title: Inno.Build.Tasks
 kind: project
 owners:
 - Inno.Build.Tasks
-sourceFingerprint: c0e2f3a4dd46f2ac9382b92677d76b38c46ce3763e296faecb88c55fc4092742
+sourceFingerprint: 7c5ec46dcd3180b839963b33f4122f0c1dabc62667f38d5abe97f56e514b73d8
 contracts: []
-outdatedFor: 708d5d3956b6e1f392195115569da9d6294a037d9e14618a6bac3763d030c5ac
+outdatedFor: 2d9c0cc5853e4b0d95f4a8d9d5b97396b50b8f02e65b337aae824be7e91b69be
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

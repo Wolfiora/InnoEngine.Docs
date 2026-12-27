@@ -6,7 +6,7 @@ title: Inno.Build
 kind: project
 owners:
 - Inno.Build
-sourceFingerprint: 4f890bf20a3eba9ee5f969551b5ec4be20831f93e6e714486a1756ebe187ba97
+sourceFingerprint: 0db7f44e5a262066cb5c150bfd9f6d19c72c67758d1f4c967099f53bc1ad2771
 contracts: []
 outdatedFor: 3d29af8d080fc47d792ec848a3e4d4661bed151c12ceb03ad6f85ed83d149ec1
 

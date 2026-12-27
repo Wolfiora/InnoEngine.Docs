@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: c942acf737786f071f3b6d8ca583f4cbf81ba3e1166a5a86a7200b13b00df951
+sourceFingerprint: 2f44c12e69c653787589919cf483e32d3f95df51bc566c4e956572444ec28ce1
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Returns
 
-A caller-owned identity scope for the Edit scenes while not playing and the isolated Play scenes after Play Mode commits. Dispose it after consumption; it retains no scene instances and stale identities never resolve to a replacement session or generation.
+A caller-owned identity scope for the locally presented scene world, or an empty scope when the Play world is in a worker. Dispose it after consumption; it retains no scene instances.

@@ -6,7 +6,7 @@ title: Inno.Editor.Rendering
 kind: project
 owners:
 - Inno.Editor.Rendering
-sourceFingerprint: 7e26b1a519f602bec3d93d468ba162a96822cc7525227ea6dd234a257423d6bf
+sourceFingerprint: 45b6e5a2ba9dabbead5ebd7000417507bfb97cc75b17b797a7636cee26d969e3
 contracts: []
 outdatedFor: 5fae93dc28556536b599efcfa1cd1483b276be33e39b5ff310760a829983452b
 

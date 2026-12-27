@@ -41,6 +41,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [IToolchainWorkspaceProvider](itoolchainworkspaceprovider/index.md) | Owns the relationship between physical build storage and host tool execution paths. |
 | [ManagedBuildExecution](managedbuildexecution/index.md) | Owns a reusable, exclusively leased source workspace containing verified copies of an operation&#39;s inputs. |
 | [ManagedBuildInputSnapshot](managedbuildinputsnapshot/index.md) | Freezes the selected SDK&#39;s evaluated managed source graph without compiling a product. |
+| [ManagedBuildProperties](managedbuildproperties/index.md) | Collects declared MSBuild inputs for a single evaluation. The caller retains the original properties for execution and separately verifies imports and evaluated items. |
 | [ManagedProjectGraphCapture](managedprojectgraphcapture/index.md) | Evaluates repository project inputs in one selected SDK process without executing project targets. |
 | [NativeArtifact](nativeartifact/index.md) | Identifies one exact output and its producer-declared role. |
 | [NativeArtifactPublisher](nativeartifactpublisher/index.md) | Publishes complete native products by source and toolchain identity under process-shared ownership. |

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Audio
 apiSurface: source-clr
-sourceFingerprint: 15637567cd8f5783335bc8de06b8ef612d8980a6b0e329319ea6521065d9b47e
+sourceFingerprint: 15017e8474a8d7e056f3ba809e370cb953c1843aa39c4db5aa2a10621b71aa33
 contracts:
 - project.inno-editor-audio
 

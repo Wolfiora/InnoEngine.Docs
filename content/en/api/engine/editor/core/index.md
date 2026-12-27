@@ -31,6 +31,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorTextSymbol](editortextsymbol/index.md) | Describes a source symbol offered for completion and hover. |
 | [EditorTimelineKey](editortimelinekey/index.md) | Identifies a key on an editor timeline and optionally describes its displayed span. |
 | [EditorTypeSpecificity](editortypespecificity/index.md) | Ranks assignable editor extension targets by class ancestry, with interface registrations one step away. |
+| [IEditorAuthoringProjection](ieditorauthoringprojection/index.md) | Projects detached authoring contributions into a host-owned registry. |
 | [IEditorReloadGuard](ieditorreloadguard/index.md) | Describes whether an editor owner has released the state required for a generation change. |
 | [IEditorReloadParticipant](ieditorreloadparticipant/index.md) | Contributes editor-owned live state to an assembly reload without coupling the reload requester to a feature domain. |
 | [IEditorTextLanguage](ieditortextlanguage/index.md) | Provides immediate, synchronous language analysis for an Editor draft. |

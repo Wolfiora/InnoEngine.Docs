@@ -42,6 +42,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [SerializationRegistry](serializationregistry/index.md) | Owns one generation-aware converter registry and provides deterministic root serialization operations. |
 | [SerializationRevisionAttribute](serializationrevisionattribute/index.md) | Declares a sealed identity source&#39;s transient revision member, which covers all serialized state and pure getters. |
 | [SerializationSnapshot](serializationsnapshot/index.md) | Holds an immutable, neutral capture of serialized values without retaining the source object or its generation. |
+| [SerializationSnapshotProjection](serializationsnapshotprojection/index.md) | Projects existing scalar fields of a frozen object for a single encoding. Structural edits, converters and live property access are outside this operation. |
 | [SerializationTypeMetadata](serializationtypemetadata/index.md) | Freezes member access, construction and restoration callbacks for an exact closed declaration. |
 | [SerializationWriter](serializationwriter/index.md) | Writes a structured object during the active serialization operation. |
 | [SerializedIdentityRemapper](serializedidentityremapper/index.md) | Rewrites selected scalar identities in a serialized value and its nested serialized payloads. |

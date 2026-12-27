@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Assets.Pipeline
 apiSurface: source-clr
-sourceFingerprint: 0b48d308e8e081b057adbe6b5d1888824c70721c07a41f4cfb9815e4358c05e2
+sourceFingerprint: 68dfbdb87aa3e9adfd427bcb20778212d0372ee9c979f6a5e78e123edd20f748
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -27,3 +27,7 @@ outdated: false
 ## Returns
 
 The verified identity of the current content closure.
+
+## Remarks
+
+The export checks the committed catalog and drains pending watcher changes at the call boundary. Later notifications belong to the next update. The worker validates transitive inputs before reusing the snapshot.

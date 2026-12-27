@@ -6,7 +6,7 @@ title: Inno.Editor.Interactions
 kind: project
 owners:
 - Inno.Editor.Interactions
-sourceFingerprint: 0f730c79ccee91479eb97c75a71c1835f1c20a133e8c3c9a90a3478af5ff27c4
+sourceFingerprint: 1be4ede12a6f3a61203b2abcd5c10694477d57fcc654f7faea9668fae7d19dce
 contracts:
 - architecture.editor-generations
 - manual.identity-and-missing

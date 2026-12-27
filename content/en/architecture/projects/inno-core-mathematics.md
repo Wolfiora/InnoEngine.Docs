@@ -6,7 +6,7 @@ title: Inno.Core.Mathematics
 kind: project
 owners:
 - Inno.Core.Mathematics
-sourceFingerprint: 78fe996902cbe4a28de8fa500cdbe0164820e37dd2e6b745f17dc721a28bfceb
+sourceFingerprint: 67610559e8fd3fb63799c8e239a908c705f8f1d5c5f6ff8da43bf014d705768f
 contracts: []
 outdatedFor: b3f42a0f1a14e522accd42ba30560cab92b1b8003ada947e2a87ffb26707ec02
 

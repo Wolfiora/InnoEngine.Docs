@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: source-clr
-sourceFingerprint: a7ae631d50763e922bfed2bf426a56ea369054d539fe79613dcb176df6fd752b
+sourceFingerprint: 2d59ae8d0ddef5b65e3ae7d8c6de50b3def88bf05da3ebc03a62dd6f25cd1ae9
 contracts:
 - project.inno-rendering-runtime
 
@@ -17,3 +17,7 @@ description: null
 outdated: false
 aliases: []
 ---
+
+## Remarks
+
+Each source borrows the sink on the collecting thread for one callback. A failed callback publishes no items.

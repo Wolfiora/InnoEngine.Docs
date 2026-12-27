@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Project
 apiSurface: source-clr
-sourceFingerprint: 4727155ca990b937321a0e54a3d87e38a9387dee81a299fb31be1fbfba0d85c5
+sourceFingerprint: fc93925e96fb2a30148049863702bcc46b9d7a7b3e35920a38e3f3804f633130
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.ObjectDisposedException`:** Project retirement has begun.

@@ -6,7 +6,7 @@ title: Inno.Editor.Interactive
 kind: project
 owners:
 - Inno.Editor.Interactive
-sourceFingerprint: 8bc807a78a84bb46aa36359f2e64a66752e92fad1ccc746aaddcec0e71259043
+sourceFingerprint: f332b63f3e69aa0ba1359ec844b15b2b7a6b278cd8c96280acc2a13db29e9245
 contracts: []
 outdatedFor: 824df323c3ee999dc59d295368dd4f8995242f108bf23afe0638c4eb5a2d2a79
 

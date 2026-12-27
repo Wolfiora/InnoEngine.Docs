@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scripting
 apiSurface: source-clr
-sourceFingerprint: e1924ece255ba43138645dff91e0ded71727acf4772108bb22e4e5cc6ef61df8
+sourceFingerprint: 2dc89001d8b6be4a2e71dc235e6b0da7416abee60db49e67012657786f258e8b
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -23,3 +23,13 @@ outdated: false
 ## Returns
 
 An owner-thread registration to release before retiring the world.
+
+## Exceptions
+
+**Exception `T:System.ArgumentNullException`:** The supplied session is null.
+
+**Exception `T:System.InvalidOperationException`:** The module is inactive, the world has no published generation or another binding is active.
+
+## Remarks
+
+The module releases any remaining binding when it stops. Releasing an old registration again cannot detach a later binding of the same world.

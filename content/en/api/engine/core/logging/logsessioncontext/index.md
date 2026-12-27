@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Logging
 apiSurface: source-clr
-sourceFingerprint: 1abecd8e90b2792817c1acd0a818d4c536f17852774b5733c13225b4a456340d
+sourceFingerprint: 06e5440e28096077abc651221dfdaaac8d71d56045eff01e73f1695f21e4eb5c
 contracts:
 - project.inno-core-logging#delivery-and-ownership-contract
 

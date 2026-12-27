@@ -6,7 +6,7 @@ title: Inno.Core.IO
 kind: project
 owners:
 - Inno.Core.IO
-sourceFingerprint: 7ac34c7ccea220dfef7fe63b590caa07b2174d75f9d16e0175eab10b48b45d11
+sourceFingerprint: 07546d8acfdd7fbea8071ae5e131ec6645b8065d151c0d0f156fbb1b813b7613
 contracts: []
 outdatedFor: a4337d6a963069ad22f7f16e82d2683ded5070f215e9160be9fdea99e3d906f1
 

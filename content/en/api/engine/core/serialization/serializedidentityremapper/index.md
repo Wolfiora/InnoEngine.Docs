@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Serialization
 apiSurface: source-clr
-sourceFingerprint: 2cb9799d407cc03eba4ef5ba1acc3f4ccee589a0be35122f6e3d9d0f97d7f659
+sourceFingerprint: 2e769a950c053b89418267ace2cf20ee079a02868e52e7eba27f6eb3c26e130c
 contracts:
 - project.inno-core-serialization#operation-and-generation-contract
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scripting
 apiSurface: source-clr
-sourceFingerprint: 3fa437db1667135953df552028affc20e42674071359c6f0c3c229b54173e9ee
+sourceFingerprint: 93b5927d5045882e383be667996099dc6c36759cd7f93b9a0c64af59b3aa7b67
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Returns
 
-A ticket bound to the exact request. Success requires activation and completed retirement verification; a faulted host returns a failed ticket and requires restart.
+A ticket bound to the exact request. Success requires activation of the requested generation. A faulted host returns a failed ticket and requires restart.

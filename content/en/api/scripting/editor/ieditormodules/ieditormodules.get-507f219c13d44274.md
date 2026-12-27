@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: dc6629d56f276b937b54c0ba63e77775d99b09610b0bc655e19a4426c140aec4
+sourceFingerprint: 4bfe77ba52ec5ae7e8e4b469689239f24ea4d399147bbb045ebb5165ae35048d
 apiScope: Editor
 contracts: []
 
@@ -23,8 +23,8 @@ outdated: false
 
 ## Returns
 
-The live module. Use it within the current callback.
+The live module. Values retrieved during start may be cached until stop.
 
 ## Exceptions
 
-**Exception `T:System.InvalidOperationException`:** No available module implements the requested type.
+**Exception `T:System.InvalidOperationException`:** The match is missing or ambiguous, or starting it would create a dependency cycle.

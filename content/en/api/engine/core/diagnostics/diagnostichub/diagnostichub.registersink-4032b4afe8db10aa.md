@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Diagnostics
 apiSurface: source-clr
-sourceFingerprint: 3b9a505d782b5d81972414775055abd437993bd6025035cacc1057636e9a55c3
+sourceFingerprint: 6fb5f9cf9b153988cb33ed8d62cb302bdc7c5c53a4f3b981fef14713102e06ac
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -24,4 +24,4 @@ outdated: false
 
 **Exception `T:System.ArgumentNullException`:** Thrown when `sink` is null.
 
-**Exception `T:System.InvalidOperationException`:** Thrown when the sink cannot accept the current diagnostic snapshot.
+**Exception `T:System.InvalidOperationException`:** The sink is already registered or cannot accept the current diagnostic snapshot.

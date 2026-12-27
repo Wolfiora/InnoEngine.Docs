@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Player.Runtime
 apiSurface: source-clr
-sourceFingerprint: a42a839335fd928415b7be854851c04fcb69a8662c2fd5c6fe6bd3e274ae2d7f
+sourceFingerprint: 1872b87a242004f9f329edc69fd61b191bd6280931e171e4dece6a6e42a67934
 contracts:
 - project.inno-player-runtime
 

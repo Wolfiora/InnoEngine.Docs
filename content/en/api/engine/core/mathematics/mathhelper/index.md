@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Mathematics
 apiSurface: source-clr
-sourceFingerprint: e866e7c1275ed7279d4a3f50c9a6d3029f67b4f5755e244dd9ff80777e699a71
+sourceFingerprint: 6a0463da707aba7c26dc121b80ec882e63b4a59d577c9dc5ecf143d0847f261c
 contracts:
 - project.inno-core-mathematics#numeric-and-layout-contract
 

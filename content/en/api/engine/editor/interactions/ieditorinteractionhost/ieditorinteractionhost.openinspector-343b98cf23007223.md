@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: 8e717eedc0f067f01cb8645f009c9c48b3ac77f193f9bc8ea7691ce01bff9652
+sourceFingerprint: 1986c884ebff848ca547677c6af7063e4294787e8c7013e82ead720b7494e6e5
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Parameters
 
-**Parameter `targetType`:** The resolved live type for registration lookup.
+**Parameter `targetType`:** The resolved declaration for registration lookup.
 
 **Parameter `target`:** The selected target's neutral identity.
 

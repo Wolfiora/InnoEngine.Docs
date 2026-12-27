@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: editor-script
-sourceFingerprint: af0f1871b9204731538bc515854ad9ee3dd82c5539cee0104ea4ef6eee3cb039
+sourceFingerprint: 7e23f4dc407fee56f0fa4512dae0fc30535a385db7382b752357339b05cebd60
 apiScope: Runtime
 contracts:
 - manual.scripting.use-script-api
@@ -19,3 +19,7 @@ description: null
 outdated: false
 aliases: []
 ---
+
+## Remarks
+
+Each source borrows the sink on the collecting thread for one callback. A failed callback publishes no items.

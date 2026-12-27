@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Assets
 apiSurface: source-clr
-sourceFingerprint: cac40780c4c165adbc8acd59aa9a7e6a814aea1f2663e4fec599076b2aea81da
+sourceFingerprint: 976ccf4d3974497f6f17d2ea1668bc4fe0cc228c03da2bd0f8c2b3a9bf9fed46
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Remarks
 
-Capture with AssetImportSettingsEdits.CaptureRequest on the workspace owner thread. Execution validates the current importer type and fingerprint before writing. Import failure is reported separately from persistence.
+Query `assets/import-settings` by persistent asset identity before staging new property bytes. Execution validates the current importer type and fingerprint before writing. Import failure is reported separately from persistence.

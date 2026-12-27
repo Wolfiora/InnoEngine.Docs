@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: editor-script
-sourceFingerprint: 9f65add8af6e4de37ce20828659c7d5422b5bba3f5c47037be2071290d31f1de
+sourceFingerprint: b3b2dc3db85bd31fa6aa3c456c1fbb8ed57d72e5d9433cfaf3693e335f78612a
 apiScope: Editor
 contracts: []
 
@@ -16,7 +16,3 @@ source: xml
 description: null
 outdated: false
 ---
-
-## Remarks
-
-Use on the Editor owner thread while this module is active. Queries pin the current type generation, never open documents or record History, and reject retired or foreign identities without rebinding by name. Results remain readable after edits or shutdown. Refresh between pages if the scene changes.

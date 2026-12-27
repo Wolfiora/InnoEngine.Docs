@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Settings
 apiSurface: source-clr
-sourceFingerprint: 16f33045cf12458c68da596a422adb3c1c23b6812c8c68af9e9807801e9e92af
+sourceFingerprint: b9ee7d8c7bad51e2d69c389740f33246bd98528d1aac0275398eb9fe211da9b8
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -27,3 +27,5 @@ A strict last-in-first-out execution scope owned by the caller.
 ## Exceptions
 
 **Exception `T:System.ArgumentNullException`:** Thrown when `settings` is `null`.
+
+**Exception `T:System.ObjectDisposedException`:** The supplied project has closed.

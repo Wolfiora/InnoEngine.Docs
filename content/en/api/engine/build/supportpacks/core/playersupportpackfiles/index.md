@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.SupportPacks.Core
 apiSurface: source-clr
-sourceFingerprint: 8bd49db7202da07cadd317ab644099e55f006349138016cd2111168c98764e3b
+sourceFingerprint: fdcd787a127c371e13feaf805a64582f37b4615bb9b351d47d81e91934a9a6c7
 contracts:
 - project.inno-build-supportpacks-core
 

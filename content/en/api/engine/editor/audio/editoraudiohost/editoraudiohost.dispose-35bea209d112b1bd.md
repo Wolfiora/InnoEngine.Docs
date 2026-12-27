@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Audio
 apiSurface: source-clr
-sourceFingerprint: 57693466cc3edfa197a6b7a38d548fc116d9596c35e1542d1f522717654a7d5d
+sourceFingerprint: 5eef32a53ff94ad30dd5c74de9cfc44515f88fe021a785cb6c924ee8a4af2a1d
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,7 +15,3 @@ source: xml
 description: null
 outdated: false
 ---
-
-## Exceptions
-
-**Exception `T:Inno.Core.Execution.RetirementPendingException`:** An audio generation still owns resources that require a later retirement attempt.

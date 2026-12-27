@@ -6,7 +6,7 @@ title: Inno.Extensibility.Modules
 kind: project
 owners:
 - Inno.Extensibility.Modules
-sourceFingerprint: 781e37a5b548ec5ce452cf1ecea1b206d53bb1e87bb8b5da00f7fce3720d000a
+sourceFingerprint: 809d3db0c618fd03b71cb50d2cac3ee1db058c0dea2554f2456410476957a138
 contracts: []
 outdatedFor: 02bee26404c10c1a5b604b4120e5479a44bbfe5699862b92fb849769269a07d2
 

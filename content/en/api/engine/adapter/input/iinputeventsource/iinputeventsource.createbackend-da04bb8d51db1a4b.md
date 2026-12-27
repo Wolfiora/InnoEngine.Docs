@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Adapter.Input
 apiSurface: source-clr
-sourceFingerprint: 4f480b419ac1721760a8f46f59c341936bcba28a21cc69fd345df4db07de3ea3
+sourceFingerprint: 1a5c008265c467fedee60b4b37c96508f417f23cd85904ef6173f5e4e48595b4
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Returns
 
-A caller-owned input backend connected to this event source.
+A caller-owned input backend connected to this source.

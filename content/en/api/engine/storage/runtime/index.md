@@ -13,5 +13,6 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
-| [StorageRuntime](storageruntime/index.md) | Binds one application storage sandbox throughout every runtime frame. |
+| [StorageModule](storagemodule/index.md) | Binds one application storage sandbox throughout every runtime frame. |
+| [StorageRuntimeOptions](storageruntimeoptions/index.md) | Limits concurrent operations and the size of individual writes. |
 

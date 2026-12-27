@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scripting.Compiler
 apiSurface: source-clr
-sourceFingerprint: 18fbe46e504c373bce190444db1e96a5c6726893bba586948d55735eea13eef4
+sourceFingerprint: f985e439311a6f22b158b2ad3abbf4a8fe6d5af2c3aaf98cce5723fe0f68ed0a
 contracts:
 - project.inno-scripting-compiler
 

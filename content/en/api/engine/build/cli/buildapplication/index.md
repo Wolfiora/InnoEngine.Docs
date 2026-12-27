@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.Cli
 apiSurface: source-clr
-sourceFingerprint: 10857359f42af5255162a84919f896505e72ea62ab04da8bccb9ceeb8a00180c
+sourceFingerprint: cbab0a24148331b0f31c4ff208978db86a3891184da2ac910b25972359876405
 contracts:
 - project.inno-build-cli#product-preparation-and-ownership
 

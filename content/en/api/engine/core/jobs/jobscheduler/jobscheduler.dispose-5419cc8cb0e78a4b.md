@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Jobs
 apiSurface: source-clr
-sourceFingerprint: e331a4c02f55c98310f3e25828ff949f5f72c8f506c548cabb26d031bd9a7814
+sourceFingerprint: 6e76f032f02af06b1bb4b41656d7be61e937ce8b62cd5633943563af25e826b7
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

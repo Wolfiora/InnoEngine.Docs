@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Build.Composition
 apiSurface: source-clr
-sourceFingerprint: d2cb8c04a2c4b5cecfbbfd3e8fc148de7aad062a6de050830b8ce9b35d9d205f
+sourceFingerprint: 7475feddb01b5e7c9d5450d659b970a232dceef60d72b0be016b1da347a237f5
 contracts:
 - project.inno-build-composition
 

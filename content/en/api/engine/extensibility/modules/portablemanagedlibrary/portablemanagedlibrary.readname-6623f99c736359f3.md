@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Extensibility.Modules
 apiSurface: source-clr
-sourceFingerprint: 2f7586b532608a3413c37b125abc7bddadc1dac762adb145b74004ad4b59446b
+sourceFingerprint: d8c5d9ecbda86f8de5c618a665f5f81f94154c8384cca918e34c26741e209703
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

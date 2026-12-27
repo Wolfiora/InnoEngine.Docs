@@ -6,7 +6,7 @@ title: Inno.Editor.Avalonia
 kind: project
 owners:
 - Inno.Editor.Avalonia
-sourceFingerprint: c22f94c8656918f50a92802955f9397a5ca9ab95ac78aadf647df8b560ecd979
+sourceFingerprint: 8d034b0bb68aab846e93077b4348a912121219bf19c7244f5190749e625a522c
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -30,6 +30,10 @@ Hosts one Avalonia view per visible interval of an interactive Editor panel.
 ### Inno.Editor.Avalonia.AvaloniaEditorRuntime (engine)
 
 Presents an active interaction runtime in an Avalonia workbench.
+
+### Inno.Editor.Avalonia.AvaloniaExecutionSurface (engine)
+
+Provides the worker's primary surface to the platform renderer without creating an input endpoint.
 
 ### Inno.Editor.Avalonia.AvaloniaInspectorControls (engine)
 
@@ -78,4 +82,12 @@ Displays a frame ruler, playhead and one lane of keys for an editor document. Th
 ### Inno.Editor.Avalonia.AvaloniaViewPanel`1 (engine)
 
 Creates an Avalonia control when an Editor panel opens.
+
+### Inno.Editor.Avalonia.AvaloniaViewportComposition (engine)
+
+Holds the drawing surface and its in-flight transfer for an Avalonia viewport.
+
+### Inno.Editor.Avalonia.AvaloniaWorkerOutput (engine)
+
+Adapts one platform worker output to an Avalonia window on its dispatcher.
 

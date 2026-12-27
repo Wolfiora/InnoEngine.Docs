@@ -6,7 +6,7 @@ title: Inno.Editor.Exporting
 kind: project
 owners:
 - Inno.Editor.Exporting
-sourceFingerprint: e6eaa4d335cad9e659d5be6260fa3ca6c58be03211e9ce532fd9c8d2e4999b08
+sourceFingerprint: 70b35a12dee94a98ed8f0967a95ad8f84c890e96dd02fbc19c5360fa357df816
 contracts: []
 outdatedFor: d284daa47b49db71de7ad9cecb5e3ebc1da6a27da8f2bd3f2424833b8c4ad7ab
 

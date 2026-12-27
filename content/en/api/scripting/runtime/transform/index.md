@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: editor-script
-sourceFingerprint: d2b9a6a21a932d9766f3439486b0e2faa15a4ea2b38fce486ec620b2ada5f0f6
+sourceFingerprint: d5e45f158f8b4d392a520c04f2bf2abf897f066751fd20af3916d0bf823994f8
 apiScope: Runtime
 contracts:
 - manual.scripting.use-script-api

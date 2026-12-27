@@ -45,10 +45,11 @@ Find types in this project category. Each type links to its exact declarations a
 | [AnimationParameter](animationparameter/index.md) | Defines an input to animation transitions or blend trees. |
 | [AnimationPlaybackAllocator](animationplaybackallocator/index.md) | Owns opaque playback identity encoding without requiring a runtime to inherit a fake service base. |
 | [AnimationPlaybackHandle](animationplaybackhandle/index.md) | Identifies one generation-checked animation playback owned by a runtime service. |
-| [AnimationPlaybackSnapshot](animationplaybacksnapshot/index.md) | Detached playback state for a single controller. Restoring it requires the same asset, state, transition and parameter identities. It holds no references to the source instance. |
+| [AnimationPlaybackProjection](animationplaybackprojection/index.md) | A detached read of controller playback. Unlike a checkpoint, it cannot restore or advance playback. |
+| [AnimationPlaybackSnapshot](animationplaybacksnapshot/index.md) | Detached playback state for a single controller. Restoring it requires the same controller definition, state, transition and parameter identities. It holds no references to the source instance. |
 | [AnimationPlaybackState](animationplaybackstate/index.md) | Describes the observable lifecycle of one animation playback. |
 | [AnimationPlayOptions](animationplayoptions/index.md) | Stores immutable options used to begin one animation playback. |
-| [AnimationSample](animationsample/index.md) | Stores one final blended value emitted for a stable binding identifier. |
+| [AnimationSample](animationsample/index.md) | Stores one final numeric value or provider-owned segment emitted for a stable binding identifier. |
 | [AnimationSampling](animationsampling/index.md) | Provides backend-neutral interpolation and weighted composition used by animation runtimes. |
 | [AnimationState](animationstate/index.md) | Describes one node in the animation state graph. |
 | [AnimationTarget](animationtarget/index.md) | Identifies a transient animation destination without retaining the destination object. |
@@ -57,7 +58,6 @@ Find types in this project category. Each type links to its exact declarations a
 | [AnimationValue](animationvalue/index.md) | Stores one backend-neutral scalar, vector, or quaternion animation value. |
 | [AnimationValueKind](animationvaluekind/index.md) | Describes the number and interpretation of components in an animation value. |
 | [IAnimationBindingSink](ianimationbindingsink/index.md) | Receives final backend-neutral samples after runtime blending has completed. |
-| [IAnimationControllerPlayer](ianimationcontrollerplayer/index.md) | Exposes an animation controller playing on a runtime scene component. |
 | [IAnimationExtensionTransition](ianimationextensiontransition/index.md) | Applies provider-defined transitions between extension keys. |
 | [IAnimationPlaybackParameters](ianimationplaybackparameters/index.md) | Exposes the current parameter values held by one Animation playback instance. |
 | [IAnimationService](ianimationservice/index.md) | Defines backend-neutral animation playback and control for one isolated runtime session. |

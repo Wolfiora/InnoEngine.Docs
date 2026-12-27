@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Rendering.Runtime
 apiSurface: editor-script
-sourceFingerprint: 09f8b33f311cadeb4b27073bab352544915126462a5e289a70531356ace84b24
+sourceFingerprint: 9d15befb942ffb4526c7cc4bb2ad283b7a1be9acaa457d179d68cc5f8477473d
 apiScope: Runtime
 contracts: []
 
@@ -16,3 +16,7 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Remarks
+
+Read extension settings through the generation's Configure hook. The canonical asset can contain a candidate revision while this request uses the last successfully configured generation.

@@ -6,9 +6,9 @@ title: Inno.Editor.Audio
 kind: project
 owners:
 - Inno.Editor.Audio
-sourceFingerprint: 94a50262ebec991b288ef46bdccd6b5d68f2877950697994e8003a9745bc8cd3
+sourceFingerprint: 0df95490b6162888e3a42bd039e4c4f632e90f4699692c28a78612702d02d4f5
 contracts: []
-outdatedFor: b415d60ab5067b0c74c4eacb95fe29e0c39cbc7ab1b5a1a243bdd443eb26ef56
+outdatedFor: 541b93ca0ab0e0298a3397fc779675476d225fb945104c53a46ce8b9e36f4047
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

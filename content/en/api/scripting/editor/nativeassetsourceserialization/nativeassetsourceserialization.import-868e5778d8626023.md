@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Assets.Pipeline
 apiSurface: editor-script
-sourceFingerprint: e923dd248d70238ab506dda656aa2e135b8d240e6491b70e43500c6362eba0c5
+sourceFingerprint: d2266bf30f932106717a351f8bbe22ee7564fee0fd8b36648968236be58daa47
 apiScope: Editor
 contracts: []
 
@@ -34,5 +34,7 @@ outdated: false
 A detached asset ready for an import transaction.
 
 ## Exceptions
+
+**Exception `T:InnoEditor.Assets.AssetImportExtensionUnavailableException`:** Thrown when the declared asset type has not been published by the host or the authoring worker.
 
 **Exception `T:System.InvalidOperationException`:** Thrown when the source type identity is incompatible.

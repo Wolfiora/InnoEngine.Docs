@@ -13,5 +13,5 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
-| [TextRuntime](textruntime/index.md) | Owns imported font leases and a replaceable Unicode shaping backend for one runtime session. |
+| [TextModule](textmodule/index.md) | Owns imported font leases and a replaceable Unicode shaping backend for one runtime session. |
 

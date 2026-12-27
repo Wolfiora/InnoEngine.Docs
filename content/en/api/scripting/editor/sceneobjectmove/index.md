@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: editor-script
-sourceFingerprint: ff0130d18991f5df7c495d3ec6aecc5764a37748a55db6c700359184bd6746f1
+sourceFingerprint: 282826fa80aca57da521d2085b9160aa38bc5553cce356bb635e255ee7421b45
 apiScope: Editor
 contracts: []
 
@@ -19,4 +19,4 @@ outdated: false
 
 ## Remarks
 
-Identities are persistent IDs owned by the loaded destination scene. The action resolves and revalidates them on execution; a stale scene or parent is reported as unavailable instead of being matched by name.
+The final explicit action target is the exact destination. All preceding targets are the moved objects in order.

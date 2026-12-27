@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: editor-script
-sourceFingerprint: 6dde97a240ed0ad77b2b7025fea47553c1a9b8866cf47f03f0dea3285d8e99f6
+sourceFingerprint: a0e82d1d20d90c6616d9653cbccd95cf98911f96c5ee9517c5d6e2e4d54641cd
 apiScope: Runtime
 contracts: []
 
@@ -28,3 +28,7 @@ The first matching component.
 ## Exceptions
 
 **Exception `T:System.InvalidOperationException`:** Thrown when no matching component exists.
+
+## Remarks
+
+A query for `T:InnoEngine.Scene.GameBehavior` includes the mandatory `T:InnoEngine.Scene.Transform`. Use a concrete type when looking for a specific script.

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: source-clr
-sourceFingerprint: 512f3496e826662379a49fd57a74ffdf5da20b680d3781f34e29a1c8b96e9fcd
+sourceFingerprint: 932cd291f9b0ed981f30f9be14cc2ed2f16501be8eebe789e52cca3facdef151
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -27,3 +27,7 @@ The first matching component.
 ## Exceptions
 
 **Exception `T:System.InvalidOperationException`:** Thrown when no matching component exists.
+
+## Remarks
+
+A query for `T:Inno.Scene.GameBehavior` includes the mandatory `T:Inno.Scene.Components.Transform`. Use a concrete type when looking for a specific script.

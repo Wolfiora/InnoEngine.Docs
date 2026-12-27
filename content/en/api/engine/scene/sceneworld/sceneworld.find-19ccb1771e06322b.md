@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: source-clr
-sourceFingerprint: ae3b2cf5034d7d2eae666059e48f2196069eeeddf9c0418f387c499665beea07
+sourceFingerprint: e88839ddc4e7c57060474b967e2d3028ba6dbac8a0ae9e00c907f105f638fbe1
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,4 +26,8 @@ outdated: false
 
 ## Returns
 
-The live compatible object, or `null` when this world does not own one.
+The compatible registration, or `null` when this session has no matching registration.
+
+## Remarks
+
+Registration is also available during scene and prefab reconstruction. Use ```M:Inno.Scene.SceneWorld.FindCommitted``1(System.Guid)``` to limit gameplay observation to published scene members.

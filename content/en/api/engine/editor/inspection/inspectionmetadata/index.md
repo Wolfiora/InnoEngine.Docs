@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Inspection
 apiSurface: source-clr
-sourceFingerprint: 469b848e979f6f7f7818ffbd56405e1566f328d6939148ca9b07d82c4d67913f
+sourceFingerprint: f11c6c6581b0c7a1ff045994a6570dc7e5d546d0e25e9152f20e2bfacba3e4d2
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

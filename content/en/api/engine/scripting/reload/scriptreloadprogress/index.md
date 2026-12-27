@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scripting.Reload
 apiSurface: source-clr
-sourceFingerprint: 2c17ff184517153f3d6e44a138a73337c82aa87bc061445c235ae5cdb7cb111b
+sourceFingerprint: 44c06c70fa581c977c9f4a9682bb122bddd53132c59cb892a093d518cba7e922
 contracts:
 - project.inno-scripting-reload
 
@@ -22,10 +22,12 @@ aliases: []
 
 **Parameter `operationID`:** The host-local reload request sequence; zero precedes the first request.
 
-**Parameter `fraction`:** The fraction through compilation, activation and verified retirement.
+**Parameter `fraction`:** The fraction through compilation and activation.
 
 **Parameter `stage`:** The actual stage or terminal diagnostic.
 
 **Parameter `cancellationRequested`:** Whether cancellation has been requested and still requires owned work to drain.
 
 **Parameter `canCancel`:** Whether this exact operation currently admits cancellation.
+
+**Parameter `isApplying`:** Whether the host is preparing or publishing a replacement generation.

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: editor-script
-sourceFingerprint: 900fcff3d7a4ada2ed00ea378eb93141e2c07f137d3ca2109de1f87745aa8378
+sourceFingerprint: 68abda72f65a936b8d679d1daa8ad959071d19df06e89295f6edc3d385e74e93
 apiScope: Editor
 contracts: []
 
@@ -19,4 +19,4 @@ outdated: false
 
 ## Remarks
 
-During startup, a module becomes available when its start callback returns successfully. During shutdown, remaining started modules stay available through their stop callback. Quarantined modules are unavailable.
+A request made from `T:InnoEditor.Interactions.EditorModule` start callbacks starts a registered target module on demand and records it as a dependency of the caller. Dependencies start before, update before and stop after their dependents. A module retrieved during start may be cached until the caller's stop callback; stopped instances are discarded and a later start uses new instances. Quarantined modules are unavailable.

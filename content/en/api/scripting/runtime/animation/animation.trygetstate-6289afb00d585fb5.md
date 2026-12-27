@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Animation
 apiSurface: editor-script
-sourceFingerprint: f4baed3cae2d43ec9acae415dc91b6286cbea95b1e2634408f1adce94a1e4ab4
+sourceFingerprint: cb5d331460b3e3ce70cac5bfb9262a81a5b753545019f0ab3693d69b5a9909c5
 apiScope: Runtime
 contracts: []
 
@@ -23,7 +23,7 @@ outdated: false
 
 **Parameter `state`:** Receives current playback state.
 
-**Parameter `time`:** Receives clip-local time in seconds.
+**Parameter `time`:** Receives clip-local time in seconds, using the dominant motion for a controller.
 
 ## Returns
 

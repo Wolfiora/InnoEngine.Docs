@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Scene
 apiSurface: editor-script
-sourceFingerprint: 66ee5155fdec33f73aff493c14ccc8eb7613e4859d85113f79afecd3203bd19e
+sourceFingerprint: 24e050974f407e34761b7fdc9f924fc8275eface84141a632d12c1f36c241b4a
 apiScope: Runtime
 contracts: []
 
@@ -16,6 +16,10 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** Thrown when attempting to disable the mandatory `T:InnoEngine.Scene.Transform`.
 
 ## Remarks
 

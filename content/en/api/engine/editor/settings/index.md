@@ -18,6 +18,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorSettingPathAttribute](editorsettingpathattribute/index.md) | Places an T:Inno.Editor.Settings.EditorSetting at an arbitrary string Settings path. |
 | [EditorSettings](editorsettings/index.md) | Owns the discovered Settings catalog and the project-root Settings document. |
 | [EditorSettingsEdit](editorsettingsedit/index.md) | Carries a versioned batch of detached Editor setting objects and explicit reset paths. |
+| [ProjectSettingDraft](projectsettingdraft/index.md) | Holds a detached project setting owned by an isolated authoring generation. |
 | [ProjectSettingEditor](projectsettingeditor-0db3d7decce4/index.md) | Describes one Editor presentation for a strongly typed runtime project setting. |
 | [ProjectSettingEditor&lt;TSetting&gt;](projectsettingeditor-7dba3ea79ccb/index.md) | Provides a typed drawing extension for one runtime project setting protocol. |
 | [ProjectSettingPathAttribute](projectsettingpathattribute/index.md) | Places a strongly typed project setting editor under the Project root of the unified Settings window. |

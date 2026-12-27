@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Annotations
 apiSurface: source-clr
-sourceFingerprint: 61231f7dbaf0de94f7c97a4e0a2ef06e44f083167fd0c0c3e7efbc1f4472d28d
+sourceFingerprint: 85befb205dae7e9d656f66b7587c005ddff086c6d3ffe179beb29e4e2c29c8b2
 contracts:
 - api.projects.inno-editor-annotations#loading-and-script-availability
 
@@ -17,3 +17,14 @@ description: null
 outdated: false
 aliases: []
 ---
+
+## Remarks
+
+This affects the default Inspector only. It does not grant or deny writes. Name the argument when comparing against zero to select the equality overload.
+
+## Example
+
+```csharp
+[ShowIf(nameof(count), expectedValue: 0)]
+
+```

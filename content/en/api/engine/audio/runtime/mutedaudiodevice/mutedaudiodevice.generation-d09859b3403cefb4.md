@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Audio.Runtime
 apiSurface: source-clr
-sourceFingerprint: 9684bd5f6fd99ceb52abdd7ce22215b7677dadc8f12590703d4dd51c53a574f8
+sourceFingerprint: f3b27a88f2aba57c3b8f9a4d874a7c3911a1b2e207c72687cac97fa06c2df9a9
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

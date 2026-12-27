@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Interactions
 apiSurface: source-clr
-sourceFingerprint: d5509317f191223f0d1ebdd415a87794075b7111c15643456f2d4d46dce5feac
+sourceFingerprint: f3aadbbd039552737eef002337a8934961fc169574208e8b22224787e90368a6
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,4 +18,4 @@ outdated: false
 
 ## Remarks
 
-Declare an `T:Inno.Editor.Interactions.EditorPropertyDrawerAttribute` on the concrete type. The drawer is built for a visible, editable property on a single selection. Read-only or mixed selections use standard fields. Override the overload with an edit callback for data assets and module configuration.
+Declare an `T:Inno.Editor.Interactions.EditorPropertyDrawerAttribute` on the concrete type. The drawer is built for a visible, editable property on a single selection. Read-only or mixed selections use standard fields. Submit changes through the supplied callback rather than modifying the target.

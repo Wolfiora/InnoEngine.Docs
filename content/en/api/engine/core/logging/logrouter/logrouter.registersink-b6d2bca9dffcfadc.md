@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Logging
 apiSurface: source-clr
-sourceFingerprint: 454e75bbe52f1f8636e0d3fe7d6e66970cbc7c073c43f4fdb2ae9f6c381f650d
+sourceFingerprint: 07da2f89da769db813d36b0dc15974c27c9d63c643d9eb3d96d67583958919a5
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -25,3 +25,5 @@ outdated: false
 **Exception `T:System.ArgumentNullException`:** Thrown when `sink` is null.
 
 **Exception `T:System.ObjectDisposedException`:** Thrown after this router has been disposed.
+
+**Exception `T:System.InvalidOperationException`:** This sink is already registered with the router.

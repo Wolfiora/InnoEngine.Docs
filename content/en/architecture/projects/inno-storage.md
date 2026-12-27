@@ -6,7 +6,7 @@ title: Inno.Storage
 kind: project
 owners:
 - Inno.Storage
-sourceFingerprint: ad6522b0f5befc84f3b87f75ca9c0beaae3eafacd7694bb2b7a5fdea015c9c78
+sourceFingerprint: 46a19f7f0d18cd12ebb76e2a299a0a4f1c8aae5c4b3b64fdc5f3eeb918e79b00
 contracts: []
 outdatedFor: a23fe66aa2e675537082a34201a97ed10f5bbcd9efa461a9f9c24072d00cb39f
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Core.Collections
 apiSurface: editor-script
-sourceFingerprint: 08e72d07fd0fb07fd6eb3601e42f07e816d466827ee99b2b6f96ec64b0401c4d
+sourceFingerprint: 596f2a253881d58c9bb5825714ee7e02f055318fbe5ce2e4f2b6a168aae49874
 apiScope: Runtime
 contracts: []
 

@@ -6,7 +6,7 @@ title: Inno.Rendering.Runtime
 kind: project
 owners:
 - Inno.Rendering.Runtime
-sourceFingerprint: c715e1917b2fb70c0f9bffb08c2b30f4d8566b43a9382604b72d1a2cec9fa129
+sourceFingerprint: 554e15deaa30259c664a4fc789333f87edffed15ba59dde5b1299a3097b1d3a8
 contracts: []
 outdatedFor: 67373b76f2a0550e913248f7e195c48c5623b6c97722e2f87e9074b259721ca9
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Shell
 apiSurface: source-clr
-sourceFingerprint: bcd7f23e949ce9e9a346c3944d6c3ba3ebc82ce9f6da3770939dd787093580c8
+sourceFingerprint: 70a43850196ac398cc913388e985cba178579c4c6272be3311d0fbd05f34b904
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -15,3 +15,13 @@ source: xml
 description: null
 outdated: false
 ---
+
+## Exceptions
+
+**Exception `T:System.InvalidOperationException`:** Initialization or retirement is already in progress.
+
+**Exception `T:System.AggregateException`:** Cleanup failed and process ownership is retained.
+
+## Remarks
+
+A stopped Shell still owns the process. Only successful retirement admits the next Shell.

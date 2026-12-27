@@ -38,4 +38,5 @@ Find types in this project category. Each type links to its exact declarations a
 | [Settings](settings/index.md) | Editor preferences and Project setting drawers share a frontend while preserving separate persistence owners. |
 | [SettingsEditing](settingsediting/index.md) | Browse SettingsEditing contracts from Inno.Editor.SettingsEditing. |
 | [Shaders](shaders/index.md) | UI-free material source drafts, neutral History and Editor-only shader parameter presentation. |
+| [UI](ui/index.md) | Browse UI contracts from Inno.Editor.UI. |
 
