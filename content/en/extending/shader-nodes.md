@@ -6,13 +6,13 @@ kind: how-to
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
   - Inno.Rendering.Shaders
-  - Inno.Core.Graphs
+  - Inno.Editor.Graph
 contracts:
   - project.inno-rendering-shaders
 exampleMode: editor-script
 exampleProjects:
   - Inno.Rendering.Shaders
-  - Inno.Core.Graphs
+  - Inno.Editor.Graph
 
 # Authoring metadata. Edit these fields and the text below.
 title: Add a shader compiler primitive
@@ -41,7 +41,7 @@ public sealed class HalfNodeCompiler : IShaderNodeCompiler
 }
 ```
 
-This example demonstrates the actual Editor script API. It does not establish a complete custom node's drawing, creation-menu behavior, reload or GPU execution. Runtime scripts cannot reference these authoring types.
+This example demonstrates the actual Editor script API. It does not establish a complete custom node's presentation, creation-menu behavior, reload or GPU execution. Runtime scripts cannot reference these authoring types.
 
 ## Lower through the shared builder
 
@@ -49,8 +49,8 @@ Use the supplied context and builder to return declared outputs with exact types
 
 Follow [typed IR rules](../architecture/shader-ir.md) for numeric operations, nested regions, stage legality and side effects. Do not insert a native string or capture a hidden GPU global as a shortcut.
 
-## Separate drawing from compilation
+## Separate presentation from compilation
 
-Custom node presentation belongs to the independent Editor.Shaders `ShaderNodeDrawContext.Read/Write` contract. It edits neutral data rather than becoming a compiler callback. Script graph helpers borrow the host's serialization/reference context; they do not create their own registry or retain converter generations.
+A compiler describes ports and lowering only. The Shader Graph panel in `Inno.Editor.Avalonia` presents the fields of the built-in node definitions; there is no public contract for custom node fields. A custom node appears with its declared ports. Preview content for a contract comes from a `ShaderPreviewProvider` declared with `ShaderPreviewProviderAttribute` in `Inno.Editor.Shaders`.
 
 Verify both the generated IDE facade and real Editor script compile path, then run the relevant authoring/reload and backend checks for the behavior added. A compiling extension interface is not device or unload certification.

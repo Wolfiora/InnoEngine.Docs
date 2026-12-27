@@ -5,9 +5,11 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Panel.SceneView
+  - Inno.Editor.Scene
+  - Inno.Editor.Avalonia
 contracts:
-  - project.inno-editor-panel-sceneview
+  - project.inno-editor-scene
+  - project.inno-editor-avalonia
 
 # Authoring metadata. Edit these fields and the text below.
 title: Navigate and edit in Scene View

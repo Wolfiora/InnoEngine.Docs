@@ -5,11 +5,11 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Panel.ShaderEditor
-  - Inno.Editor.Shaders.ImGui
+  - Inno.Editor.Shaders
+  - Inno.Editor.Avalonia
 contracts:
-  - project.inno-editor-panel-shadereditor
-  - project.inno-editor-shaders-imgui
+  - project.inno-editor-shaders
+  - project.inno-editor-avalonia
 
 # Authoring metadata. Edit these fields and the text below.
 title: Edit and check a shader graph
@@ -56,4 +56,4 @@ Draft preview is not a complete material/world render or a formal resource publi
 
 ## Extend the right boundary
 
-Node drawer presentation belongs to Shaders.ImGui; compiler behavior belongs to Rendering.Shaders; the panel itself has no public node-authoring API. A drawer writes neutral properties through its context and existing gesture, borrows previews only for the callback and does not save the canonical asset. UI wiring and compilation examples do not certify every advanced node, physical renderer or interactive journey for the current candidate.
+Node field presentation belongs to the Shader Graph panel in the Avalonia presentation; compiler behavior belongs to Rendering.Shaders; the panel itself has no public node-authoring API. Field edits are queued to the shader document service, which records History and does not save the canonical asset. UI wiring and compilation examples do not certify every advanced node, physical renderer or interactive journey for the current candidate.

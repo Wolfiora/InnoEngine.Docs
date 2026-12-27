@@ -16,7 +16,7 @@ description: Use persistent document identities, session controllers and neutral
 ---
 # Edit a graph document with undo and recovery
 
-Use the Editor Graph module to edit neutral graph documents without coupling the controller to Shader or ImGui. The module owns document sessions; a controller performs node/edge/value operations; canvas state holds temporary pan, zoom, selection and connection gestures.
+Use the Editor Graph module to edit neutral graph documents without coupling the controller to Shader or a presentation framework. The module owns document sessions; a controller performs node/edge/value operations; canvas state holds temporary pan, zoom, selection and connection gestures.
 
 ## Open an existing identity
 

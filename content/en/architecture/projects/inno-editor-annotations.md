@@ -22,7 +22,7 @@ exampleProjects:
 ---
 # Inno.Editor.Annotations
 
-This project defines Inspector authoring annotations. It uses `System.Attribute` and assembly/export identity contracts, without depending on Serialization, Scene, Rendering, ImGui or a panel. Inspection interprets the metadata; Serialization remains responsible for data.
+This project defines Inspector authoring annotations. It uses `System.Attribute` and assembly/export identity contracts, without depending on Serialization, Scene, Rendering, Avalonia or a panel. Inspection interprets the metadata; Serialization remains responsible for data.
 
 ## Choose presentation metadata
 

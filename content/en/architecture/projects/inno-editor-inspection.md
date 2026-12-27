@@ -34,7 +34,7 @@ static bool Rename(IInspectionPropertyEditService edits, object owner, string pr
 }
 ```
 
-[Add an Inspector drawer](../../extending/inspectors.md) describes the ImGui presentation contracts and the lifetime of drawer registrations.
+[Add an Inspector drawer](../../extending/inspectors.md) describes custom Inspector bodies, property drawers and the lifetime of their registrations.
 
 ## Script examples
 

@@ -29,7 +29,7 @@ Start with [owning windows and surfaces](../../platforms/window-lifetime.md) and
 
 PresentationBackendID is an open, case-sensitive identity; the default struct is unassigned. Composition explicitly supplies the complete provider set. The catalog freezes it, rejects invalid/duplicate/null providers and reports supportedBackends without creating a native context. Unknown IDs fail with NotSupportedException; null products fail with InvalidOperationException.
 
-CreateContext returns a caller-owned IPresentationContext. PresentationBackendOptions borrows the platform application, primary window and render device and requests neutral feature flags. It contains no shader compiler or asset source. The context must retire before its shared device and window owners. DefaultAuthoringAdapterCatalog requires an explicit non-null presentationProviders sequence; an empty sequence registers none. It does not silently select ImGui for null input.
+CreateContext returns a caller-owned IPresentationContext. PresentationBackendOptions borrows the platform application, primary window and render device and requests neutral feature flags. It contains no shader compiler or asset source. The context must retire before its shared device and window owners. DefaultAuthoringAdapterCatalog requires an explicit non-null presentationProviders sequence; an empty sequence registers none. It does not silently select a presentation for null input.
 
 ## Frame, layout and viewport operations
 
@@ -41,7 +41,7 @@ TryGetWindowID resolves only a live platform window for a presentation viewport.
 
 RegisterTexture accepts a texture owned by the active render-device generation and returns an opaque presentation token. UnregisterTexture releases that registration without releasing the source texture; it reports whether a registration existed. DrawImage uses logical presentation units. Do not persist tokens, use them after their presentation generation retires or free a source texture while a draw can still consume it.
 
-Editor hosts retain this neutral context, not SDL windows, BGFX handles or a concrete ImGui context. Concrete event bridges and renderers belong to composition/backend implementations.
+Editor hosts retain this neutral context, not SDL windows, BGFX handles or a concrete UI framework context. Concrete event bridges and renderers belong to composition/backend implementations.
 
 ## Host usage
 

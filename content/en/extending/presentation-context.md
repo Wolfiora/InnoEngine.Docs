@@ -20,7 +20,7 @@ description: Compose authoring UI without leaking native windows or renderer
 ---
 # Own a presentation context
 
-An authoring host uses `IPresentationContext` to draw UI, contribute rendering work and manage layout text. Platform applications own windows and events; render devices own GPU resources. Keep these owners explicit instead of coupling the host to an SDL, ImGui or BGFX implementation.
+An authoring host uses `IPresentationContext` to draw UI, contribute rendering work and manage layout text. Platform applications own windows and events; render devices own GPU resources. Keep these owners explicit instead of coupling the host to an SDL, Avalonia or BGFX implementation.
 
 ## Register and select the implementation
 

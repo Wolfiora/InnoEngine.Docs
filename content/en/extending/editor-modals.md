@@ -5,63 +5,86 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Core
   - Inno.Editor.Interactions
-  - Inno.Editor.ImGui
+  - Inno.Editor.Avalonia
 contracts:
   - architecture.editor-generations
 exampleMode: host
 exampleProjects:
-  - Inno.Editor.Core
+  - Inno.Editor.Interactions
 
 # Authoring metadata. Edit these fields and the text below.
 title: Add a modal view
-description: Declare a host-owned overlay with explicit visibility, sizing and
-  preparation behavior.
+description: Declare a host-owned dialog, describe its content and report
+  operation progress.
 ---
 # Add a modal view
 
-Use `EditorModal` for a non-dockable overlay whose visibility comes from its owning feature. The presentation runtime owns positioning, input blocking and the window. The feature draws its body and submits user actions back to the real operation owner.
+A modal is a non-dockable dialog that the host presents above the Editor window. The host owns the window, its position and input blocking. Your extension declares the identity, says when the dialog is visible and describes its content. User actions go back to the feature that owns the operation.
 
-## Declare visibility and sizing
+All modal types live in `Inno.Editor.Interactions` and are discovered through `EditorModalAttribute`.
 
-This host-side declaration requires a discovered Editor extension assembly and a presentation implementation for the body:
+| Base class | Use it for |
+| --- | --- |
+| `EditorContentModal` | A dialog built from labels, buttons and asset fields that you open and close. |
+| `EditorProgressModal` | Progress and cancellation for one running operation. |
+| `EditorModal` | The shared contract for visibility and sizing. |
+
+## Show a dialog with content
+
+Derive from `EditorContentModal`, apply `EditorModalAttribute` and describe the content in `BuildContent`. This host-side example compiles in a discovered Editor extension assembly:
 
 ```csharp
-using System.Numerics;
-using Inno.Editor.Core;
+using Inno.Editor.Interactions;
 
-[EditorModule("example.operation")]
-public sealed class OperationModule : EditorModule
+[EditorModal("example.confirm-reset", "Reset Layout", order: 200)]
+public sealed class ConfirmResetModal : EditorContentModal
 {
-    public bool isRunning { get; set; }
-}
-
-[EditorModal("example.operation-progress", "Operation Progress", order: 200)]
-public sealed class OperationModal(OperationModule operation) : EditorModal
-{
-    public override bool isVisible => operation.isRunning;
-    public override bool blocksInteraction => true;
-    public override bool canMove => true;
-    public override bool canResize => true;
-    public override Vector2 initialSize => new(900f, 600f);
-    public override Vector2 minimumSize => new(640f, 420f);
-
-    protected override void OnDraw(EditorContext context)
-    {
-        // Render the owning operation's current presentation here.
+    protected override void BuildContent(
+        EditorPanelContent content,
+        EditorContext context
+    ) {
+        content.AddLabel("Reset the panel layout to its default?");
+        content.AddButton("Cancel", Close);
     }
 }
 ```
 
-The example declares a sized surface; it is not a progress-operation implementation. The actual operation remains with its feature owner. Do not make drawing start, cancel or publish an operation without routing the user's action through that owner.
+Call `Open` to request presentation on the next available Editor frame and `Close` to withdraw the request. Both run on the Editor owner thread. `Close` discards every queued activation from the visible interval. After the extension generation retires, `Open` throws `ObjectDisposedException`.
 
-Move and resize default to false, preserving centered content-sized overlays. Initial and minimum dimensions are unscaled Editor units. A positive initial width remains meaningful when height is zero; zero width uses the general default, and zero height requests this frame's content measurement. A modal remains non-dockable and non-collapsible even when movement and resizing are enabled.
+A content modal always blocks interaction with the Editor behind it and can be moved. The host builds the content once for each visible interval, before it measures the dialog. See [Build consistent Editor controls](editor-widgets.md) for the builder members.
 
-## Prepare content once per presentation
+Use shared Editor actions for changes that participate in History. Do not make `BuildContent` start, cancel or publish an operation.
 
-Override protected `OnPrepare(EditorContext, Vector2)` when the runtime needs content sizing. Its input and returned dimensions are already in current presentation coordinates; do not multiply them by zoom again. Preparation reads snapshots and measures them. It must not build, publish, cancel or change History.
+## Report operation progress
 
-A content-sized window prepares before opening. An explicitly sized resizable window prepares after native input determines its current content bounds. Each presentation prepares once and draws once. Missing or invalid measurements for an undeclared height quarantine the extension and report diagnostics instead of silently inventing a size.
+Derive from `EditorProgressModal` when the dialog only shows the state of one operation. Return an `EditorModalProgress` snapshot from `progress`:
 
-`allowScrolling` defaults to true. Turn it off when child regions own all scrolling, avoiding duplicate modal and child scrollbars. Host `Prepare` and `Draw` entry points are excluded from script projection; extensions implement the protected hooks.
+| Value | Meaning |
+| --- | --- |
+| `operationID` | The operation identity within the modal owner. |
+| `status` | The stage to display. |
+| `fraction` | The completed fraction of the operation. |
+| `canCancel` | Whether the operation currently accepts cancellation. |
+| `title` | An optional stage title that overrides the modal title for this snapshot. |
+
+The host calls `Cancel(operationID)` with the identity it displayed. Reject a stale identity in your implementation; the operation shown may already have finished. The operation itself stays with its feature owner.
+
+## Control visibility and sizing
+
+`EditorModal` defines the policy the host reads each frame:
+
+- `isVisible` is the owning feature's request to show the dialog.
+- `blocksInteraction` defaults to `true`.
+- `canMove` and `canResize` default to `false`, which keeps a centered, content-sized dialog.
+- `initialSize` and `minimumSize` default to zero. A positive initial width with zero height fixes the width and sizes the height to the content; the reverse fixes the height. Both positive gives an explicit size. Both zero sizes the dialog to its content.
+- `allowScrolling` defaults to `true`. Turn it off when child regions own all scrolling.
+
+Sizes must be finite and nonnegative. An invalid policy quarantines the extension for that generation and reports a diagnostic instead of inventing a size.
+
+The host `Prepare` and `Draw` entry points are excluded from script projection. Extensions implement the protected hooks and never call them directly.
+
+## Related guidance
+
+- [Editor generations](../architecture/editor-generations.md) explains activation, quarantine and retirement.
+- [Add an Editor panel](editor-panels.md) covers dockable content.

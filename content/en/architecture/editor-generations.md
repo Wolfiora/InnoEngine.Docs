@@ -71,7 +71,7 @@ Module updates and reload transactions use the Edit session. Play ticks and runt
 
 Normal shutdown captures final extension state and writes it atomically before stopping extensions. It then detaches panels, stops modules, clears action/drag state, disposes History and retires the extension snapshot. The runtime remembers completed shutdown stages. Pending retirement neither marks it disposed nor discards the snapshot, and further start/update calls are rejected.
 
-Ordinary terminal errors still permit remaining cleanup attempts and are reported together. The ImGui runtime, Editor layer and host resource stack preserve this same distinction. They use the shared lifetime owner rather than an independent cleanup mechanism.
+Ordinary terminal errors still permit remaining cleanup attempts and are reported together. The presentation runtime, Editor layer and host resource stack preserve this same distinction. They use the shared lifetime owner rather than an independent cleanup mechanism.
 
 ## Related tasks
 

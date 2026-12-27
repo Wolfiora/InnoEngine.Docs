@@ -5,13 +5,11 @@ kind: how-to
 
 # Relation metadata. Name actual engine projects and page identities; validation rejects unknown values.
 owners:
-  - Inno.Editor.Panel.FileBrowser
   - Inno.Editor.Assets
-  - Inno.Editor.Assets.ImGui
+  - Inno.Editor.Avalonia
 contracts:
-  - project.inno-editor-panel-filebrowser
   - project.inno-editor-assets
-  - project.inno-editor-assets-imgui
+  - project.inno-editor-avalonia
 
 # Authoring metadata. Edit these fields and the text below.
 title: Browse and change project assets

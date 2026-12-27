@@ -65,7 +65,6 @@ Find verification owners, fixture lifetimes and prerequisites. These are contrib
 - [Diagnostic ownership tests](inno-core-diagnostics-tests.md)
 - [Event routing and observation tests](inno-core-events-tests.md)
 - [Execution and retirement tests](inno-core-execution-tests.md)
-- [Graph document and validation tests](inno-core-graphs-tests.md)
 - [Persistent and runtime identity tests](inno-core-identity-tests.md)
 - [File ownership and publication tests](inno-core-io-tests.md)
 - [Job admission and scheduling tests](inno-core-jobs-tests.md)
@@ -83,17 +82,10 @@ Find verification owners, fixture lifetimes and prerequisites. These are contrib
 - [Editor asset history and audio preview tests](inno-editor-features-tests.md)
 - [Editor graph transaction tests](inno-editor-graph-tests.md)
 - [Editor startup and script projection tests](inno-editor-interactive-tests.md)
-- [Editor viewport and native context tests](inno-editor-imgui-native-tests.md)
-- [Conditional inspection selection tests](inno-editor-inspection-imgui-native-tests.md)
 - [Editor history and navigation tests](inno-editor-interactions-tests.md)
-- [Play Mode behavior tests](inno-editor-playmode-native-tests.md)
-- [Native Editor panel tests](inno-editor-panels-native-tests.md)
 - [Editor runtime tests](inno-editor-core-tests.md)
-- [Graph canvas tests](inno-editor-graph-imgui-tests.md)
 - [Editor settings tests](inno-editor-settings-tests.md)
 - [Editor scripting and authoring workflow tests](inno-editor-scripting-tests.md)
-- [Editor export workflow and presentation tests](inno-editor-exporting-native-tests.md)
-- [Inno.Editor.Shaders.Native.Tests](inno-editor-shaders-native-tests.md)
 
 ## Extensibility
 

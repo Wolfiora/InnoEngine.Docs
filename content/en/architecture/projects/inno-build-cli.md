@@ -49,7 +49,7 @@ Unknown, duplicated, incomplete and command-inapplicable options fail explicitly
 
 ## Managed authoring boundary
 
-Script compilation and IDE generation do not require a Native tool target, support pack, window or ImGui presentation. `scripts` and `import-sample` open the managed authoring workspace directly and reject the retired `--tools-target` and `--support-packs` options. They do not sweep unrelated engine-product caches after completion.
+Script compilation and IDE generation do not require a Native tool target, support pack, window or Editor presentation. `scripts` and `import-sample` open the managed authoring workspace directly and reject the retired `--tools-target` and `--support-packs` options. They do not sweep unrelated engine-product caches after completion.
 
 The CLI still composes the real authoring and script-export closure, including Animation assets. Its deployed `Inno.Build.Cli.deps.json` makes that closure explicit to the compiler. Project scripting manifests select exports; there is no central type whitelist. Feature and reusable presentation references carry their own contracts instead of pulling them through concrete panels. Preparing these references does not create those panels or authorize drawing outside an Editor session.
 

@@ -22,7 +22,7 @@ The visible Editor starts through `Inno.Editor.Interactive.EditorApplication.Run
 
 Provide launch options for the project, catalog/selection, window, frame driver, keyboard conventions, distribution, initial export target, SDK context, module/serialization sources and log factory. The host validates registered targets, compatible authoring/presentation providers, input conventions and a positive frame limit before creating resources.
 
-Pre-cancellation does not create a Project, prepare Native code or invoke resource factories. Invalid configuration must fail before writing a partial project. A different game export target does not change the currently selected Editor Native or ImGui shader target.
+Pre-cancellation does not create a Project, prepare Native code or invoke resource factories. Invalid configuration must fail before writing a partial project. A different game export target does not change the currently selected Editor Native target.
 
 The common `EditorProduct.props` owns built-in feature, panel and presentation dependencies. Windows and macOS products import it so attribute-only extensions still reach deployment and its dependency manifest. The interactive composition owns the window, input and frame driver. Shared application services own authoring actions and queries. Do not add type anchors or runtime directory scanning to compensate for a missing product dependency.
 

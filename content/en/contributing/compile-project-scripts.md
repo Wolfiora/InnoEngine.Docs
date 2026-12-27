@@ -32,7 +32,7 @@ dotnet run --project entry/InnoEngine.Build/InnoEngine.Build.csproj -- scripts -
 
 On Windows, use absolute Windows paths and quote paths containing spaces. Pass `--dotnet` when an explicit SDK executable is required. Omit `--ide` to export scripts without also generating IDE projects.
 
-The application opens the managed authoring workspace, compiles project and installed-plugin scripts, publishes the script output, and then generates IDE projects through the same compiler. Successful output identifies the published script directory. Opening the workspace does not create an SDL window or an ImGui session.
+The application opens the managed authoring workspace, compiles project and installed-plugin scripts, publishes the script output, and then generates IDE projects through the same compiler. Successful output identifies the published script directory. Opening the workspace does not create a window or start the Editor presentation.
 
 ## Use the generated references
 

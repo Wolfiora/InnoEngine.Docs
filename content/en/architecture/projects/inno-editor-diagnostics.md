@@ -20,11 +20,11 @@ outdated: false
 ---
 # Inno.Editor.Diagnostics
 
-This project owns the Console's history, current diagnostic state, grouping and Clear-on-Play policy. It implements logging and diagnostic sink contracts without drawing ImGui. The application composition root owns `EditorConsole`; panels and features read through `IEditorConsole` and immutable snapshots.
+This project owns the Console's history, current diagnostic state, grouping and Clear-on-Play policy. It implements logging and diagnostic sink contracts without drawing UI. The application composition root owns `EditorConsole`; panels and features read through `IEditorConsole` and immutable snapshots.
 
 ## Read the Console
 
-[Logs and diagnostics](../../manual/editor/console.md) explains filtering, collapse and current issues. [Console presentation](inno-editor-panel-logging.md) explains the separate panel implementation.
+[Logs and diagnostics](../../manual/editor/console.md) explains filtering, collapse and current issues. The Console panel itself belongs to the [Avalonia presentation](inno-editor-avalonia.md).
 
 The timeline and collapsed groups are ordered by occurrence sequence, oldest first. A new error appearing at the bottom is normal chronological behavior. The view follows new output only while the user is already at the bottom or explicitly requests it.
 

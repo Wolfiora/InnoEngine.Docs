@@ -26,7 +26,7 @@ ShaderArtifactBuilder compiles a graph or graphics program for an explicit BGFX 
 
 ## Integration boundary
 
-The built-in ImGui, Composition and OutputTransfer consumers use the same CompileShaderTask; the unified CLI shader route reaches the same pipeline. There is no alternate source-compiler path or runtime fallback. Keep the captured inputs and workspace alive for the complete operation.
+The built-in shader consumers use the same CompileShaderTask; the unified CLI shader route reaches the same pipeline. There is no alternate source-compiler path or runtime fallback. Keep the captured inputs and workspace alive for the complete operation.
 
 ## Host usage
 

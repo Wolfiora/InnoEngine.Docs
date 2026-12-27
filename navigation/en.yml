@@ -181,9 +181,7 @@
         - label: Script integration examples
           items:
             - slug: extending/examples/inno-editor-assets-editor-script
-            - slug: extending/examples/inno-editor-imgui-editor-script
             - slug: extending/examples/inno-editor-inspection-editor-script
-            - slug: extending/examples/inno-editor-panel-shadereditor-editor-script
             - slug: extending/examples/inno-editor-playmode-editor-script
             - slug: extending/examples/inno-editor-scripting-editor-script
             - slug: extending/examples/inno-editor-scripting-runtime-script
@@ -245,8 +243,6 @@
           items:
             - slug: backends/bgfx
             - slug: backends/bgfx-shaders
-            - slug: backends/imgui-rendering
-            - slug: backends/imgui-context
             - slug: backends/rmlui
         - label: Devices and text
           items:

@@ -187,11 +187,6 @@
       "project": "Inno.Core.Execution"
     },
     {
-      "path": "content/en/architecture/projects/inno-core-graphs.md",
-      "uid": "project.inno-core-graphs",
-      "project": "Inno.Core.Graphs"
-    },
-    {
       "path": "content/en/architecture/projects/inno-core-identity.md",
       "uid": "api.projects.inno-core-identity",
       "project": "Inno.Core.Identity"
@@ -257,11 +252,6 @@
       "project": "Inno.Editor.Application"
     },
     {
-      "path": "content/en/architecture/projects/inno-editor-assets-imgui.md",
-      "uid": "project.inno-editor-assets-imgui",
-      "project": "Inno.Editor.Assets.ImGui"
-    },
-    {
       "path": "content/en/architecture/projects/inno-editor-assets.md",
       "uid": "project.inno-editor-assets",
       "project": "Inno.Editor.Assets"
@@ -297,11 +287,6 @@
       "project": "Inno.Editor.Exporting"
     },
     {
-      "path": "content/en/architecture/projects/inno-editor-graph-imgui.md",
-      "uid": "project.inno-editor-graph-imgui",
-      "project": "Inno.Editor.Graph.ImGui"
-    },
-    {
       "path": "content/en/architecture/projects/inno-editor-graph.md",
       "uid": "project.inno-editor-graph",
       "project": "Inno.Editor.Graph"
@@ -310,11 +295,6 @@
       "path": "content/en/architecture/projects/inno-editor-icons.md",
       "uid": "project.inno-editor-icons",
       "project": "Inno.Editor.Icons"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-imgui.md",
-      "uid": "project.inno-editor-imgui",
-      "project": "Inno.Editor.ImGui"
     },
     {
       "path": "content/en/architecture/projects/inno-editor-inspection.md",
@@ -330,51 +310,6 @@
       "path": "content/en/architecture/projects/inno-editor-interactive.md",
       "uid": "project.inno-editor-interactive",
       "project": "Inno.Editor.Interactive"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-panel-filebrowser.md",
-      "uid": "project.inno-editor-panel-filebrowser",
-      "project": "Inno.Editor.Panel.FileBrowser"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-panel-gameview.md",
-      "uid": "project.inno-editor-panel-gameview",
-      "project": "Inno.Editor.Panel.GameView"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-panel-hierarchy.md",
-      "uid": "project.inno-editor-panel-hierarchy",
-      "project": "Inno.Editor.Panel.Hierarchy"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-panel-inspector.md",
-      "uid": "project.inno-editor-panel-inspector",
-      "project": "Inno.Editor.Panel.Inspector"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-panel-logging.md",
-      "uid": "project.inno-editor-panel-logging",
-      "project": "Inno.Editor.Panel.Logging"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-panel-sceneview.md",
-      "uid": "project.inno-editor-panel-sceneview",
-      "project": "Inno.Editor.Panel.SceneView"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-panel-settings.md",
-      "uid": "project.inno-editor-panel-settings",
-      "project": "Inno.Editor.Panel.Settings"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-panel-shadereditor.md",
-      "uid": "project.inno-editor-panel-shadereditor",
-      "project": "Inno.Editor.Panel.ShaderEditor"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-panel-stats.md",
-      "uid": "api.projects.inno-editor-panel-stats",
-      "project": "Inno.Editor.Panel.Stats"
     },
     {
       "path": "content/en/architecture/projects/inno-editor-playmode.md",
@@ -422,19 +357,9 @@
       "project": "Inno.Editor.SettingsEditing"
     },
     {
-      "path": "content/en/architecture/projects/inno-editor-shaders-imgui.md",
-      "uid": "project.inno-editor-shaders-imgui",
-      "project": "Inno.Editor.Shaders.ImGui"
-    },
-    {
       "path": "content/en/architecture/projects/inno-editor-shaders.md",
       "uid": "project.inno-editor-shaders",
       "project": "Inno.Editor.Shaders"
-    },
-    {
-      "path": "content/en/architecture/projects/inno-editor-workbench.md",
-      "uid": "project.inno-editor-workbench",
-      "project": "Inno.Editor.Workbench"
     },
     {
       "path": "content/en/architecture/projects/inno-engine-default.md",
@@ -722,24 +647,9 @@
       "project": "Inno.Editor.Features.Tests"
     },
     {
-      "path": "content/en/contributing/testing/projects/inno-editor-graph-imgui-tests.md",
-      "uid": "project.inno-editor-graph-imgui-tests",
-      "project": "Inno.Editor.Graph.ImGui.Tests"
-    },
-    {
       "path": "content/en/contributing/testing/projects/inno-editor-icons-tests.md",
       "uid": "project.inno-editor-icons-tests",
       "project": "Inno.Editor.Icons.Tests"
-    },
-    {
-      "path": "content/en/contributing/testing/projects/inno-editor-imgui-native-tests.md",
-      "uid": "project.inno-editor-imgui-native-tests",
-      "project": "Inno.Editor.ImGui.Native.Tests"
-    },
-    {
-      "path": "content/en/contributing/testing/projects/inno-editor-inspection-imgui-native-tests.md",
-      "uid": "project.inno-editor-inspection-imgui-native-tests",
-      "project": "Inno.Editor.Inspection.ImGui.Native.Tests"
     },
     {
       "path": "content/en/contributing/testing/projects/inno-editor-inspection-tests.md",
@@ -750,16 +660,6 @@
       "path": "content/en/contributing/testing/projects/inno-editor-interactive-tests.md",
       "uid": "project.inno-editor-interactive-tests",
       "project": "Inno.Editor.Interactive.Tests"
-    },
-    {
-      "path": "content/en/contributing/testing/projects/inno-editor-panels-native-tests.md",
-      "uid": "project.inno-editor-panels-native-tests",
-      "project": "Inno.Editor.Panels.Native.Tests"
-    },
-    {
-      "path": "content/en/contributing/testing/projects/inno-editor-playmode-native-tests.md",
-      "uid": "project.inno-editor-playmode-native-tests",
-      "project": "Inno.Editor.PlayMode.Native.Tests"
     },
     {
       "path": "content/en/contributing/testing/projects/inno-editor-playmode-tests.md",

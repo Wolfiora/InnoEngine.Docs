@@ -15,65 +15,57 @@ outdatedFor: a861d1c012c6ed90b78738b4d7fc5c910a6bbd2cadd9ee1fa8acec60e103c6b9
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy
 description:
-- Presentation-independent Editor context, extension lifecycle, frame statistics and reload coordination.
+- Presentation-independent Editor frame, statistic, code-editing, timeline and reload coordination contracts.
 outdated: false
 ---
 # Inno.Editor.Core
 
-Editor Core defines the context and lifecycle shared by Editor runtimes, modules, panels and modals. It has no dependency on ImGui, Actions, menus, Assets, Scene, Scripting features or a particular panel. Features receive their real services through construction; `EditorContext` is not a service locator.
+Editor Core holds the small value and coordination contracts that every Editor layer can share. It references no presentation framework, Assets, Scene or feature project. The Editor context and the panel, modal and module base classes belong to [Inno.Editor.Interactions](inno-editor-interactions.md).
 
 ## Start with a task
 
 - [Add an Editor panel](../../extending/editor-panels.md).
 - [Create an Editor module](../../extending/editor-modules.md).
-- [Add a modal view](../../extending/editor-modals.md).
-- [Preserve extension state](../../extending/editor-state.md).
 - [Publish frame statistics](../../manual/editor/statistics.md).
 - [Understand generation changes](../editor-generations.md).
 
-## Context and frame model
+## Frame and statistics
 
-`EditorContext` exposes the project directory, the latest immutable `EditorFrame`, focus information and a narrow statistics exchange. A frame contains `deltaTime`, `totalTime` and `isFocused`. `EditorRuntime` provides presentation-independent `Start`, `Update(EditorFrame)` and `Dispose` operations.
+`EditorFrame` describes one immutable Editor frame: `deltaTime` and `totalTime` in seconds, and `isFocused`, which reports whether an Editor viewport owns application focus.
 
-Statistics are the context's frame-data contribution channel. A contribution contains stable item/group identities, display ordering and a string value; it does not retain a plugin type, callback or live object. The exchange synchronizes publication and snapshot access. When content and ordering do not change, readers receive the same immutable snapshot instance. Previously returned snapshots are never modified.
+`EditorStatistic` describes one presentation-ready statistic. `EditorStatisticID` and `EditorStatisticGroupID` identify the item and its group. A statistic does not retain the provider's instance or type.
 
-The current frame overlays the last completed frame by item identity. This handoff lets a contributor draw before or after the Stats panel without losing its value. An item that stops publishing disappears after the bounded handoff. Profiling history, sampling and persistent configuration remain with their respective feature owners.
+`EditorKeyboardPolicy` carries the keyboard conventions selected by the Editor product composition. It is immutable.
 
-## Host context and layout
+## Code editing
 
-The host constructs `EditorContext` with the project directory, keyboard policy and optional initial layout text. Core does not choose standard panels, docking ratios or project content. When an initial document is supplied, it creates `editor.ini` only if the file is absent. An existing file, including an empty one, keeps its contents and timestamp. Concurrent creation does not overwrite the first successful writer. Read, permission and creation errors propagate.
-
-Without initial text, construction remains passive. Later saves use the same readable document and atomic replacement mechanism. The internal layout owner keeps ImGui layout and named Editor sections separate, so neither overwrites the other. ImGui layout line endings normalize to LF when read across platforms.
-
-Constructor, raw layout/section access and save operations are public CLR host integration contracts because their callers live in separate assemblies. They carry `ScriptingApiIgnore` and are absent from the script facade. Scripts cannot create another context or rewrite another extension's section. Business preferences belong to the Settings system rather than `editor.ini`.
-
-## Extension contracts
+The code-editing contracts let an extension supply language analysis for an open text document without referencing the text control.
 
 | Contract | Responsibility |
 | --- | --- |
-| `EditorModule` | A feature shared across panels, started and stopped with its generation. |
-| `EditorPanel` | A discovered dockable body whose window and lifecycle belong to the host. |
-| `EditorModal` | A discovered non-dockable overlay, optionally blocking interaction. |
-| `EditorState` | Neutral values passed to extension capture and restore hooks. |
-| `IEditorPanelReloadState` | Additional neutral bytes retained across panel-generation replacement. |
+| `EditorTextSnapshot` | Detached text and edit state for one revision of an open document. |
+| `IEditorTextLanguage` | Immediate, synchronous analysis on the owner thread. |
+| `IEditorTextSemanticLanguage` | Asynchronous, position-aware analysis of a detached draft. |
+| `IEditorTextLanguageProvider` | Tracking of external analysis inputs shared by both capabilities. |
+| `EditorTextAnalysis` | The result: `EditorTextSpan`, `EditorTextDiagnostic`, `EditorTextSymbol` and `EditorTextCompletion` values. |
 
-Stable attribute IDs identify modules, panels and modals. A panel title is presentation text and can change independently. Constructor injection can supply the context, interactions or an unambiguous discovered module; an arbitrary class on disk is not automatically loaded.
-
-`EditorDisplayNames.Nicify` formats labels without a graphics session. Blank input becomes an empty label; underscores, hyphens and lowercase-to-uppercase boundaries become word breaks. It is a presentation helper, not persistent identity normalization.
+The snapshot's `languageID` selects the provider. An empty or unregistered identifier selects plain text. Analysis results must not carry references to compiler or extension instances. A language can implement the synchronous interface, the semantic interface or both; until semantic analysis arrives, the Editor shows the synchronous output, or the source without highlighting.
 
 ## Lifecycle and failure contracts
 
-Ownership begins before `Start` or `Attach` invokes an extension callback. A failed start still requires stop compensation; a failed attach still requires detach compensation. Update/draw requires successful activation. Completed stop/detach operations are idempotent.
+`EditorReloadCoordinator` coordinates weakly registered feature migrations around an atomic assembly reload session. A feature implements `IEditorReloadParticipant` to contribute its live state, and `IEditorReloadGuard` to report whether it has released the state a generation change requires. `IEditorAuthoringProjection` projects detached authoring contributions into a host-owned registry.
 
-Modules release owned resources in `OnDispose`. Their `IDisposable.Dispose` implementation belongs to catalog teardown and is not a feature-driven lifecycle API. It stops an unfinished module before disposal. Pending retirement retains the owner and unfinished steps for retry; it must not appear disposed. Ordinary cleanup failures aggregate after remaining cleanup is attempted. See [generation changes](../editor-generations.md) for fault and quarantine boundaries.
+See [generation changes](../editor-generations.md) for fault and quarantine boundaries.
+
+## Other shared values
+
+- `EditorTypeSpecificity` ranks assignable extension targets by class ancestry, with interface registrations one step away.
+- `EditorTimelineKey` identifies a key on an Editor timeline by a stable identity and a zero-based frame, with an optional displayed span.
+- `EditorDisplayNames` formats readable labels without a UI session.
 
 ## Host and script surfaces
 
-Host extensions use `Inno.Editor.Core`; Editor scripts use the selected `InnoEditor.Core` facade. Exported context, frame, statistics, extension and state contracts do not imply access to the reload coordinator or raw layout storage. Scripts implement protected lifecycle hooks; the host drives `Start`, `Update`, `Stop`, `Attach`, `Detach`, `Prepare` and `Draw`.
-
-The reference below describes evaluated CLR source declarations. Script projection is separately validated and must not be inferred by renaming a namespace.
-
-Use `EditorPanel.SetOpen` to transition the panel. The panel's open and close hooks delimit resources tied to an open panel, including a preview or a subscription.
+The text snapshot, analysis, range, span, style, symbol, diagnostic, completion and edit types are exported to Editor scripts. The reference below describes evaluated CLR source declarations. Script projection is separately validated and must not be inferred by renaming a namespace.
 
 ## API reference
 

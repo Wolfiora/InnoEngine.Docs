@@ -20,7 +20,7 @@ outdated: false
 ---
 # Inno.Editor.Interactions
 
-Interactions defines the language shared by Editor features: stable area/action/panel strings, an optional target, a lightweight `EditorInteraction`, and discovered Actions, menus, shortcuts and drops. It does not reference ImGui, Assets, Scene, Scripting features or a panel project.
+Interactions defines the language shared by Editor features: the Editor context, the panel, modal and module base classes, and discovered actions, queries, menus, toolbars, shortcuts, drops, History, documents and scene-view tools. It references Assets and Core contracts, but no presentation framework, Scene feature or panel implementation.
 
 ## Start with a task
 
@@ -29,6 +29,24 @@ Interactions defines the language shared by Editor features: stable area/action/
 - [Record undoable changes](../../extending/editor-history.md).
 - [Preserve extension state](../../extending/editor-state.md).
 - [Understand generation activation](../editor-generations.md).
+
+## Context and extension contracts
+
+`EditorContext` provides the project, the current frame and the shared capabilities an extension uses: `actions`, `queries`, `documents` and `history`. `EditorRuntime` defines the presentation-independent lifecycle of an Editor runtime.
+
+| Contract | Responsibility |
+| --- | --- |
+| `EditorModule` | A feature shared across panels, started and stopped with its generation. |
+| `EditorPanel` | A discovered dockable body whose window and lifecycle belong to the host. |
+| `EditorContentPanel` | A script panel whose content uses the active Editor's controls and theme. |
+| `EditorModal` | A discovered non-dockable overlay, optionally blocking interaction. |
+| `EditorInspector`, `EditorPropertyDrawer` | Discovered Inspector content for a target or a property type. |
+| `EditorState` | Neutral values passed to extension capture and restore hooks. |
+| `IEditorPanelReloadState` | Additional neutral bytes retained across panel-generation replacement. |
+
+`EditorPanelAttribute`, `EditorModalAttribute` and `EditorModuleAttribute` supply the stable identity. A panel title is presentation text and can change independently. `EditorPanelModes` limits a panel to Edit Mode, Play Mode or both.
+
+The context also owns the project's `editor.ini` document. The presentation stores its dock layout through `presentationLayout` and `SetPresentationLayout`; extensions store named sections. Neither overwrites the other, and saves replace the file atomically. Business preferences belong to the Settings system rather than `editor.ini`.
 
 ## Shared interaction model
 
