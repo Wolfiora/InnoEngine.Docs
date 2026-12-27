@@ -98,9 +98,11 @@
             - slug: manual/audio/play-audio
             - slug: manual/audio/mix-audio
             - slug: manual/animation/play-clips
+            - slug: manual/animation/control-state-machines
         - label: Input, text and UI
           items:
             - slug: manual/input/read-input
+            - slug: manual/input/bind-actions
             - slug: manual/text/shape-text
             - slug: manual/ui/use-documents
             - slug: manual/ui/author-rml

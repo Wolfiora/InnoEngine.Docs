@@ -62,7 +62,7 @@ Select a transition to edit:
 
 - **Has Exit Time** and **Normalized Exit Time**: the transition waits until the source state reaches that fraction of its motion.
 - The transition duration.
-- One condition per Bool parameter: `Ignore`, `True` or `False`. `Ignore` removes the condition for that parameter.
+- One condition per Bool parameter: `Ignore`, `True` or `False`. `Ignore` removes the condition for that parameter. Every remaining condition must hold.
 
 **Parameters** lists the Float and Bool parameters of the asset. Bool parameters drive transition conditions and Float parameters drive blend trees.
 
@@ -85,5 +85,6 @@ In Play Mode the State Machine view follows the running game instead. Select an 
 
 ## Related tasks
 
+- [Drive an animation state machine](../animation/control-state-machines.md)
 - [Play a clip against an explicit target](../animation/play-clips.md)
 - [Present a state graph](../../extending/graph-canvas.md)
