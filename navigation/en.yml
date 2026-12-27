@@ -105,6 +105,7 @@
             - slug: manual/input/bind-actions
             - slug: manual/text/shape-text
             - slug: manual/ui/use-documents
+            - slug: manual/ui/build-a-hud
             - slug: manual/ui/author-rml
     - label: Data and persistence
       items:
