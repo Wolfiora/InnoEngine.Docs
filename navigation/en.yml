@@ -30,6 +30,7 @@
             - slug: manual/editor/material-drafts
             - slug: manual/editor/shader-editor
             - slug: manual/editor/code-editor
+            - slug: manual/editor/animation
             - slug: manual/editor/audio-preview
         - label: Play, diagnose and export
           items:
