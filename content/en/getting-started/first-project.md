@@ -9,13 +9,29 @@ description: Choose a project directory and understand what the first Editor ses
 ---
 # Open your first project
 
-Keep your game project separate from the engine checkout. Select its directory when launching the Editor, or pass its absolute path explicitly.
+Keep your game project separate from the engine checkout. Pass its absolute path when launching the Editor, or start the Editor without a path and pick the project in the launcher.
 
 ```sh
 dotnet run --project entry/InnoEngine.Editor/InnoEngine.Editor.csproj -- /absolute/MyGame
 ```
 
-Use an absolute path appropriate to your host. Selecting a directory opens that location; it does not imply that the engine creates scene, asset, or script templates.
+Use an absolute path appropriate to your host. Opening a directory opens that location; it does not imply that the engine creates scene, asset, or script templates.
+
+## Pick a project in the launcher
+
+Started without a project path, the Editor shows a launcher that lists the projects you opened before, most recent first. A path on the command line skips the launcher.
+
+| Task | How |
+| --- | --- |
+| Open a listed project | Double-click it, or select it and press Enter |
+| Open another directory | Select **Open** and choose the project directory |
+| Filter the list | Type in the search box; it matches any part of the project path |
+| Remove an entry | Select it and press Delete or Backspace, or use the remove button on its row |
+| Leave without opening | Press Escape or close the window; Escape first clears a search |
+
+An entry whose directory no longer exists is marked `(missing)` and cannot be opened. Removing an entry only removes it from the list; it does not delete the project.
+
+The list keeps the 32 most recent projects for the current user account.
 
 ## Establish a useful first workflow
 
