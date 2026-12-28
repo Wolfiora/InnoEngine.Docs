@@ -38,6 +38,6 @@ Generated bridge plumbing is absent from the authored graph, Undo state and sema
 
 ## Collapse existing logic
 
-**Organize / Collapse to Subgraph** derives the external boundary of a same-stage selection, creates a new `.ishader` asset and replaces the selection with one call node. Stable port identities preserve inputs, outputs, properties and multiple connections.
+**Extract Subgraph…** in the graph context menu derives the external boundary of a same-stage selection, creates a new `.ishader` asset and replaces the selection with one call node. Stable port identities preserve inputs, outputs, properties and multiple connections.
 
 A DomainOutput node instead names a stable domain role. A plugin Target recognizes that role and expands it into ordinary stages. The engine has no hard-coded surface-domain switch. See [Target expansion](../../extending/shader-targets.md) when the reusable logic must also impose a domain program structure.
