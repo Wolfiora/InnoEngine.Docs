@@ -16,7 +16,7 @@ description: Keep logical component and system state intact while a type is
 ---
 # Recover missing scene scripts
 
-An unavailable component or system type does not mean its serialized state is disposable. The Scene owner uses MissingGameComponent or MissingGameSystem at the original position and persistent identity until the same logical type becomes available again.
+An unavailable component or system type does not mean its serialized state is disposable. The Scene owner uses MissingGameBehavior or MissingGameSystem at the original position and persistent identity until the same logical type becomes available again.
 
 ## Recognize the state
 
