@@ -35884,6 +35884,13 @@
       "contract": "32c17b62b1f5c6bbf849f622a8023ee26769dd2fa09313b5e65c695c34ab854c"
     },
     {
+      "symbol": "engine:Inno.Core.Serialization:P:Inno.Core.Serialization.Converters.SerializationConverter\u00601.isContextIndependent",
+      "path": "content/en/api/engine/core/serialization/serializationconverter-ae9c0f58e217/serializationconverter.iscontextindependent-c587c1d6d50983cf.md",
+      "type": "engine:Inno.Core.Serialization:T:Inno.Core.Serialization.Converters.SerializationConverter\u00601",
+      "title": "SerializationConverter\u003CT\u003E.isContextIndependent",
+      "contract": "874bb74feed50b763f0099b1eb781d9b6792d81f0c6185258dda4d529b6b4cbc"
+    },
+    {
       "symbol": "engine:Inno.Core.Serialization:P:Inno.Core.Serialization.SerializablePropertyAttribute.order",
       "path": "content/en/api/engine/core/serialization/serializablepropertyattribute/serializablepropertyattribute.order-65efbfda3c38c3c7.md",
       "type": "engine:Inno.Core.Serialization:T:Inno.Core.Serialization.SerializablePropertyAttribute",
@@ -38828,7 +38835,7 @@
       "path": "content/en/api/engine/editor/annotations/hideifattribute/index.md",
       "type": "engine:Inno.Editor.Annotations:T:Inno.Editor.Annotations.HideIfAttribute",
       "title": "HideIfAttribute",
-      "contract": "b0f8b1bc197f99c36b8ba9cf2f541e172c405ba09cfa8d24c1ecede7cbe2da9d"
+      "contract": "1b52305c9377c079f04587c78fac4d01e7b35f5dcafd7b3ce3bf14bf55f0d734"
     },
     {
       "symbol": "engine:Inno.Editor.Annotations:T:Inno.Editor.Annotations.IconAttribute",
@@ -38898,7 +38905,7 @@
       "path": "content/en/api/engine/editor/annotations/showifattribute/index.md",
       "type": "engine:Inno.Editor.Annotations:T:Inno.Editor.Annotations.ShowIfAttribute",
       "title": "ShowIfAttribute",
-      "contract": "4ee6da0f3d16b5b488cc1570749ee9f78dded09b261086d4b60302356b1c76f7"
+      "contract": "4de8e9dfcaa71f86d549b9821d9253ada51db3857684ae5567417c147d5d6f5d"
     },
     {
       "symbol": "engine:Inno.Editor.Annotations:T:Inno.Editor.Annotations.SpaceAttribute",
@@ -55169,6 +55176,13 @@
       "contract": "ac41de3c4622fdc02c981f702f650db3a3a5e81eca48c3c08fa908b4e30da186"
     },
     {
+      "symbol": "engine:Inno.Editor.Interactions:P:Inno.Editor.Interactions.IEditorHistory.revision",
+      "path": "content/en/api/engine/editor/interactions/ieditorhistory/ieditorhistory.revision-376a24b8084e6c07.md",
+      "type": "engine:Inno.Editor.Interactions:T:Inno.Editor.Interactions.IEditorHistory",
+      "title": "IEditorHistory.revision",
+      "contract": "00c687e23e65db20ab30a24c413a97d375fc78f0b4996eb9e407cd8442766fd0"
+    },
+    {
       "symbol": "engine:Inno.Editor.Interactions:P:Inno.Editor.Interactions.IEditorHistory.undoName",
       "path": "content/en/api/engine/editor/interactions/ieditorhistory/ieditorhistory.undoname-3d49341fdfcef999.md",
       "type": "engine:Inno.Editor.Interactions:T:Inno.Editor.Interactions.IEditorHistory",
@@ -57619,11 +57633,11 @@
       "contract": "953dc98fd93af112169a0f5acc76dc5c2a9daa58fc25881cc57ed40d6acaf8f7"
     },
     {
-      "symbol": "engine:Inno.Editor.PlayMode:M:Inno.Editor.PlayMode.EditorViewportInputs.ReportOutput(System.String,System.UInt64,System.Int32,System.Int32)",
-      "path": "content/en/api/engine/editor/playmode/editorviewportinputs/editorviewportinputs.reportoutput-5e537c5520217add.md",
+      "symbol": "engine:Inno.Editor.PlayMode:M:Inno.Editor.PlayMode.EditorViewportInputs.ReportOutput(System.String,System.UInt64,System.Int32,System.Int32,System.String)",
+      "path": "content/en/api/engine/editor/playmode/editorviewportinputs/editorviewportinputs.reportoutput-3c197c377a788fbe.md",
       "type": "engine:Inno.Editor.PlayMode:T:Inno.Editor.PlayMode.EditorViewportInputs",
       "title": "EditorViewportInputs.ReportOutput",
-      "contract": "c20875c49c55cf8f67afb2c34190a45ce2ecc9847e11292dc6fd74eb64d77faa"
+      "contract": "632ce9f8ee49cbcae7f513f7d6dfd1bb20c14e6c800cb2d5ed3d77a2b1207cb0"
     },
     {
       "symbol": "engine:Inno.Editor.PlayMode:M:Inno.Editor.PlayMode.EditorViewportInputs.TryAcquireVirtualFocus(System.String,System.Guid,System.UInt64)",
@@ -57995,6 +58009,13 @@
       "type": "engine:Inno.Editor.PlayMode:T:Inno.Editor.PlayMode.EditorPlayModeSnapshot",
       "title": "EditorPlayModeSnapshot.outputGeneration",
       "contract": "28adf863ce0d47b67e0c159bdef176d838d2b897cdda741791dd22e869afdc9d"
+    },
+    {
+      "symbol": "engine:Inno.Editor.PlayMode:P:Inno.Editor.PlayMode.EditorPlayModeSnapshot.outputUnavailableReason",
+      "path": "content/en/api/engine/editor/playmode/editorplaymodesnapshot/editorplaymodesnapshot.outputunavailablereason-0d08a8cfc53a21e5.md",
+      "type": "engine:Inno.Editor.PlayMode:T:Inno.Editor.PlayMode.EditorPlayModeSnapshot",
+      "title": "EditorPlayModeSnapshot.outputUnavailableReason",
+      "contract": "83356a69e60635e46d821b027d7905d3f547c7dbde3a13199bcd11741de7d387"
     },
     {
       "symbol": "engine:Inno.Editor.PlayMode:P:Inno.Editor.PlayMode.EditorPlayModeSnapshot.paused",
@@ -59257,6 +59278,34 @@
       "contract": "5612646072d9e492ec3803597d8091d479333ddfe42be552bb96078502cfa45b"
     },
     {
+      "symbol": "engine:Inno.Editor.Rendering:F:Inno.Editor.Rendering.EditorDocumentRenderState.Current",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderstate/editordocumentrenderstate.current-aca65daf067e6bc3.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderState",
+      "title": "EditorDocumentRenderState.Current",
+      "contract": "32b272af1b188765f139d82d863ba9dd043db38347458b2a74ffedb9c9a3103a"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:F:Inno.Editor.Rendering.EditorDocumentRenderState.Stale",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderstate/editordocumentrenderstate.stale-3d3f1e0b3ffad91b.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderState",
+      "title": "EditorDocumentRenderState.Stale",
+      "contract": "d4d6c2508094a8f133a6ae413ead85eb4651dd849114f129880ba49dec9417d5"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:F:Inno.Editor.Rendering.EditorDocumentRenderState.Unavailable",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderstate/editordocumentrenderstate.unavailable-41c85691b541a7fe.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderState",
+      "title": "EditorDocumentRenderState.Unavailable",
+      "contract": "65bfe0504098a2229071b5f12be56dcd5bb3cb2920bdb80acb249d5c1d22549a"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:F:Inno.Editor.Rendering.EditorDocumentRenderState.Waiting",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderstate/editordocumentrenderstate.waiting-b27857c42f424932.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderState",
+      "title": "EditorDocumentRenderState.Waiting",
+      "contract": "89051a47cc54c2d1121420ba93f2d526ccf7d72f44767b6254665d12b7fb5e01"
+    },
+    {
       "symbol": "engine:Inno.Editor.Rendering:F:Inno.Editor.Rendering.EditorShaderCompilationState.Compiling",
       "path": "content/en/api/engine/editor/rendering/editorshadercompilationstate/editorshadercompilationstate.compiling-8cf0c20c359ed081.md",
       "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorShaderCompilationState",
@@ -59409,6 +59458,62 @@
       "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.RenderGraphActionIDs",
       "title": "RenderGraphActionIDs.LATEST_GRAPH_QUERY",
       "contract": "c429343c8abd1bc231c6a44f5eba76adc1ea178ca3e5492e7541820a32a4fe95"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.EditorDocumentRenderResult.#ctor(Inno.Editor.Rendering.EditorDocumentView,Inno.Editor.Rendering.EditorViewportComposition,System.String)",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.constructor-ea9e1f941aa9cfdc.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.Constructor",
+      "contract": "fe58a23c58675f4cd819277afa8203f16477350d3106d781f750da1a2c0e2280"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.EditorDocumentRenderResult.Deconstruct(Inno.Editor.Rendering.EditorDocumentView@,Inno.Editor.Rendering.EditorViewportComposition@,System.String@)",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.deconstruct-d2ecd5d31ac0e42a.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.Deconstruct",
+      "contract": "08a518e3e448119ee256684d8c6b89401270bc0bea8d7bed110b24534aab115f"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.EditorDocumentRenderResult.Equals(Inno.Editor.Rendering.EditorDocumentRenderResult)",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.equals-366b20bb136136ec.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.Equals",
+      "contract": "27099336511ffcfd3f31c03ff202c343dad3cc9969c1fee9db02b46e7596ff6b"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.EditorDocumentRenderResult.Equals(System.Object)",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.equals-71d9267ba6ec7665.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.Equals",
+      "contract": "20e814319c977607e044e145fb3265401a8cbeb942a8a05cf08503d7e69ec29a"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.EditorDocumentRenderResult.GetHashCode",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.gethashcode-29f8bf1a94f205a0.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.GetHashCode",
+      "contract": "c0284fe67e00df964ff6e27425be5f2252db8ee5f2c208b416329a7ce2585ea6"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.EditorDocumentRenderResult.ToString",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.tostring-1abb333042bf1dd7.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.ToString",
+      "contract": "4776cfe8e776c58959760277f60611f39687f9e8fe1979944b7fafa184f4828b"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.EditorDocumentRenderResult.op_Equality(Inno.Editor.Rendering.EditorDocumentRenderResult,Inno.Editor.Rendering.EditorDocumentRenderResult)",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.op-equality-ad5a485f34465631.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.op_Equality",
+      "contract": "4b0207424374994686564714b852b36529b72e8cced4392fc0f3ab92931ff387"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.EditorDocumentRenderResult.op_Inequality(Inno.Editor.Rendering.EditorDocumentRenderResult,Inno.Editor.Rendering.EditorDocumentRenderResult)",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.op-inequality-63e1ca2b77fb71f6.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.op_Inequality",
+      "contract": "06dc8046cff26a69340a9b579f52a9b9acb00d71418c7cb080319fc480fc78fc"
     },
     {
       "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.EditorDocumentView.#ctor",
@@ -60759,7 +60864,7 @@
       "path": "content/en/api/engine/editor/rendering/ieditordocumentrenderer/ieditordocumentrenderer.render-cfcca060aa072760.md",
       "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.IEditorDocumentRenderer",
       "title": "IEditorDocumentRenderer.Render",
-      "contract": "0825a0191436cac6273e2fb52d7624da7ae0460ffd323c63d9931b1bc7b7d684"
+      "contract": "c9dec5876b1022ad74278ba4bded1926f69214cc76ce1abd37fa4021f4ffed08"
     },
     {
       "symbol": "engine:Inno.Editor.Rendering:M:Inno.Editor.Rendering.IEditorDocumentRenderer.RenderAsset(System.String,System.ValueTuple{System.Int32,System.Int32},System.ReadOnlyMemory{System.Byte})",
@@ -60977,6 +61082,34 @@
       "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.PipelineDocuments",
       "title": "PipelineDocuments.RestoreSettings",
       "contract": "5436619df10fbdc6a11166ff69dbd77b4fa5c8e17cf4c3f686436e7fb52b8474"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:P:Inno.Editor.Rendering.EditorDocumentRenderResult.error",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.error-d7f2e328ea4d9df4.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.error",
+      "contract": "9e284d06d2585bd7037dca039e1f9b1f60cfe8bb120ae070eaafb085a0ee9236"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:P:Inno.Editor.Rendering.EditorDocumentRenderResult.image",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.image-0f463e6d0be7c591.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.image",
+      "contract": "0bd42774a20a6657053d1813909faba55d3e10818259a373d22eeebaf7949deb"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:P:Inno.Editor.Rendering.EditorDocumentRenderResult.state",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.state-bbe5fc3d46e586cf.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.state",
+      "contract": "4be4a3f76928afa003a18a364f6c60f35054f7b870fda6636b22f75b4b2bd63c"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:P:Inno.Editor.Rendering.EditorDocumentRenderResult.view",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/editordocumentrenderresult.view-1cb5ac560f2b22e8.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult.view",
+      "contract": "b6bbe99669a8a60813b161dc44a1017d498aa004d80da23fd2bb569674137d06"
     },
     {
       "symbol": "engine:Inno.Editor.Rendering:P:Inno.Editor.Rendering.EditorDocumentView.asset",
@@ -62029,6 +62162,20 @@
       "contract": "ac4b7e8ec7f43ccb38f46e397d825961feb1ea1f82e7c22f021b2e10760c3e95"
     },
     {
+      "symbol": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderresult/index.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderResult",
+      "title": "EditorDocumentRenderResult",
+      "contract": "8436ce70da9dc33ec0771259b5f71d8f14e7009fffb0d5538afe0adc7863284f"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderState",
+      "path": "content/en/api/engine/editor/rendering/editordocumentrenderstate/index.md",
+      "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentRenderState",
+      "title": "EditorDocumentRenderState",
+      "contract": "1221b200f57b9d009e469105eb0f0a904705c20aa11eac9938572b8fc962e8e4"
+    },
+    {
       "symbol": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentView",
       "path": "content/en/api/engine/editor/rendering/editordocumentview/index.md",
       "type": "engine:Inno.Editor.Rendering:T:Inno.Editor.Rendering.EditorDocumentView",
@@ -62876,6 +63023,13 @@
       "contract": "c7594312384ffeda7d1f35ea0b3cf58438334608cca6ddabd828ae2df375d2b8"
     },
     {
+      "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.IEditorSceneWorkspace.CapturePreview(Inno.Scene.GameScene,Inno.Core.Serialization.SerializationSnapshot)",
+      "path": "content/en/api/engine/editor/scene/ieditorsceneworkspace/ieditorsceneworkspace.capturepreview-bb608599b137de8f.md",
+      "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.IEditorSceneWorkspace",
+      "title": "IEditorSceneWorkspace.CapturePreview",
+      "contract": "62d93f95f0372a46f6d8ddb37b564f63a266ca220674d9965b9618790dbed04b"
+    },
+    {
       "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.IEditorSceneWorkspace.IsDirty(Inno.Scene.GameScene)",
       "path": "content/en/api/engine/editor/scene/ieditorsceneworkspace/ieditorsceneworkspace.isdirty-0ebd2f59cbd7fa03.md",
       "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.IEditorSceneWorkspace",
@@ -62988,11 +63142,11 @@
       "contract": "b7cf16fb7dbc849f94354847a0187304c23156c126aa068d68906e937d3d937a"
     },
     {
-      "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.SceneAuthoringClient.#ctor(Inno.Core.Serialization.SerializationRegistry)",
-      "path": "content/en/api/engine/editor/scene/sceneauthoringclient/sceneauthoringclient.constructor-b3125279aed26c6a.md",
+      "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.SceneAuthoringClient.#ctor(Inno.Core.Serialization.SerializationRegistry,Inno.Extensibility.Types.TypeCatalog)",
+      "path": "content/en/api/engine/editor/scene/sceneauthoringclient/sceneauthoringclient.constructor-18f7f085faa60be8.md",
       "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneAuthoringClient",
       "title": "SceneAuthoringClient.Constructor",
-      "contract": "36271247e83cf2532c5319f370c3ff620773bcf602fe19ea66defb99ace60b62"
+      "contract": "85362d141e253114928534181fc7759bce474cf488e34a3d053ba2384d8077c8"
     },
     {
       "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.SceneAuthoringClient.Complete(System.Byte[])",
@@ -64157,18 +64311,18 @@
       "contract": "e195bb0165fa606b3363e21738945483adf353ebd5c3445a81ab290f7d1230d7"
     },
     {
+      "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.ScenePropertyObservation.ReadChanges(System.Collections.Generic.List{Inno.Editor.Interactions.EditorObjectReference})",
+      "path": "content/en/api/engine/editor/scene/scenepropertyobservation/scenepropertyobservation.readchanges-ffed674f16786426.md",
+      "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.ScenePropertyObservation",
+      "title": "ScenePropertyObservation.ReadChanges",
+      "contract": "be461fdf500ed501828f182da62a9d2e62572a8b9f99a2f8da3d1af9d5ecfe60"
+    },
+    {
       "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.ScenePropertyObservation.SetTargets(System.Collections.Generic.IReadOnlyCollection{Inno.Editor.Interactions.EditorObjectReference})",
       "path": "content/en/api/engine/editor/scene/scenepropertyobservation/scenepropertyobservation.settargets-48b7dc5434236ec5.md",
       "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.ScenePropertyObservation",
       "title": "ScenePropertyObservation.SetTargets",
       "contract": "80fae01fb8d2190fb1a179a7b8a9ab56d8111e4b99e37fc6d2e0927041ae7d00"
-    },
-    {
-      "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.ScenePropertyObservation.TryReadChanges",
-      "path": "content/en/api/engine/editor/scene/scenepropertyobservation/scenepropertyobservation.tryreadchanges-e7efb98085d5f852.md",
-      "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.ScenePropertyObservation",
-      "title": "ScenePropertyObservation.TryReadChanges",
-      "contract": "416fe372b519550ef9b88fe91b2ce8e1d13a261a01d04c7f3b9f1c8f34d98f26"
     },
     {
       "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.ScenePropertySelection.#ctor(Inno.Editor.Interactions.EditorObjectReference[],Inno.Editor.Scene.ScenePropertySnapshot,Inno.Editor.Scene.ScenePropertySnapshot[])",
@@ -64374,6 +64528,13 @@
       "contract": "0138d10ff8806c9d7582b21760cd729a8581fc529a149c789270939d39162653"
     },
     {
+      "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.SceneQueryClient.GetSelectedComponentAsync\u0060\u00601(System.Threading.CancellationToken)",
+      "path": "content/en/api/engine/editor/scene/scenequeryclient/scenequeryclient.getselectedcomponentasync-d683b1f644360b96.md",
+      "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneQueryClient",
+      "title": "SceneQueryClient.GetSelectedComponentAsync",
+      "contract": "28bed9931406980ad815201af9858098fcbeff8438e3c737e14b13afbd5b78b3"
+    },
+    {
       "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.SceneQueryClient.GetSystemsAsync(Inno.Editor.Scene.SceneTarget,System.Int32,System.Int32)",
       "path": "content/en/api/engine/editor/scene/scenequeryclient/scenequeryclient.getsystemsasync-062982c8e1ab483e.md",
       "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneQueryClient",
@@ -64386,6 +64547,13 @@
       "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneQueryClient",
       "title": "SceneQueryClient.GetTypesAsync",
       "contract": "e644f05ad931a8792bd5363ec90a8b4f3cd207d1a18fc986641ea8f179c2b393"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.SceneQueryClient.ReadFieldsAsync(Inno.Editor.Scene.SceneSelectionMatch,System.Collections.Generic.IReadOnlyList{System.String},System.Threading.CancellationToken)",
+      "path": "content/en/api/engine/editor/scene/scenequeryclient/scenequeryclient.readfieldsasync-db5a990cf7310d79.md",
+      "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneQueryClient",
+      "title": "SceneQueryClient.ReadFieldsAsync",
+      "contract": "58c62d284d034f1b513cd19f0f6e656b513e6252804c820f5a4cfdaacfb48997"
     },
     {
       "symbol": "engine:Inno.Editor.Scene:M:Inno.Editor.Scene.SceneQueryClient.ReadPropertiesAsync(Inno.Editor.Scene.SceneTarget,System.Int32,System.Int32)",
@@ -65389,6 +65557,20 @@
       "contract": "79d7feaf4321502b0f9e1155725c545db19911c8b3ce3b0160af8f42c9290041"
     },
     {
+      "symbol": "engine:Inno.Editor.Scene:P:Inno.Editor.Scene.SceneSelectionMatch.component",
+      "path": "content/en/api/engine/editor/scene/sceneselectionmatch/sceneselectionmatch.component-13d1e00521076337.md",
+      "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneSelectionMatch",
+      "title": "SceneSelectionMatch.component",
+      "contract": "11eeb66b850d44eafd343a67609a05f9c82f9e7a0347b7726bbf85f5298e611d"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Scene:P:Inno.Editor.Scene.SceneSelectionMatch.version",
+      "path": "content/en/api/engine/editor/scene/sceneselectionmatch/sceneselectionmatch.version-89246a9abf253c25.md",
+      "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneSelectionMatch",
+      "title": "SceneSelectionMatch.version",
+      "contract": "7e3f8b45fbc3fb260f0f2c558043eddd27a4abf629391074c06b18d415ecd4dd"
+    },
+    {
       "symbol": "engine:Inno.Editor.Scene:P:Inno.Editor.Scene.SceneTarget.domain",
       "path": "content/en/api/engine/editor/scene/scenetarget/scenetarget.domain-b75dee158d82b52a.md",
       "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneTarget",
@@ -65835,6 +66017,13 @@
       "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneQueryClient",
       "title": "SceneQueryClient",
       "contract": "728d10014461484c217e91a3945cf3a9aa948583caffc99732b616dc070b8592"
+    },
+    {
+      "symbol": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneSelectionMatch",
+      "path": "content/en/api/engine/editor/scene/sceneselectionmatch/index.md",
+      "type": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneSelectionMatch",
+      "title": "SceneSelectionMatch",
+      "contract": "15108efcda53c7c8d779c0015aad3bdb8f2d7a8a8eb07bd005e59be76b6d1f59"
     },
     {
       "symbol": "engine:Inno.Editor.Scene:T:Inno.Editor.Scene.SceneTarget",
@@ -70812,6 +71001,13 @@
       "type": "engine:Inno.Extensibility.Reload:T:Inno.Extensibility.Reload.GenerationCoordinator",
       "title": "GenerationCoordinator.TryAcquireChange",
       "contract": "51d3965e05f0baf20787945357c9d4497596ab64a160c2f362f6019e90f1a7c9"
+    },
+    {
+      "symbol": "engine:Inno.Extensibility.Reload:M:Inno.Extensibility.Reload.GenerationCoordinator.TryAcquireOperation(System.String)",
+      "path": "content/en/api/engine/extensibility/reload/generationcoordinator/generationcoordinator.tryacquireoperation-38630a1bc2e59ff8.md",
+      "type": "engine:Inno.Extensibility.Reload:T:Inno.Extensibility.Reload.GenerationCoordinator",
+      "title": "GenerationCoordinator.TryAcquireOperation",
+      "contract": "e51c20e14738595e8d03cfc34b3b5d9e554ae9fd001f405b4528722451f1af6b"
     },
     {
       "symbol": "engine:Inno.Extensibility.Reload:M:Inno.Extensibility.Reload.GenerationCoordinator.TryEnsureReady(System.String)",
@@ -101166,11 +101362,11 @@
       "contract": "0f9e5e013365db7f8e6ebcdddcf1476ad9e0baf543436cbdab1c03dc79dd199b"
     },
     {
-      "symbol": "engine:Inno.Scripting.Execution.Contracts:M:Inno.Scripting.Execution.ScriptExecutionFrame.RenderDocumentAsync(Inno.Scripting.Execution.ScriptExecutionChannel,Inno.Scripting.Execution.ScriptExecutionIdentity,Inno.Scripting.Execution.ScriptExecutionDocument,System.Threading.CancellationToken)",
-      "path": "content/en/api/engine/scripting/execution/contracts/scriptexecutionframe/scriptexecutionframe.renderdocumentasync-b404790848da69da.md",
+      "symbol": "engine:Inno.Scripting.Execution.Contracts:M:Inno.Scripting.Execution.ScriptExecutionFrame.RenderDocumentAsync(Inno.Scripting.Execution.ScriptExecutionChannel,Inno.Scripting.Execution.ScriptExecutionIdentity,Inno.Scripting.Execution.ScriptExecutionDocument,Inno.Scripting.Execution.ScriptExecutionSceneJournal,System.Threading.CancellationToken)",
+      "path": "content/en/api/engine/scripting/execution/contracts/scriptexecutionframe/scriptexecutionframe.renderdocumentasync-18a1274a73eb17c9.md",
       "type": "engine:Inno.Scripting.Execution.Contracts:T:Inno.Scripting.Execution.ScriptExecutionFrame",
       "title": "ScriptExecutionFrame.RenderDocumentAsync",
-      "contract": "f0b44835e3e422a0916737dd8bacdc86979dede312b38f0c52a897b6843a8e48"
+      "contract": "1c71dd7e296c7317586d5142b7a384637a49df27d469ba23a88d0736b4b9f749"
     },
     {
       "symbol": "engine:Inno.Scripting.Execution.Contracts:M:Inno.Scripting.Execution.ScriptExecutionFrame.RenderPreviewAsync(Inno.Scripting.Execution.ScriptExecutionChannel,Inno.Scripting.Execution.ScriptExecutionIdentity,System.ValueTuple{System.Int32,System.Int32},System.Threading.CancellationToken)",
@@ -105436,6 +105632,76 @@
       "contract": "ab40bdd622a86352fc07184e0174387c57d1579d494fb91aa9e7ae585afa6508"
     },
     {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.AdmissionClosed",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.admissionclosed-a526391a277449a8.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.AdmissionClosed",
+      "contract": "c7529a6b70d806ab762ecf5d1b5bd1648c33d4934b3a3e7f65d91b8032126741"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.AuthorityLost",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.authoritylost-f5c1b3c6242650c0.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.AuthorityLost",
+      "contract": "1ad74864dbe26817ccf851887f26680c3e6729bfe7d0e2daeaa2cbdcf8f30e58"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.DeadlineExceeded",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.deadlineexceeded-098423b3294780be.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.DeadlineExceeded",
+      "contract": "b44d483facf840f4e5d81cb11896abd591966a4bf17b7c1b3e83cd06b39c877f"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.ExchangeFailed",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.exchangefailed-b14ecb42fb2207a0.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.ExchangeFailed",
+      "contract": "4d95e8b19772b941021817502fbca8f68a4a915e840244096a5ef050aa3c680b"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.NoActiveGeneration",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.noactivegeneration-1f82818fa6c62bf0.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.NoActiveGeneration",
+      "contract": "9388fa624e2ebdefed8b91187b944e6b8ca8db49c887162595bcce15161c4884"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.None",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.none-68c431fabb17c2d9.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.None",
+      "contract": "968f5fa09db8c078ee4403f4ee675af213c9d1bd64c473d7d7e0b6ad5f20d202"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.PreparationFailed",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.preparationfailed-f0b8968ec0ead362.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.PreparationFailed",
+      "contract": "9cfbf88e213dbf08edb8af75481e553bcc07a0f737150e62a11745526feec6c4"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.ProcessExited",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.processexited-355002f462fedc80.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.ProcessExited",
+      "contract": "78a5c559c71e784ff2a13f4ad19e8a6342cd9eb198f77b823ffbe87c358701ea"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.PublicationFailed",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.publicationfailed-178628ca06c716fa.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.PublicationFailed",
+      "contract": "d6a2c9be91f7b617d18c2bd89aed7dd77c879b6a36380ddf52e489bf4ba1f273"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionFailure.Retired",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/scriptexecutionfailure.retired-020a32b521312ba6.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure.Retired",
+      "contract": "6d31cae3a1ee116d4f53869d278802740f041f202ad49be84ddd5f54701c9cc1"
+    },
+    {
       "symbol": "engine:Inno.Scripting.Reload:F:Inno.Scripting.Reload.ScriptExecutionPublication.Failed",
       "path": "content/en/api/engine/scripting/reload/scriptexecutionpublication/scriptexecutionpublication.failed-f9a121c195ffff6e.md",
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublication",
@@ -106017,6 +106283,69 @@
       "contract": "87e90c97ee4fdb9bb0c3fb89c6668a83f5e0872881595e070ce76e50e2f46e17"
     },
     {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionPublicationResult.#ctor(Inno.Scripting.Reload.ScriptExecutionPublication,System.Nullable{Inno.Scripting.Execution.ScriptExecutionIdentity},Inno.Scripting.Reload.ScriptExecutionFailure,System.String)",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.constructor-4d74fd93cdc617ac.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.Constructor",
+      "contract": "d069e5878b207652d4d1ecf09cc8e40fa8d48bd83efb8de112a4c1413f804d10"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionPublicationResult.Deconstruct(Inno.Scripting.Reload.ScriptExecutionPublication@,System.Nullable{Inno.Scripting.Execution.ScriptExecutionIdentity}@,Inno.Scripting.Reload.ScriptExecutionFailure@,System.String@)",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.deconstruct-920b68f3a6854631.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.Deconstruct",
+      "contract": "bf969285f5890a577b168cbc91e8dc0660cc45e2a066626a3c01896f9fed73f5"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionPublicationResult.Equals(Inno.Scripting.Reload.ScriptExecutionPublicationResult)",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.equals-17e5520f4e799a4b.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.Equals",
+      "contract": "ed260745ee59df73ada4ea36dfd71bf5c8c7a5ec4e526c05cfcd18ba991b3cab"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionPublicationResult.Equals(System.Object)",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.equals-50ddcfa9d4b548e7.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.Equals",
+      "contract": "75f1ebd6826738fa6f12b887041c95a3ee4e6caf4d7dda3211dd52449d11a8aa"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionPublicationResult.GetHashCode",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.gethashcode-bacb5250560d1bea.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.GetHashCode",
+      "contract": "6bf85204e853a73c8ba7ce7d092eb1e40308e48aa7903bfd816eff334c22d84a"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionPublicationResult.IsPublished",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.ispublished-c84f3a9f6561d2ea.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.IsPublished",
+      "contract": "25b35243c1e156b0574626488cdf380bfd8e9fe5b307c2588f962afe9254b8af"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionPublicationResult.ToString",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.tostring-076c367475fb8947.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.ToString",
+      "contract": "630a5abd6d127bd1dbe18d99f9ee4a2b5a21fa4bd965c50e587c51b2a748cafe"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionPublicationResult.op_Equality(Inno.Scripting.Reload.ScriptExecutionPublicationResult,Inno.Scripting.Reload.ScriptExecutionPublicationResult)",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.op-equality-de79b81464532b4b.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.op_Equality",
+      "contract": "3647638de9f3f2fd788d1e12dfdea0a29efde6d82ffec605ef39eb4480492b23"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionPublicationResult.op_Inequality(Inno.Scripting.Reload.ScriptExecutionPublicationResult,Inno.Scripting.Reload.ScriptExecutionPublicationResult)",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.op-inequality-5a8ba652975993bb.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.op_Inequality",
+      "contract": "220f3ee405f7c7027238df121f5aab2fd620c930eea545e8e95e1b7301aecab4"
+    },
+    {
       "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionSession.#ctor(Inno.Scripting.Reload.IScriptExecutionProject,Inno.Scripting.Reload.ScriptExecutionSupervisor)",
       "path": "content/en/api/engine/scripting/reload/scriptexecutionsession/scriptexecutionsession.constructor-4fe032c8b8555b44.md",
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionSession",
@@ -106029,6 +106358,13 @@
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionSession",
       "title": "ScriptExecutionSession.Advance",
       "contract": "ff08b2407365ebda944386489b4517d165d3995a2178e08740529e8e4f1f4edb"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionSession.AdvancePublication",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionsession/scriptexecutionsession.advancepublication-58a94bcdf079c846.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionSession",
+      "title": "ScriptExecutionSession.AdvancePublication",
+      "contract": "66ded9ad7826ddf50082ea083249d595df33c3aa3a2cd717e2caf3f36c5fc0a6"
     },
     {
       "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionSession.BeginPropertyEdit",
@@ -106199,13 +106535,6 @@
       "contract": "0f8f0044d01f372d5bc93ad51c2bc7508bb08da3eb9dff152281185042d6457b"
     },
     {
-      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionSession.TryPublish",
-      "path": "content/en/api/engine/scripting/reload/scriptexecutionsession/scriptexecutionsession.trypublish-5df65ebcf33349fd.md",
-      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionSession",
-      "title": "ScriptExecutionSession.TryPublish",
-      "contract": "140251a25d79676dc871750d5ffbd4777b4cb6a2e9ce31afa7d780325173c14a"
-    },
-    {
       "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionSession.TryReadSceneInspection(Inno.Scripting.Execution.ScriptExecutionIdentity,Inno.Scripting.Execution.ScriptExecutionSceneTarget)",
       "path": "content/en/api/engine/scripting/reload/scriptexecutionsession/scriptexecutionsession.tryreadsceneinspection-c64ca8b4d9441385.md",
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionSession",
@@ -106231,7 +106560,7 @@
       "path": "content/en/api/engine/scripting/reload/scriptexecutionsession/scriptexecutionsession.waitforpreparation-4175ee12d66e2196.md",
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionSession",
       "title": "ScriptExecutionSession.WaitForPreparation",
-      "contract": "c73d0242eafb1fe04f7d7e64294276c0ca86af641aee8de50d1f3c1c17c74b5d"
+      "contract": "7e0f6d4bc406712bd6064d915af28a2f1deda2f79ec8a741fb263f43dbc648ec"
     },
     {
       "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.ScriptExecutionSupervisor.#ctor(System.Guid,System.Func{System.Diagnostics.ProcessStartInfo})",
@@ -107109,6 +107438,41 @@
       "contract": "d93879aaf82846b40621feb4fc0c57b64f288415be83b314360481db89f0b199"
     },
     {
+      "symbol": "engine:Inno.Scripting.Reload:P:Inno.Scripting.Reload.ScriptExecutionPublicationResult.canRetry",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.canretry-d91b8dab2515f38c.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.canRetry",
+      "contract": "5348f108a147da7839348b7102de1df71d1c08c8d8ac6e0e3a0c4a1c0b2ff57e"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:P:Inno.Scripting.Reload.ScriptExecutionPublicationResult.detail",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.detail-c0f02add14839d06.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.detail",
+      "contract": "d3327d1b929299fbff00c507918eb3b2e484a324c5d88ca33928161d7176c173"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:P:Inno.Scripting.Reload.ScriptExecutionPublicationResult.identity",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.identity-be8fd866d3ed80db.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.identity",
+      "contract": "644b450edd3555919f942f3f975afac12a3fa8a3c97718dd12e5199a68e2b416"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:P:Inno.Scripting.Reload.ScriptExecutionPublicationResult.reason",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.reason-6dfe5523f242361a.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.reason",
+      "contract": "b6e357a5b72d5c2d41e8fd3049a9269eaf2308a574ed9c312455ac7624b98d16"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:P:Inno.Scripting.Reload.ScriptExecutionPublicationResult.state",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/scriptexecutionpublicationresult.state-84812fb7a4a9a817.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult.state",
+      "contract": "10faae896c3e17d2ded2fe665525c3a0f9cffe67be97a0add843187a91785bdd"
+    },
+    {
       "symbol": "engine:Inno.Scripting.Reload:P:Inno.Scripting.Reload.ScriptExecutionSession.acknowledgedFrame",
       "path": "content/en/api/engine/scripting/reload/scriptexecutionsession/scriptexecutionsession.acknowledgedframe-cc3579ac191edc82.md",
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionSession",
@@ -107536,6 +107900,13 @@
       "contract": "d698dda87081dc61f7a405b88de09e3693f16c02733f9b3c5ff5b9e17ac1ac78"
     },
     {
+      "symbol": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionfailure/index.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionFailure",
+      "title": "ScriptExecutionFailure",
+      "contract": "1ba41525ba2a66a9f3ece1d7f7f31fb0c6fe42bf915fdbc8b60783306e64fac3"
+    },
+    {
       "symbol": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPreview",
       "path": "content/en/api/engine/scripting/reload/scriptexecutionpreview/index.md",
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPreview",
@@ -107548,6 +107919,13 @@
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublication",
       "title": "ScriptExecutionPublication",
       "contract": "c3cf86023a3faee375b8b4895359b0e8094dd206ea5b837fda6a628407fdf6a6"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "path": "content/en/api/engine/scripting/reload/scriptexecutionpublicationresult/index.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionPublicationResult",
+      "title": "ScriptExecutionPublicationResult",
+      "contract": "dbbb4e207369f8335d5927365215f7b3356ce12aaab6afc486deeec19f9329df"
     },
     {
       "symbol": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.ScriptExecutionSession",
@@ -127136,6 +127514,13 @@
       "contract": "1e497ea33be14c014b1050577d5991ce36733fb811b778e13546951c2aa5a548"
     },
     {
+      "symbol": "scripting:Inno.Core.Serialization:P:InnoEngine.Serialization.SerializationConverter\u00601.isContextIndependent",
+      "path": "content/en/api/scripting/runtime/serializationconverter/serializationconverter.iscontextindependent-b43280756a338c6c.md",
+      "type": "scripting:Inno.Core.Serialization:T:InnoEngine.Serialization.SerializationConverter\u00601",
+      "title": "SerializationConverter\u003CT\u003E.isContextIndependent",
+      "contract": "c3e49d4d5d23543245b4e820fd3f42492339ab372facb07aeb104b9d304fce3f"
+    },
+    {
       "symbol": "scripting:Inno.Core.Serialization:P:InnoEngine.Serialization.SerializationReader.context",
       "path": "content/en/api/scripting/runtime/serializationreader/serializationreader.context-c402763a01542d46.md",
       "type": "scripting:Inno.Core.Serialization:T:InnoEngine.Serialization.SerializationReader",
@@ -128820,7 +129205,7 @@
       "path": "content/en/api/scripting/authoring/hideifattribute/index.md",
       "type": "scripting:Inno.Editor.Annotations:T:InnoEditor.Annotations.HideIfAttribute",
       "title": "HideIfAttribute",
-      "contract": "02fef832c34fdd28f74561c4e8cd2faa5af061789f24e2fc8840b63a171a1196"
+      "contract": "bea7ea65ecb4622ad0d129a4a19fc5de46001f28e5dd869c9f1261d3268407a5"
     },
     {
       "symbol": "scripting:Inno.Editor.Annotations:T:InnoEditor.Annotations.IconAttribute",
@@ -128890,7 +129275,7 @@
       "path": "content/en/api/scripting/authoring/showifattribute/index.md",
       "type": "scripting:Inno.Editor.Annotations:T:InnoEditor.Annotations.ShowIfAttribute",
       "title": "ShowIfAttribute",
-      "contract": "0e7e77e2bf05d84d0142fe29874b85b261efeae6b83884eab7a7ae564473cb51"
+      "contract": "c807a1543a74dbd4b9a28f324c91a56d5983800ddb14f5fecdb379349b780bd8"
     },
     {
       "symbol": "scripting:Inno.Editor.Annotations:T:InnoEditor.Annotations.SpaceAttribute",
@@ -135515,6 +135900,13 @@
       "contract": "fc7f6cf431f34c074d45fd6d27512e30daa75ce3bf8940188ec2896626fc103a"
     },
     {
+      "symbol": "scripting:Inno.Editor.PlayMode:P:InnoEditor.PlayMode.EditorPlayModeSnapshot.outputUnavailableReason",
+      "path": "content/en/api/scripting/editor/editorplaymodesnapshot/editorplaymodesnapshot.outputunavailablereason-586a7adbaebffebf.md",
+      "type": "scripting:Inno.Editor.PlayMode:T:InnoEditor.PlayMode.EditorPlayModeSnapshot",
+      "title": "EditorPlayModeSnapshot.outputUnavailableReason",
+      "contract": "d173ef5b994e990da8804f1941f1a79d7b18d43727bb5b70c5cc2d67a7c2d605"
+    },
+    {
       "symbol": "scripting:Inno.Editor.PlayMode:P:InnoEditor.PlayMode.EditorPlayModeSnapshot.paused",
       "path": "content/en/api/scripting/editor/editorplaymodesnapshot/editorplaymodesnapshot.paused-372368d48a00ab51.md",
       "type": "scripting:Inno.Editor.PlayMode:T:InnoEditor.PlayMode.EditorPlayModeSnapshot",
@@ -139400,6 +139792,13 @@
       "contract": "91889bed60cb28cb028d645f546169d200df368a6b19c5e06e7936648696c60d"
     },
     {
+      "symbol": "scripting:Inno.Editor.Scene:M:InnoEditor.Scene.SceneQueries.GetSelectedComponentAsync\u0060\u00601(System.Threading.CancellationToken)",
+      "path": "content/en/api/scripting/editor/scenequeries/scenequeries.getselectedcomponentasync-a92d4915f1624352.md",
+      "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneQueries",
+      "title": "SceneQueries.GetSelectedComponentAsync",
+      "contract": "feb3c84ec6e087acd02a02a7e4660de09f3aa7e07beb912e1fd6853c1585b256"
+    },
+    {
       "symbol": "scripting:Inno.Editor.Scene:M:InnoEditor.Scene.SceneQueries.GetSystemsAsync(InnoEditor.Scene.SceneTarget,System.Int32,System.Int32)",
       "path": "content/en/api/scripting/editor/scenequeries/scenequeries.getsystemsasync-83e05cb8cd3dbd69.md",
       "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneQueries",
@@ -139414,11 +139813,25 @@
       "contract": "88f887991d78f2c33c7b5f7dcc63311ac380cbad8a4481faa0e59b99d94e8077"
     },
     {
+      "symbol": "scripting:Inno.Editor.Scene:M:InnoEditor.Scene.SceneQueries.ReadFieldsAsync(InnoEditor.Scene.SceneSelectionMatch,System.Collections.Generic.IReadOnlyList{System.String},System.Threading.CancellationToken)",
+      "path": "content/en/api/scripting/editor/scenequeries/scenequeries.readfieldsasync-01293da444594bd1.md",
+      "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneQueries",
+      "title": "SceneQueries.ReadFieldsAsync",
+      "contract": "b9f8f9b873478db27d2d02bae88c863b04245fae9b5de8c00a77fa05679ec31f"
+    },
+    {
       "symbol": "scripting:Inno.Editor.Scene:M:InnoEditor.Scene.SceneQueries.ReadPropertiesAsync(InnoEditor.Scene.SceneTarget,System.Int32,System.Int32)",
       "path": "content/en/api/scripting/editor/scenequeries/scenequeries.readpropertiesasync-b0950d6e99be406c.md",
       "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneQueries",
       "title": "SceneQueries.ReadPropertiesAsync",
       "contract": "c017e89f1153c98305c4e96ccfac016f5ec8f90c4336814399cf31d813497063"
+    },
+    {
+      "symbol": "scripting:Inno.Editor.Scene:M:InnoEditor.Scene.SceneSelectionMatch.#ctor",
+      "path": "content/en/api/scripting/editor/sceneselectionmatch/sceneselectionmatch.constructor-8d0fb31860ad71b8.md",
+      "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneSelectionMatch",
+      "title": "SceneSelectionMatch.Constructor",
+      "contract": "3ddaa38043f1adf71ccea0186d6232f3eb8be7c5c5dc8497ee829a4a65774e1f"
     },
     {
       "symbol": "scripting:Inno.Editor.Scene:M:InnoEditor.Scene.SceneTarget.#ctor(System.Int32,System.Int32,System.Guid)",
@@ -140114,6 +140527,20 @@
       "contract": "3fe92ef9be9ab41b7f3e3294b34658b0c432ed8d36efea04b8ee1b1c467fd601"
     },
     {
+      "symbol": "scripting:Inno.Editor.Scene:P:InnoEditor.Scene.SceneSelectionMatch.component",
+      "path": "content/en/api/scripting/editor/sceneselectionmatch/sceneselectionmatch.component-59a8759613dca042.md",
+      "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneSelectionMatch",
+      "title": "SceneSelectionMatch.component",
+      "contract": "e0a381d692be6894bc7c5c229886e996f92795e6e58d9c43b5002017c35721d0"
+    },
+    {
+      "symbol": "scripting:Inno.Editor.Scene:P:InnoEditor.Scene.SceneSelectionMatch.version",
+      "path": "content/en/api/scripting/editor/sceneselectionmatch/sceneselectionmatch.version-32e107ced941ace9.md",
+      "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneSelectionMatch",
+      "title": "SceneSelectionMatch.version",
+      "contract": "92fd0e7d677b150954df9153c6ac2c0c24fa5f68bc4b84f1c76a8736e72932bf"
+    },
+    {
       "symbol": "scripting:Inno.Editor.Scene:P:InnoEditor.Scene.SceneTarget.domain",
       "path": "content/en/api/scripting/editor/scenetarget/scenetarget.domain-d0d69f020d3c20cb.md",
       "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneTarget",
@@ -140357,6 +140784,13 @@
       "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneQueries",
       "title": "SceneQueries",
       "contract": "7c29ce27d9839e2204d8f33eaa24ce3db507f1fe586ba695485f66b545e76635"
+    },
+    {
+      "symbol": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneSelectionMatch",
+      "path": "content/en/api/scripting/editor/sceneselectionmatch/index.md",
+      "type": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneSelectionMatch",
+      "title": "SceneSelectionMatch",
+      "contract": "62585088ea29818a56dbe8b6c595104488947ca1a3d052f67a37e61dfc169e7a"
     },
     {
       "symbol": "scripting:Inno.Editor.Scene:T:InnoEditor.Scene.SceneTarget",

@@ -6,7 +6,7 @@ title: Inno.Editor.Scene
 kind: project
 owners:
 - Inno.Editor.Scene
-sourceFingerprint: fd23b320b1e2f2fffbfb18b731040f8e98054da5ae3df2dd908248c18a28a8a7
+sourceFingerprint: dcca3b4ce540af907ddfe9126ddd9f7c3035b37ac1a90389a01c1e80a73a1b17
 contracts: []
 outdatedFor: 43b789ea3b60c12aefe8e4fc9460bcfb3ba39c38c5e05ea06eb5b27a0f38cd55
 

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Rendering
 apiSurface: source-clr
-sourceFingerprint: ab8e15f6551e12863d07e37a7902cda4cdec4b8c09ba6d77f83c8d6c1bfa6900
+sourceFingerprint: 47b2cadb1995ee1e0379059e7ed5203636199d9fa025ea1ed17386042b6ab2db
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -22,4 +22,4 @@ outdated: false
 
 ## Returns
 
-The latest complete view, its reusable image and any diagnostic, or empty values during startup.
+The current view or a display-only image while the requested revision is unavailable.

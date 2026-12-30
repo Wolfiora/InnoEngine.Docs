@@ -13,6 +13,8 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
+| [EditorDocumentRenderResult](editordocumentrenderresult/index.md) | Describes an isolated viewport submission. A retained image without a matching view is display-only. |
+| [EditorDocumentRenderState](editordocumentrenderstate/index.md) | Describes availability of an isolated document view. |
 | [EditorDocumentView](editordocumentview/index.md) | Exchanges camera settings and image-local interaction data without retaining an extension or scene object. |
 | [EditorExecutionViewport](editorexecutionviewport/index.md) | Resolves viewport contributors inside their execution generation, without exposing Editor documents. |
 | [EditorGizmoContext](editorgizmocontext/index.md) | Provides scene content and selection for transient Editor gizmos. |

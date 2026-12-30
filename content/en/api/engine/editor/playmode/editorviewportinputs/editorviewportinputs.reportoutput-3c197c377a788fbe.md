@@ -1,13 +1,13 @@
 ---
 # Generated metadata. Maintained by API synchronization tooling.
-uid: api.5e537c5520217addaf4f644f2a64ed05f4369efe90fa283d601f78a6cbbd1957
-symbol: engine:Inno.Editor.PlayMode:M:Inno.Editor.PlayMode.EditorViewportInputs.ReportOutput(System.String,System.UInt64,System.Int32,System.Int32)
+uid: api.3c197c377a788fbe9f844fd125ece2aebda3b8587d874ea6374b8a5abcfd3283
+symbol: engine:Inno.Editor.PlayMode:M:Inno.Editor.PlayMode.EditorViewportInputs.ReportOutput(System.String,System.UInt64,System.Int32,System.Int32,System.String)
 title: EditorViewportInputs.ReportOutput
 kind: api
 owners:
 - Inno.Editor.PlayMode
 apiSurface: source-clr
-sourceFingerprint: 55bd05c6533a869bc4dc3b7aa5bcf9eb7b1441a96da2ed205c38e20f62a2c6e1
+sourceFingerprint: cf1293953c8d3e3df18ada0bda516d91c24e11d2499122f997447ee33846103f
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -26,6 +26,10 @@ outdated: false
 
 **Parameter `pixelHeight`:** The current target height, or zero when unavailable.
 
+**Parameter `unavailableReason`:** Why the presentation owner cannot produce an output, or `null` while one is resident or pending.
+
 ## Exceptions
+
+**Exception `T:System.ArgumentException`:** A resident output also states a reason for being unavailable.
 
 **Exception `T:System.ArgumentOutOfRangeException`:** The target dimensions are negative or a resident output has no size.

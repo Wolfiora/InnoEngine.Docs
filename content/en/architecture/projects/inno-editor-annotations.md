@@ -6,10 +6,10 @@ title: Inno.Editor.Annotations
 kind: project
 owners:
 - Inno.Editor.Annotations
-sourceFingerprint: 4032e5e9cb784665f5e92030d971712b71b67d4d891437ceeec2a0e5f2953441
+sourceFingerprint: 7494ce4f8a21d5afc94a04ee6c9b9d7750bbb4bde6b475655477a6879dbab844
 contracts:
 - architecture.ownership
-outdatedFor: 1169f5fb9e218d8fc73515929ca992a6328aa4356d9fd7ed97b1d117bfba99c1
+outdatedFor: 6eeba124c1900d45cac03afdf936ea6bd545c67df49b9d68397a1881069dc1fc
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

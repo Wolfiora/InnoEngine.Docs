@@ -26,8 +26,10 @@ Find types in this project category. Each type links to its exact declarations a
 | [ScriptAuthoringSession](scriptauthoringsession/index.md) | Owns the published authoring process, staged claims and retirement for one project. |
 | [ScriptAuthoringWorker](scriptauthoringworker/index.md) | Owns the extension registry for one isolated authoring generation. |
 | [ScriptExecutionCheckpoint](scriptexecutioncheckpoint/index.md) | Carries a detached scene capture and the supervisor&#39;s receipt for its simulation boundary. |
+| [ScriptExecutionFailure](scriptexecutionfailure/index.md) | Identifies the boundary at which a world lost publication or exchange authority. |
 | [ScriptExecutionPreview](scriptexecutionpreview/index.md) | Owns one preview in a published generation. Use on the Editor owner thread between frame exchanges. The preview shares the worker process with its siblings but has its own clock, input and scene identities. |
 | [ScriptExecutionPublication](scriptexecutionpublication/index.md) | Describes the result of applying one compilation to an active Play world. |
+| [ScriptExecutionPublicationResult](scriptexecutionpublicationresult/index.md) | Describes one owner-thread publication poll. Only a published identity may submit work. |
 | [ScriptExecutionSession](scriptexecutionsession/index.md) | Owns one project world&#39;s published generation and at most one compilation being prepared. All operations start on the Editor owner thread between simulation frames. |
 | [ScriptExecutionSupervisor](scriptexecutionsupervisor/index.md) | Owns one active execution process and one staging or retiring process for an Editor. Slots and their artifact leases remain owned until process exit is confirmed. |
 | [ScriptExecutionWorker](scriptexecutionworker/index.md) | Connects the private execution role of the installed Editor to its launching process. |

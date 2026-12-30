@@ -6,11 +6,11 @@ title: Inno.Editor.Interactions
 kind: project
 owners:
 - Inno.Editor.Interactions
-sourceFingerprint: 1be4ede12a6f3a61203b2abcd5c10694477d57fcc654f7faea9668fae7d19dce
+sourceFingerprint: 8deda8e087f989fbf5949470054e5d29fda2229a7e939fbffa67d21764ab2add
 contracts:
 - architecture.editor-generations
 - manual.identity-and-missing
-outdatedFor: 4dcc8b804c29f05e0bc2a0e06cb99d79784f9321e6c9d35737591f72b89620d2
+outdatedFor: e31120f7513846465afad2a76a87ad640acfa8d261c7ff71df9d7cd6e0ae9511
 
 # Authoring metadata. Edit these fields and the explanation below.
 source: FLwolfy

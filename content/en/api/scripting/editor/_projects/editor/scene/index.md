@@ -36,6 +36,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [ScenePropertyEdit](../../../scenepropertyedit/index.md) | A single isolated property gesture. Await samples in order and finish with CommitAsync or CancelAsync. |
 | [ScenePropertySnapshot](../../../scenepropertysnapshot/index.md) | Captures a readable scene property as neutral metadata and a bounded structured value. |
 | [SceneQueries](../../../scenequeries/index.md) | Queries the presented world from an isolated Editor module. Resolve through context.modules on start. Await results without blocking a callback. The next Editor frames carry the request and reply. |
+| [SceneSelectionMatch](../../../sceneselectionmatch/index.md) | Identifies one unambiguous component on the selected object. Reacquire after a selection or generation change. |
 | [SceneTarget](../../../scenetarget/index.md) | Identifies one live object in the issuing Editor session. Requery after a world or script replacement. |
 | [SceneTransformAssignment](../../../scenetransformassignment/index.md) | Describes the transform channels to change without retaining scene objects or mutation callbacks. |
 | [SceneTypeSnapshot](../../../scenetypesnapshot/index.md) | Describes a current concrete scene extension without retaining its CLR declaration. |
