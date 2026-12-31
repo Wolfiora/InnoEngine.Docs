@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Assets.Pipeline
 apiSurface: source-clr
-sourceFingerprint: bb7c345953d704f1b946b02e057014eec0ceecd440fe001d5ac8908e03c35a66
+sourceFingerprint: 3ae25815e92a5d8fd827953008107d5ab725378176cf205ce6e7f792ba863fb1
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -35,5 +35,3 @@ outdated: false
 **Parameter `showInCreateMenu`:** Whether the template is visible in the creation menu.
 
 **Parameter `typeID`:** Stable identity of the template's asset type.
-
-**Parameter `source`:** Encoded source containing the template's defaults.

@@ -7310,6 +7310,20 @@
       "contract": "ada5b1e6b25b45517a96ac485c1db6f3a34efa8f62be05f48c3018ec84d9b6b6"
     },
     {
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AssetPipeline.CaptureAuthoringInputs",
+      "path": "content/en/api/engine/assets/pipeline/assetpipeline/assetpipeline.captureauthoringinputs-568610a1a943e06b.md",
+      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AssetPipeline",
+      "title": "AssetPipeline.CaptureAuthoringInputs",
+      "contract": "df12acf635e9d6fb1d980236fc74a5dfafe6ad5ee23f2e38a3abaeb160b85dea"
+    },
+    {
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AssetPipeline.CaptureEditorInputs",
+      "path": "content/en/api/engine/assets/pipeline/assetpipeline/assetpipeline.captureeditorinputs-e94d1e077f187371.md",
+      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AssetPipeline",
+      "title": "AssetPipeline.CaptureEditorInputs",
+      "contract": "59a0f378a495613f1b414f2212ee85c13bb4a574a62e4cc50683b1aa2b1e2bb1"
+    },
+    {
       "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AssetPipeline.CaptureProperties\u0060\u00601(\u0060\u00600)",
       "path": "content/en/api/engine/assets/pipeline/assetpipeline/assetpipeline.captureproperties-37e14eb06653a7a2.md",
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AssetPipeline",
@@ -7343,6 +7357,13 @@
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AssetPipeline",
       "title": "AssetPipeline.CreateSourceStore",
       "contract": "e3258d1db4f299abd9bd9727619b84f51949ae50d12d618fcdf129d6fb9b9aa8"
+    },
+    {
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AssetPipeline.CreateTemplateSource(Inno.Assets.Pipeline.AuthoringAssetTemplate)",
+      "path": "content/en/api/engine/assets/pipeline/assetpipeline/assetpipeline.createtemplatesource-6008edd919b80697.md",
+      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AssetPipeline",
+      "title": "AssetPipeline.CreateTemplateSource",
+      "contract": "5226f1fb8ff51ad2c7fcff8032292bbce21fb4fa626ee23f1984d1d199a07936"
     },
     {
       "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AssetPipeline.Delete(Inno.Assets.AssetPath)",
@@ -7545,7 +7566,7 @@
       "path": "content/en/api/engine/assets/pipeline/assetpipeline/assetpipeline.rescan-03252408a63fc382.md",
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AssetPipeline",
       "title": "AssetPipeline.Rescan",
-      "contract": "1067f1758092368e834d1ba81d4cc0ba0de45056b384a4f4c97debe6e8a29bb9"
+      "contract": "cbff10954cbb63d8aded6df04da341a29a411a6b49986e87a7bd5ee0cdc5c71e"
     },
     {
       "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AssetPipeline.RestoreProperties\u0060\u00601(System.Guid,System.Byte[],\u0060\u00600)",
@@ -7784,6 +7805,13 @@
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AssetScopeRules",
       "title": "AssetScopeRules.ReadPathScope",
       "contract": "93cc630b61d2575dc33a0b12471d4dc3c35c93ab027cf1fceb5a1a10aafb1d90"
+    },
+    {
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AssetScopeRules.ReadReferenceScope(Inno.Assets.AssetPath,Inno.Assets.Pipeline.AssetDeploymentScope)",
+      "path": "content/en/api/engine/assets/pipeline/assetscoperules/assetscoperules.readreferencescope-ba160ef3ea39760a.md",
+      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AssetScopeRules",
+      "title": "AssetScopeRules.ReadReferenceScope",
+      "contract": "1f6a928aa60b06fc6e9b38847302283b52bcdd3ff8e578058ddc05b1d09cbd0c"
     },
     {
       "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AssetSerializationServices.CaptureProperties\u0060\u00601(\u0060\u00600)",
@@ -8059,6 +8087,13 @@
       "contract": "549f1e81880fc462d0a1f7508d031e7867d89383c3335a9c429127a1619e0423"
     },
     {
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AuthoringAssetScope.#ctor(Inno.Extensibility.Types.TypeCatalog,Inno.Core.Serialization.SerializationRegistry,Inno.Assets.AssetDatabase,System.Func{System.Guid,System.String,Inno.Scripting.Api.AuthoringDependency},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringDependency},System.Collections.Generic.ISet{System.Guid})",
+      "path": "content/en/api/engine/assets/pipeline/authoringassetscope/authoringassetscope.constructor-ae19a6cd00ffedad.md",
+      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetScope",
+      "title": "AuthoringAssetScope.Constructor",
+      "contract": "41fe5b557757fed691bf9f1dc0d8b2eadce17ce966479778979a9a70e28cd55f"
+    },
+    {
       "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AuthoringAssetScope.#ctor(Inno.Extensibility.Types.TypeCatalog,Inno.Core.Serialization.SerializationRegistry,System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringDependency},System.Collections.Generic.ISet{System.Guid})",
       "path": "content/en/api/engine/assets/pipeline/authoringassetscope/authoringassetscope.constructor-ab2e737dabd2dead.md",
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetScope",
@@ -8080,18 +8115,18 @@
       "contract": "3bee7b7305510c67b46c960f25de3acaec3a0dfa659ed65568db3cb11cc2e1e3"
     },
     {
-      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AuthoringAssetTemplate.#ctor(System.String,System.String,System.String,System.String,System.Int32,System.Int32,System.Boolean,System.Boolean,System.Guid,System.Byte[])",
-      "path": "content/en/api/engine/assets/pipeline/authoringassettemplate/authoringassettemplate.constructor-644315fd7eb70c7b.md",
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AuthoringAssetTemplate.#ctor(System.String,System.String,System.String,System.String,System.Int32,System.Int32,System.Boolean,System.Boolean,System.Guid)",
+      "path": "content/en/api/engine/assets/pipeline/authoringassettemplate/authoringassettemplate.constructor-7df779df0974a209.md",
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetTemplate",
       "title": "AuthoringAssetTemplate.Constructor",
-      "contract": "3fbde0519656462664969521e2d0364515aa51621a5d6da4bf75bda16b8c8f05"
+      "contract": "c79e8dcda88f45f97c733ea6b692fa68ee0d22d83f6e0e7d279d2e3958281974"
     },
     {
-      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AuthoringAssetTemplate.Deconstruct(System.String@,System.String@,System.String@,System.String@,System.Int32@,System.Int32@,System.Boolean@,System.Boolean@,System.Guid@,System.Byte[]@)",
-      "path": "content/en/api/engine/assets/pipeline/authoringassettemplate/authoringassettemplate.deconstruct-9cc9656bc5273463.md",
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AuthoringAssetTemplate.Deconstruct(System.String@,System.String@,System.String@,System.String@,System.Int32@,System.Int32@,System.Boolean@,System.Boolean@,System.Guid@)",
+      "path": "content/en/api/engine/assets/pipeline/authoringassettemplate/authoringassettemplate.deconstruct-0a857be824e073f0.md",
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetTemplate",
       "title": "AuthoringAssetTemplate.Deconstruct",
-      "contract": "392d98c9baed02dba41f8c79fe0c06abd43a3bd82093ed6f0c6b6830705807f1"
+      "contract": "4af172212f3c0b6efe20029f33165a26a627d7802214350fad1559683205486e"
     },
     {
       "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AuthoringAssetTemplate.Equals(Inno.Assets.Pipeline.AuthoringAssetTemplate)",
@@ -8682,11 +8717,18 @@
       "contract": "8297383ad2738398a4242000ffb0fc3aade75592dd531da0ffbe441a229598f2"
     },
     {
-      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.IAuthoringAssetTemplate.Capture(Inno.Assets.Pipeline.AssetSerializationServices,System.Guid)",
-      "path": "content/en/api/engine/assets/pipeline/iauthoringassettemplate/iauthoringassettemplate.capture-cbb4e99c7bdff6b8.md",
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.IAuthoringAssetTemplate.CreateSource(Inno.Assets.Pipeline.AuthoringAssetScope)",
+      "path": "content/en/api/engine/assets/pipeline/iauthoringassettemplate/iauthoringassettemplate.createsource-41e0d72b8aea2946.md",
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.IAuthoringAssetTemplate",
-      "title": "IAuthoringAssetTemplate.Capture",
-      "contract": "a1ad521800135c3a318326f0a91d4c55e390ec0b837453c06526c09d9107b48d"
+      "title": "IAuthoringAssetTemplate.CreateSource",
+      "contract": "6303de98beda9626d0c780d02f7bf7eb58a0b32c94f61a6eab3d73044b4421e3"
+    },
+    {
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.IAuthoringAssetTemplate.Describe(System.Guid)",
+      "path": "content/en/api/engine/assets/pipeline/iauthoringassettemplate/iauthoringassettemplate.describe-2d0dfc0e52223942.md",
+      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.IAuthoringAssetTemplate",
+      "title": "IAuthoringAssetTemplate.Describe",
+      "contract": "6664498aaeaab5c04e84b0f2c164d016bba9851927dab5fd39e2fb605abdddcf"
     },
     {
       "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.IAuthoringChildContributor.Contribute(Inno.Scripting.Api.AuthoringSource)",
@@ -8708,6 +8750,13 @@
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.IAuthoringImportSource",
       "title": "IAuthoringImportSource.CreateDataAsync",
       "contract": "82146fd39fc02a941c99eb0a8ae77d8e9490e8532a908c3819bc338096a0eec5"
+    },
+    {
+      "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.IAuthoringImportSource.CreateTemplateAsync(System.String)",
+      "path": "content/en/api/engine/assets/pipeline/iauthoringimportsource/iauthoringimportsource.createtemplateasync-9bd856d41c6389fb.md",
+      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.IAuthoringImportSource",
+      "title": "IAuthoringImportSource.CreateTemplateAsync",
+      "contract": "ad8b94730d0321a5360dae675465dcfe3036808ba8bf26b06ca412e00b8f0d90"
     },
     {
       "symbol": "engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.IAuthoringImportSource.ImportAsync(System.String,Inno.Scripting.Api.AuthoringSource,System.Threading.CancellationToken)",
@@ -10250,6 +10299,20 @@
       "contract": "4f440b04a762c939423f64278effc64c7f481b92286f3b707f9a2ca96fbd3f8c"
     },
     {
+      "symbol": "engine:Inno.Assets.Pipeline:P:Inno.Assets.Pipeline.AuthoringAssetScope.context",
+      "path": "content/en/api/engine/assets/pipeline/authoringassetscope/authoringassetscope.context-ec027c06e829f876.md",
+      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetScope",
+      "title": "AuthoringAssetScope.context",
+      "contract": "fd47c0f2ef368a3c9c94f3f8b400fa5b933ad9cc5017e66aa50494a717361a80"
+    },
+    {
+      "symbol": "engine:Inno.Assets.Pipeline:P:Inno.Assets.Pipeline.AuthoringAssetScope.serialization",
+      "path": "content/en/api/engine/assets/pipeline/authoringassetscope/authoringassetscope.serialization-ff6892d27a164aeb.md",
+      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetScope",
+      "title": "AuthoringAssetScope.serialization",
+      "contract": "b47991e6728348cd8a784c012890c81ce6629f9af248302c974cd8e48763b634"
+    },
+    {
       "symbol": "engine:Inno.Assets.Pipeline:P:Inno.Assets.Pipeline.AuthoringAssetScope.services",
       "path": "content/en/api/engine/assets/pipeline/authoringassetscope/authoringassetscope.services-2c8bfdddd3d0eeee.md",
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetScope",
@@ -10311,13 +10374,6 @@
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetTemplate",
       "title": "AuthoringAssetTemplate.showInCreateMenu",
       "contract": "da8fb30fffdc108cd8c621920074f4546a6cfe45629839cb1b602fc504db0e9f"
-    },
-    {
-      "symbol": "engine:Inno.Assets.Pipeline:P:Inno.Assets.Pipeline.AuthoringAssetTemplate.source",
-      "path": "content/en/api/engine/assets/pipeline/authoringassettemplate/authoringassettemplate.source-9bfd7ac8682a0298.md",
-      "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetTemplate",
-      "title": "AuthoringAssetTemplate.source",
-      "contract": "0786772d16ac7da1150f067c684828bbc1ffbc72f7ab828935df966a7bea703f"
     },
     {
       "symbol": "engine:Inno.Assets.Pipeline:P:Inno.Assets.Pipeline.AuthoringAssetTemplate.typeID",
@@ -11150,7 +11206,7 @@
       "path": "content/en/api/engine/assets/pipeline/authoringassettemplate/index.md",
       "type": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringAssetTemplate",
       "title": "AuthoringAssetTemplate",
-      "contract": "5761130692c9801e3651c5443efcdae67e3573723265fb9f5f2290c254a20e79"
+      "contract": "b0bce4ec13b81af62950a5f7eeb96480deebc5e66f87d6a07aee71ec4f746f5e"
     },
     {
       "symbol": "engine:Inno.Assets.Pipeline:T:Inno.Assets.Pipeline.AuthoringChild",
@@ -11913,7 +11969,21 @@
       "path": "content/en/api/engine/assets/assetpath/assetpath.project-284e077e5d142785.md",
       "type": "engine:Inno.Assets:T:Inno.Assets.AssetPath",
       "title": "AssetPath.Project",
-      "contract": "bbf82f76848a4d223319ad72aef347909d90502f402012bc755498afb91a8128"
+      "contract": "d6be0d1359c413e1f082419866f38f4ca6ad98ee10c8fafebb93872cc6ab65a0"
+    },
+    {
+      "symbol": "engine:Inno.Assets:M:Inno.Assets.AssetPath.Relative(System.String,System.String)",
+      "path": "content/en/api/engine/assets/assetpath/assetpath.relative-d2751d3f79430c56.md",
+      "type": "engine:Inno.Assets:T:Inno.Assets.AssetPath",
+      "title": "AssetPath.Relative",
+      "contract": "8b542d7929d655b30e01ac16a12aa0332c6961e69a433a183cef496441464c96"
+    },
+    {
+      "symbol": "engine:Inno.Assets:M:Inno.Assets.AssetPath.Source(System.String,System.String)",
+      "path": "content/en/api/engine/assets/assetpath/assetpath.source-861e591a597a26ec.md",
+      "type": "engine:Inno.Assets:T:Inno.Assets.AssetPath",
+      "title": "AssetPath.Source",
+      "contract": "fd422cb59e894d321a53d5452c0481e4776d1021545e0aedffa7867960814672"
     },
     {
       "symbol": "engine:Inno.Assets:M:Inno.Assets.AssetPath.ToString",
@@ -11921,13 +11991,6 @@
       "type": "engine:Inno.Assets:T:Inno.Assets.AssetPath",
       "title": "AssetPath.ToString",
       "contract": "e0e1fb3673290d0a44861ddfa7d9baab90561af9b482c654854a71ba83c16ad7"
-    },
-    {
-      "symbol": "engine:Inno.Assets:M:Inno.Assets.AssetPath.WithCallerSource(System.String)",
-      "path": "content/en/api/engine/assets/assetpath/assetpath.withcallersource-dba03129debb832b.md",
-      "type": "engine:Inno.Assets:T:Inno.Assets.AssetPath",
-      "title": "AssetPath.WithCallerSource",
-      "contract": "d00537bd95e23eb51f09c9e4e7b240a21121c90cc82ef69cdae831275585b1e7"
     },
     {
       "symbol": "engine:Inno.Assets:M:Inno.Assets.AssetPath.op_Equality(Inno.Assets.AssetPath,Inno.Assets.AssetPath)",
@@ -68235,7 +68298,7 @@
       "path": "content/en/api/engine/editor/shaders/editorshaderdocuments/editorshaderdocuments.prepare-aa896d6e254cbcbb.md",
       "type": "engine:Inno.Editor.Shaders:T:Inno.Editor.Shaders.EditorShaderDocuments",
       "title": "EditorShaderDocuments.Prepare",
-      "contract": "81c0b306d8da54c44194395633133d92b1b78fe407b7c55f0bbd383650473c82"
+      "contract": "cbef44978e0ee2215510e9216df21337535370e7bc13a21b33f5e23d71ada9c4"
     },
     {
       "symbol": "engine:Inno.Editor.Shaders:M:Inno.Editor.Shaders.MaterialDocuments.#ctor",
@@ -68663,13 +68726,6 @@
       "type": "engine:Inno.Editor.Shaders:T:Inno.Editor.Shaders.ShaderGraphDefinitions",
       "title": "ShaderGraphDefinitions.OnStop",
       "contract": "ae1a0bc66598c30d660804fa45988e4f7be0df7f0d0f2f1af505c8f97eab0766"
-    },
-    {
-      "symbol": "engine:Inno.Editor.Shaders:M:Inno.Editor.Shaders.ShaderGraphDefinitions.OnUpdate(Inno.Editor.Interactions.EditorContext)",
-      "path": "content/en/api/engine/editor/shaders/shadergraphdefinitions/shadergraphdefinitions.onupdate-4411179aafbd0493.md",
-      "type": "engine:Inno.Editor.Shaders:T:Inno.Editor.Shaders.ShaderGraphDefinitions",
-      "title": "ShaderGraphDefinitions.OnUpdate",
-      "contract": "8db1efc426d67adc562491b4ee29f0573aa934de6ae8a67d07ea90c37cddb097"
     },
     {
       "symbol": "engine:Inno.Editor.Shaders:M:Inno.Editor.Shaders.ShaderGraphEdit.#ctor",
@@ -69446,7 +69502,7 @@
       "path": "content/en/api/engine/editor/shaders/editorshaderdocuments/index.md",
       "type": "engine:Inno.Editor.Shaders:T:Inno.Editor.Shaders.EditorShaderDocuments",
       "title": "EditorShaderDocuments",
-      "contract": "8845fb638ec94917b71a10ddff7ff96bd0c0815cf9c0c6afa7b09cff9be3ad08"
+      "contract": "2e0762c5da8d8bf5e9d57e8bf873fe2ecd5c3dee60e490f7f9df67692a78999e"
     },
     {
       "symbol": "engine:Inno.Editor.Shaders:T:Inno.Editor.Shaders.MaterialActionIDs",
@@ -84615,7 +84671,7 @@
       "path": "content/en/api/engine/rendering/shaders/shadergraphtemplate/index.md",
       "type": "engine:Inno.Rendering.Shaders:T:Inno.Rendering.Shaders.ShaderGraphTemplate",
       "title": "ShaderGraphTemplate",
-      "contract": "d8e7486df5eab89d704dbe014e154fb651f3d4fb28046d2c92536f4e21123aeb"
+      "contract": "e8f8838928275d01d3b8563726256170c6766ac237bdb8dcc0aae1d6c9f19309"
     },
     {
       "symbol": "engine:Inno.Rendering.Shaders:T:Inno.Rendering.Shaders.ShaderGraphTemplateAttribute",
@@ -99780,6 +99836,13 @@
       "contract": "adb884eac07775fa7c9b8c4c304948eb2794f2585d5c76d4e6b75ab11325153e"
     },
     {
+      "symbol": "engine:Inno.Scripting.Compiler:M:Inno.Scripting.Compiler.ScriptRoleClient.RequestInteractiveAsync(System.Int64,System.Byte[],System.Func{System.Byte[],System.Byte[]},System.Threading.CancellationToken)",
+      "path": "content/en/api/engine/scripting/compiler/scriptroleclient/scriptroleclient.requestinteractiveasync-51a7f030ad6dc942.md",
+      "type": "engine:Inno.Scripting.Compiler:T:Inno.Scripting.Compiler.ScriptRoleClient",
+      "title": "ScriptRoleClient.RequestInteractiveAsync",
+      "contract": "bcb60baabb62a032fe9ceb36ce766d3300b9240ec7f5ff2a5c486e5b8ad3b136"
+    },
+    {
       "symbol": "engine:Inno.Scripting.Compiler:M:Inno.Scripting.Compiler.ScriptRoleServer.#ctor(Inno.Scripting.Compiler.ScriptWorkerRole,System.String)",
       "path": "content/en/api/engine/scripting/compiler/scriptroleserver/scriptroleserver.constructor-9b1a584bbec10f9a.md",
       "type": "engine:Inno.Scripting.Compiler:T:Inno.Scripting.Compiler.ScriptRoleServer",
@@ -100471,6 +100534,13 @@
       "type": "engine:Inno.Scripting.Compiler:T:Inno.Scripting.Compiler.ScriptWorkerRole",
       "title": "ScriptWorkerRole",
       "contract": "f61496b8ac244d4a85d659fbccfa342587c63e4e7c62871be81762b48a8c2077"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Execution.Contracts:F:Inno.Scripting.Execution.ScriptExecutionChannel.MESSAGE_LIMIT",
+      "path": "content/en/api/engine/scripting/execution/contracts/scriptexecutionchannel/scriptexecutionchannel.message-limit-6ae8ed8d14eafc39.md",
+      "type": "engine:Inno.Scripting.Execution.Contracts:T:Inno.Scripting.Execution.ScriptExecutionChannel",
+      "title": "ScriptExecutionChannel.MESSAGE_LIMIT",
+      "contract": "157058da806c0ce4270d93cb6f00ce4120e463535a3874613044945fa9461c11"
     },
     {
       "symbol": "engine:Inno.Scripting.Execution.Contracts:F:Inno.Scripting.Execution.ScriptExecutionFrame.INPUT_BYTES_LIMIT",
@@ -101313,6 +101383,13 @@
       "contract": "bf72a36d1584e8fc883c3d9855806c568fe8d19b914513e1d76d00d245c480cd"
     },
     {
+      "symbol": "engine:Inno.Scripting.Execution.Contracts:M:Inno.Scripting.Execution.ScriptExecutionFrame.ReadDocumentInputAsync(Inno.Scripting.Execution.ScriptExecutionChannel,System.Guid,System.String,System.Threading.CancellationToken)",
+      "path": "content/en/api/engine/scripting/execution/contracts/scriptexecutionframe/scriptexecutionframe.readdocumentinputasync-c4aec8be3b77496d.md",
+      "type": "engine:Inno.Scripting.Execution.Contracts:T:Inno.Scripting.Execution.ScriptExecutionFrame",
+      "title": "ScriptExecutionFrame.ReadDocumentInputAsync",
+      "contract": "4676045eee69d6ae41b712527d5d8ac78c18eb3ee7b3f505ab3a7fb6b97a6fe7"
+    },
+    {
       "symbol": "engine:Inno.Scripting.Execution.Contracts:M:Inno.Scripting.Execution.ScriptExecutionFrame.ReadHierarchyAsync(Inno.Scripting.Execution.ScriptExecutionChannel,Inno.Scripting.Execution.ScriptExecutionIdentity,Inno.Scripting.Execution.ScriptExecutionHierarchy,System.Threading.CancellationToken)",
       "path": "content/en/api/engine/scripting/execution/contracts/scriptexecutionframe/scriptexecutionframe.readhierarchyasync-0dc9f9e9e8a79f6c.md",
       "type": "engine:Inno.Scripting.Execution.Contracts:T:Inno.Scripting.Execution.ScriptExecutionFrame",
@@ -101374,6 +101451,13 @@
       "type": "engine:Inno.Scripting.Execution.Contracts:T:Inno.Scripting.Execution.ScriptExecutionFrame",
       "title": "ScriptExecutionFrame.RenderPreviewAsync",
       "contract": "fa5edca9498929296ff6f36e337f2392b31143141a5a24a905883d1f7498337d"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Execution.Contracts:M:Inno.Scripting.Execution.ScriptExecutionFrame.ReplyDocumentAsync(Inno.Scripting.Execution.ScriptExecutionChannel,System.ReadOnlyMemory{System.Byte},System.Threading.CancellationToken)",
+      "path": "content/en/api/engine/scripting/execution/contracts/scriptexecutionframe/scriptexecutionframe.replydocumentasync-a06d8cf47736a0c9.md",
+      "type": "engine:Inno.Scripting.Execution.Contracts:T:Inno.Scripting.Execution.ScriptExecutionFrame",
+      "title": "ScriptExecutionFrame.ReplyDocumentAsync",
+      "contract": "3a290fe39de20cc544b64cab1f74cfdb00fcffa22f19a56dedab57fa68e80d8b"
     },
     {
       "symbol": "engine:Inno.Scripting.Execution.Contracts:M:Inno.Scripting.Execution.ScriptExecutionFrame.ReplyHierarchyAsync(Inno.Scripting.Execution.ScriptExecutionChannel,Inno.Scripting.Execution.ScriptExecutionHierarchy,Inno.Scripting.Execution.ScriptExecutionHierarchy,System.Int64,System.Threading.CancellationToken)",
@@ -103770,6 +103854,13 @@
       "contract": "020b6a53657a553263c2b88e02c1c8b51d17e1608eab285dc416d6095f35f92a"
     },
     {
+      "symbol": "engine:Inno.Scripting.Execution.Contracts:P:Inno.Scripting.Execution.ScriptExecutionDocument.readInput",
+      "path": "content/en/api/engine/scripting/execution/contracts/scriptexecutiondocument/scriptexecutiondocument.readinput-aee47fc217b06b7c.md",
+      "type": "engine:Inno.Scripting.Execution.Contracts:T:Inno.Scripting.Execution.ScriptExecutionDocument",
+      "title": "ScriptExecutionDocument.readInput",
+      "contract": "be65fa3cf9409a4a019b55904660535b3cd66713f472d3154685cdd15600553a"
+    },
+    {
       "symbol": "engine:Inno.Scripting.Execution.Contracts:P:Inno.Scripting.Execution.ScriptExecutionDocument.scenes",
       "path": "content/en/api/engine/scripting/execution/contracts/scriptexecutiondocument/scriptexecutiondocument.scenes-599dfa330af0e0eb.md",
       "type": "engine:Inno.Scripting.Execution.Contracts:T:Inno.Scripting.Execution.ScriptExecutionDocument",
@@ -105905,6 +105996,20 @@
       "contract": "2dab14eef3dc8cf8be643cde7bf5ba0882389637e7ea1bb30110cc139c006eb8"
     },
     {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.AuthoringInputCodec.Decode(System.ReadOnlySpan{System.Byte})",
+      "path": "content/en/api/engine/scripting/reload/authoringinputcodec/authoringinputcodec.decode-469b7fb5609aadf2.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.AuthoringInputCodec",
+      "title": "AuthoringInputCodec.Decode",
+      "contract": "f974a696b5ca16b072e22a1dfa0c6181461b2e65908d92a4ee2d0e8542001bb4"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.AuthoringInputCodec.Encode(Inno.Scripting.Api.AuthoringDependency)",
+      "path": "content/en/api/engine/scripting/reload/authoringinputcodec/authoringinputcodec.encode-cb920757e1a9379e.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.AuthoringInputCodec",
+      "title": "AuthoringInputCodec.Encode",
+      "contract": "24e1dbc516b219e7cce10faf239e3ff41388e22061e40b7d6437305df54be592"
+    },
+    {
       "symbol": "engine:Inno.Scripting.Reload:M:Inno.Scripting.Reload.AuthoringManifest.#ctor(System.Int64,System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringCommand},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringImporter},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Reload.AuthoringType},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringPanel},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringLanguage},System.Collections.Generic.IReadOnlyList{System.String},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringInspector},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Reload.AuthoringModule},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringAction},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringTextQuery},System.Collections.Generic.IReadOnlyList{Inno.Assets.Pipeline.AuthoringContributor},System.Collections.Generic.IReadOnlyList{Inno.Assets.Pipeline.AuthoringDataType},System.Collections.Generic.IReadOnlyList{Inno.Scripting.Api.AuthoringSetting},System.Collections.Generic.IReadOnlyList{Inno.Assets.Pipeline.AuthoringAssetTemplate})",
       "path": "content/en/api/engine/scripting/reload/authoringmanifest/authoringmanifest.constructor-1d599e93153ac945.md",
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.AuthoringManifest",
@@ -107835,6 +107940,13 @@
       "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.AuthoringField",
       "title": "AuthoringField",
       "contract": "9a722d4d3cc338e60e9b7e65a8feef8f334ba2cb163f3d505d5544e83deaa93c"
+    },
+    {
+      "symbol": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.AuthoringInputCodec",
+      "path": "content/en/api/engine/scripting/reload/authoringinputcodec/index.md",
+      "type": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.AuthoringInputCodec",
+      "title": "AuthoringInputCodec",
+      "contract": "0d19723bf5e7274303bdf0dd4455cdf9f6ef8ae18c60821c16b592e3a8a33787"
     },
     {
       "symbol": "engine:Inno.Scripting.Reload:T:Inno.Scripting.Reload.AuthoringManifest",
@@ -117396,7 +117508,21 @@
       "path": "content/en/api/scripting/runtime/assetpath/assetpath.project-7c6b21d6fd282bcb.md",
       "type": "scripting:Inno.Assets:T:InnoEngine.Assets.AssetPath",
       "title": "AssetPath.Project",
-      "contract": "9cdca06c73f827d0e7823e00fb1394c6d924e46deedbef27041a661311b6d474"
+      "contract": "a13357ef3d7d5722313be140ede6a403f19ac1645ebe20610534db6c645e7224"
+    },
+    {
+      "symbol": "scripting:Inno.Assets:M:InnoEngine.Assets.AssetPath.Relative(System.String,System.String)",
+      "path": "content/en/api/scripting/runtime/assetpath/assetpath.relative-d33d5b2c4430e49a.md",
+      "type": "scripting:Inno.Assets:T:InnoEngine.Assets.AssetPath",
+      "title": "AssetPath.Relative",
+      "contract": "ad52a75cadd2a1fabc7eac490f9706e81c8cde412904ffe1532def560366892d"
+    },
+    {
+      "symbol": "scripting:Inno.Assets:M:InnoEngine.Assets.AssetPath.Source(System.String,System.String)",
+      "path": "content/en/api/scripting/runtime/assetpath/assetpath.source-29553ab5fd510917.md",
+      "type": "scripting:Inno.Assets:T:InnoEngine.Assets.AssetPath",
+      "title": "AssetPath.Source",
+      "contract": "ab62c57495fdc3cdf9955cecbf3ccc86ae4daf0a72bdb333c6c499d59ef9c990"
     },
     {
       "symbol": "scripting:Inno.Assets:M:InnoEngine.Assets.AssetPath.ToString",
@@ -117404,13 +117530,6 @@
       "type": "scripting:Inno.Assets:T:InnoEngine.Assets.AssetPath",
       "title": "AssetPath.ToString",
       "contract": "527db4ed71c0453f2140a783eaef82614850d95e3eb5ef15a3fca9b1dd0c5f04"
-    },
-    {
-      "symbol": "scripting:Inno.Assets:M:InnoEngine.Assets.AssetPath.WithCallerSource(System.String)",
-      "path": "content/en/api/scripting/runtime/assetpath/assetpath.withcallersource-584ed15ed5ef30ce.md",
-      "type": "scripting:Inno.Assets:T:InnoEngine.Assets.AssetPath",
-      "title": "AssetPath.WithCallerSource",
-      "contract": "1438c9139e49e5756d128a06adc270810a7ac38be9e4f53200d96a9cc4818b28"
     },
     {
       "symbol": "scripting:Inno.Assets:M:InnoEngine.Assets.AssetPath.op_Equality(InnoEngine.Assets.AssetPath,InnoEngine.Assets.AssetPath)",

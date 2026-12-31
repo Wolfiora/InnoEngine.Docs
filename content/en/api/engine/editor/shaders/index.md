@@ -13,7 +13,7 @@ Find types in this project category. Each type links to its exact declarations a
 
 | Type | Purpose |
 | --- | --- |
-| [EditorShaderDocuments](editorshaderdocuments/index.md) | Resolves template factories and preview providers in the generation that owns the shader extensions. |
+| [EditorShaderDocuments](editorshaderdocuments/index.md) | Resolves preview providers in the generation that owns the shader extensions. |
 | [MaterialActionIDs](materialactionids/index.md) | Identifies the Material feature&#39;s presentation-independent editing actions. |
 | [MaterialDocuments](materialdocuments/index.md) | Owns Material authoring sessions; native source editing uses the shared asset draft lifecycle. |
 | [ShaderActionIDs](shaderactionids/index.md) | Defines Shader source operations independent of canvas selection and presentation. |

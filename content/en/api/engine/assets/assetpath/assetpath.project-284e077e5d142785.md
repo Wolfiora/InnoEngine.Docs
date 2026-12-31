@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Assets
 apiSurface: source-clr
-sourceFingerprint: ac28a87bd2d1476d70f4cd5345020779da100765c906e266b2dc5857abdccbd4
+sourceFingerprint: e37705bd01d3d7ae21ea0d031332501f58b181960e99b909426f80cc8d7633b7
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Parameters
 
-**Parameter `localPath`:** The local path text validated by the project operation.
+**Parameter `localPath`:** Project-relative path without an Assets prefix, drive, or traversal segments.
 
 ## Returns
 

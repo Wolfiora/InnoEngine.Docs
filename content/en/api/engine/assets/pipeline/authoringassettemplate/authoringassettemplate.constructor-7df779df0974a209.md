@@ -1,13 +1,13 @@
 ---
 # Generated metadata. Maintained by API synchronization tooling.
-uid: api.644315fd7eb70c7b0535474ce6e07e8bc928e1b20cbf29c52eec357ca035fc5a
-symbol: engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AuthoringAssetTemplate.#ctor(System.String,System.String,System.String,System.String,System.Int32,System.Int32,System.Boolean,System.Boolean,System.Guid,System.Byte[])
+uid: api.7df779df0974a209e28599e60ff0d8fce5c1a777c1480da49caf6fd655ea4757
+symbol: engine:Inno.Assets.Pipeline:M:Inno.Assets.Pipeline.AuthoringAssetTemplate.#ctor(System.String,System.String,System.String,System.String,System.Int32,System.Int32,System.Boolean,System.Boolean,System.Guid)
 title: AuthoringAssetTemplate.Constructor
 kind: api
 owners:
 - Inno.Assets.Pipeline
 apiSurface: source-clr
-sourceFingerprint: 520269a63dee1288931fecf4736f02122503880b33856f39bd2134012d5547a8
+sourceFingerprint: c967087b5e03843b1b5f7d6bbf1cefb0de3f866a891dbfb04b12bdd363f5471e
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -35,5 +35,3 @@ outdated: false
 **Parameter `showInCreateMenu`:** Whether the template is visible in the creation menu.
 
 **Parameter `typeID`:** Stable identity of the template's asset type.
-
-**Parameter `source`:** Encoded source containing the template's defaults.

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Shaders
 apiSurface: source-clr
-sourceFingerprint: 3ba585ee40d9944b03d6e713252662600a9f7c1b2d091be87425027ca60ab25d
+sourceFingerprint: 0684805dd40a8a7a30bab7d70f563dda8812908513414e7f8f4c410d8f8d0cdf
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -24,7 +24,7 @@ outdated: false
 
 **Parameter `serialization`:** Current generation converters.
 
-**Parameter `references`:** The worker world's asset reference context.
+**Parameter `references`:** Asset references owned by this document operation.
 
 **Parameter `diagnostics`:** Reporter for this isolated preview.
 
@@ -32,4 +32,4 @@ outdated: false
 
 ## Returns
 
-An isolated layer, or null for template-only requests.
+The isolated preview layer.

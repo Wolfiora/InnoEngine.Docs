@@ -6,7 +6,7 @@ title: Inno.Scripting.Compiler
 kind: project
 owners:
 - Inno.Scripting.Compiler
-sourceFingerprint: 556aee0addbe982dffdcc1d345c52ee1f0911b4ecec729ef00469b274572da14
+sourceFingerprint: 942c9062c49f535a8e2704ff5d6af302777c90287ca80dbe2d65a92eaa51d759
 contracts: []
 outdatedFor: 0b3cb6d350503709d2492b1eda5068809b0412028208a65f00fda26fc7fb5538
 

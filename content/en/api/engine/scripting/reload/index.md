@@ -17,6 +17,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [AuthoringElement](authoringelement/index.md) | Carries the detached state and scalar value projection of a scene contribution. |
 | [AuthoringElementKind](authoringelementkind/index.md) | Identifies a scene contribution without exposing the worker&#39;s type. |
 | [AuthoringField](authoringfield/index.md) | Captures the static presentation and write restrictions of an isolated scene member. |
+| [AuthoringInputCodec](authoringinputcodec/index.md) | Transfers an editor asset&#39;s identity, canonical path and raw property bytes on either worker channel. |
 | [AuthoringManifest](authoringmanifest/index.md) | Freezes the contributions owned by one authenticated worker. |
 | [AuthoringModule](authoringmodule/index.md) | Describes one isolated Editor configuration owner. |
 | [AuthoringType](authoringtype/index.md) | Describes a project type without exposing its runtime metadata. |
