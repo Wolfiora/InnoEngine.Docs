@@ -6,7 +6,7 @@ title: Inno.Assets
 kind: project
 owners:
 - Inno.Assets
-sourceFingerprint: 1100189f0f459e8a7ce70d440396545ff6123c48b366d97fcb4c2f0646784ee4
+sourceFingerprint: 5dfb85fe4081dd517806b5d0432bc7cd5f23e48d75d74352100756a01f808556
 contracts: []
 outdatedFor: 8b35b570c731d53f5297c9ef3e9d0008d823945f542ec0ca8377b7e046642187
 

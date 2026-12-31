@@ -11741,6 +11741,13 @@
       "contract": "082828516b9a45faa07ce26a3284dd5620f25012fc95c62dc939350f53c2546e"
     },
     {
+      "symbol": "engine:Inno.Assets:M:Inno.Assets.AssetDatabase.AcquireReference(System.Guid,System.Guid,System.Type)",
+      "path": "content/en/api/engine/assets/assetdatabase/assetdatabase.acquirereference-b584441b3cdc1a29.md",
+      "type": "engine:Inno.Assets:T:Inno.Assets.AssetDatabase",
+      "title": "AssetDatabase.AcquireReference",
+      "contract": "38928767b70942f44227198c51e818bd7166946818fb781a0de8c8558a4edd69"
+    },
+    {
       "symbol": "engine:Inno.Assets:M:Inno.Assets.AssetDatabase.CompletePendingLoads(System.Int32)",
       "path": "content/en/api/engine/assets/assetdatabase/assetdatabase.completependingloads-93ead150b46ee9fa.md",
       "type": "engine:Inno.Assets:T:Inno.Assets.AssetDatabase",
