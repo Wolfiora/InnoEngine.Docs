@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: c56553a870c339b4656e0aa976b171a512cdea9bb639beabc0f59002a2a41383
+sourceFingerprint: 2f47da4681bbccb94e352057995a0ce28ca5c46d7f40bbadb1b01177d00656b2
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -30,4 +30,4 @@ The owning world's authoritative result.
 
 ## Remarks
 
-While Play is paused, each replacement requires an editable projected property and its exact observed value. For mixed Play values, pair one replacement per selected target using ScenePropertyAssignment.targetID. Play accepts only whole values and does not reveal new properties within a batch.
+In Play, each replacement requires an editable projected property and its exact observed value. For mixed Play values, pair one replacement per selected target using ScenePropertyAssignment.targetID. Play accepts only whole values and does not reveal new properties within a batch.

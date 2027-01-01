@@ -6,7 +6,7 @@ title: Inno.Core.Serialization
 kind: project
 owners:
 - Inno.Core.Serialization
-sourceFingerprint: b96d4a1d5809d4f8f5852017c2fdc24d48255909fb39d9c55674d62e8c0c3880
+sourceFingerprint: f42e0bf2518ec9fb95180a82925f0234cb5d3b7fb4158e9e57cfc9b820874e8b
 contracts: []
 outdatedFor: 02b00792dac83a67d360ee7a06c9a1fa46eb19a7089bf71c04373a66f373d988
 

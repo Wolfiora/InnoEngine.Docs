@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: 28d338a82bc41ed0e1228765952a3152ad09cddc5f1b21e997eab2e012eed40e
+sourceFingerprint: e473a6efe7159029c9d3f43e39994b4efa0ed9a4bd8bb2c2ab0c5151a271890e
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -18,7 +18,7 @@ outdated: false
 
 ## Parameters
 
-**Parameter `targets`:** Distinct object snapshots from one world. In paused Play, the roots must be nonoverlapping and in one scene.
+**Parameter `targets`:** Distinct object snapshots from one world. In Play, the roots must be nonoverlapping and in one scene.
 
 **Parameter `cancellationToken`:** Cancels before the owner admits the edit.
 
@@ -28,4 +28,4 @@ The outcome with the exact duplicate root references in source order on success.
 
 ## Remarks
 
-Submit on the Editor owner thread. In paused Play, references between the copied subtrees resolve to the copied objects.
+Submit on the Editor owner thread. In Play, references between the copied subtrees resolve to the copied objects.

@@ -6,7 +6,7 @@ title: Inno.Scripting.Execution.Contracts
 kind: project
 owners:
 - Inno.Scripting.Execution.Contracts
-sourceFingerprint: f8be3dc0b70110837fe92870a93024381ef1f2b52bc5bd9a0cc9d8cff2a5c73a
+sourceFingerprint: be88cf9067a85769d8969181d8d27157614ce89a685747e44a5a3d301e80af13
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.

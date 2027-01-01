@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: 77893a1778ef1bccffab6af3ad3f1b0701b2c3480eba72b6b04fd4029b055f6b
+sourceFingerprint: 27bfffaf2ab8a21b02696265feae85b89645611b1680b37c4462be8f2c18d32f
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -28,4 +28,4 @@ The deletion outcome. An unavailable or stale target prevents every deletion.
 
 ## Remarks
 
-Submit on the Editor owner thread. A paused Play selection must contain nonoverlapping roots in one scene. In Edit Mode, descendants covered by a selected ancestor are omitted.
+Submit on the Editor owner thread. A Play selection must contain nonoverlapping roots in one scene. In Edit Mode, descendants covered by a selected ancestor are omitted.

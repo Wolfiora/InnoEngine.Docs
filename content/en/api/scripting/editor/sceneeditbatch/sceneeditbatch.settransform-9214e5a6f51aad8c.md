@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: editor-script
-sourceFingerprint: 5d6a866692f521a2bd25a4429a4bfc381b65750813129b2caf1b57998da70573
+sourceFingerprint: 26172e0dcdab7934993a1a4da690a0e9a346e695e3fd0c309c84980c800ab940
 apiScope: Editor
 contracts: []
 
@@ -19,4 +19,4 @@ outdated: false
 
 ## Parameters
 
-**Parameter `assignment`:** The replacement channels. Paused Play supports local coordinates only.
+**Parameter `assignment`:** The replacement channels. Play supports local coordinates only.

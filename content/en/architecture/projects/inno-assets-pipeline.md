@@ -6,7 +6,7 @@ title: Inno.Assets.Pipeline
 kind: project
 owners:
 - Inno.Assets.Pipeline
-sourceFingerprint: abe05c5cde2be7182aa4555cc3078df985b3ab1f7051687c06d7f44bb9c74bfd
+sourceFingerprint: 9ca6e8e800ffa983e9c51416fd040508026e667a3b33d2afda052640c26bf3c7
 contracts: []
 outdatedFor: 7244fd962af45d77ce5a55062586811f63c437d9b57e55013c66b25fc15fd695
 

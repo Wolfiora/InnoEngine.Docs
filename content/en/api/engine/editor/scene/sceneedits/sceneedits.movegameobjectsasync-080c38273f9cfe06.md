@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: c65d497a6e4225cabb609e3fe9e8f68bedef3a0b475f8034644ca8cf7d398321
+sourceFingerprint: 90824d1d3b65d60719b1a9266dd6ba022c77648b6061162fa6f07414bd5033e7
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -34,4 +34,4 @@ The addressed world's outcome. Retired snapshots are not rebound.
 
 ## Remarks
 
-Submit on the Editor owner thread. Play requires a paused worker.
+Submit on the Editor owner thread. Play applies the change between simulation steps.

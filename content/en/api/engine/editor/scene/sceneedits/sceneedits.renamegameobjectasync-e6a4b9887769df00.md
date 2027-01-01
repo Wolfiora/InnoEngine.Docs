@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: c1e0aad7540c9f2e5aa1330e8d9acc3f19dbe65ab6ff51f3ed3fd02a4b9b22f6
+sourceFingerprint: a7982f230c1fda83ae5ffe99468f89b7a87ecb6218f016b4299b93047d2691b7
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -30,4 +30,4 @@ The authoritative outcome, including a conflict if the name changed.
 
 ## Remarks
 
-Submit on the Editor owner thread. Play requires a paused worker.
+Submit on the Editor owner thread. Play applies the change between simulation steps.

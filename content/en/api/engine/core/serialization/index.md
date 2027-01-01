@@ -32,6 +32,7 @@ Find types in this project category. Each type links to its exact declarations a
 | [SerializationContext](serializationcontext/index.md) | Provides immutable, operation-independent context to serialization converters. |
 | [SerializationConverter](serializationconverter-54912c4c6d23/index.md) | Identifies a concrete serialization converter for generation-scoped type discovery. |
 | [SerializationConverter&lt;T&gt;](serializationconverter-ae9c0f58e217/index.md) | Defines the single advanced extension contract for serializing a specific value type. |
+| [SerializationField](serializationfield/index.md) | Borrows a named converter field for the lifetime of its owning operation. |
 | [SerializationGeneration](serializationgeneration/index.md) | Pins one immutable converter generation so serialization remains deterministic across asynchronous continuations and extension reloads. |
 | [SerializationMemberMetadata](serializationmembermetadata/index.md) | Captures one ordered serialization key and its generation-owned accessors. |
 | [SerializationPropertyRestoreFailure](serializationpropertyrestorefailure/index.md) | Describes one property skipped during a compatible property restore. |

@@ -7,7 +7,7 @@ kind: api
 owners:
 - Inno.Editor.Scene
 apiSurface: source-clr
-sourceFingerprint: 64ec6dfb15165543ff639d1102b7988f089af9f1699e450e976f0f8656f58752
+sourceFingerprint: f0e04a020957e2d7a3007c70358c0e02c4015cd1775a2cd42e91d45f37472ee8
 contracts: []
 
 # Authoring metadata. Edit these fields and the explanation below.
@@ -28,4 +28,4 @@ The authoritative outcome. An applied batch records one History entry.
 
 ## Remarks
 
-Call on the Editor owner thread. Only names can be assigned on scenes. Play requires a paused worker.
+Call on the Editor owner thread. Only names can be assigned on scenes. Play applies the change between simulation steps.

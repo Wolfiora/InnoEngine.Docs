@@ -43,6 +43,8 @@ Find types in this project category. Each type links to its exact declarations a
 | [EditorPanelModes](../../../editorpanelmodes/index.md) | Identifies the editor modes in which a panel can open its interactive content. |
 | [EditorPanelSnapshot](../../../editorpanelsnapshot/index.md) | Captures a panel&#39;s declaration and visibility without retaining its instance or plugin generation. |
 | [EditorPlanarNavigation](../../../editorplanarnavigation/index.md) | Shares captured planar gestures and mouse-anchored zoom math between scene and graph canvases. |
+| [EditorPropertyDrawer](../../../editorpropertydrawer/index.md) | Defines a custom Inspector field using the shared Editor controls and action contracts. |
+| [EditorPropertyDrawerAttribute](../../../editorpropertydrawerattribute/index.md) | Registers a custom Inspector field for one exact target type and property. |
 | [EditorQueryDescriptor](../../../editorquerydescriptor/index.md) | Describes one declared query in the active catalog generation. |
 | [EditorQueryRequest](../../../editorqueryrequest/index.md) | Requests one declared query with explicit targets, an optional JSON argument and a bounded page. |
 | [EditorSceneCancelReason](../../../editorscenecancelreason/index.md) | Identifies the event retiring transient Scene viewport state. |

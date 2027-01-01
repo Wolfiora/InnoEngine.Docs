@@ -6,7 +6,7 @@ title: Inno.Scene
 kind: project
 owners:
 - Inno.Scene
-sourceFingerprint: d27e09c4f98764ed5738735c72e2aaabefd4a5461d7e639d36bcd6de98b50fcf
+sourceFingerprint: b530165142258f1cb4e02fe2787367650711a48c0b0a6037aaaf7a743347f70c
 contracts: []
 outdatedFor: acdb1b408a1a1a546068714fa2e44c5cd741597afa2be2b2a4b9079e9af79233
 
